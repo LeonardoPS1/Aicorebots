@@ -9,7 +9,7 @@ index.html            Home
 productos/index.html  Detalle de cada producto (/productos/)
 assets/home.css        Estilos de la portada
 assets/home.js         Movimiento de la portada con el scroll
-assets/campo.js        Escena de puntos en WebGL (portada)
+assets/nucleo.js       Escena 3D de bloques en WebGL2 (portada)
 assets/interior.css    Estilo nuevo de las páginas interiores (se carga al final)
 assets/img/            Pantallas de los productos y piezas de redes
 assets/site.css       Base de las páginas interiores

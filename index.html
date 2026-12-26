@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aicore Agency: agentes de IA que atienden, agendan y hacen seguimiento</title>
 <meta name="description" content="Aicore Agency diseña y opera agentes de IA para clínicas y negocios que atienden por WhatsApp. AiCoreMed, Captación 360, Portal del Paciente y AicoreLink, sobre infraestructura propia. Viña del Mar, Chile.">
-<meta name="theme-color" content="#090c12">
+<meta name="theme-color" content="#35aaff">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="aicorebots">
@@ -20,8 +20,7 @@
 <meta name="twitter:image" content="https://aicorebots.com/assets/og.png">
 <link rel="canonical" href="https://aicorebots.com">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<link rel="preload" href="assets/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -37,58 +36,69 @@
 ]}
 </script>
 <link rel="stylesheet" href="assets/home.css">
-<script defer src="assets/campo.js"></script>
+<script defer src="assets/nucleo.js"></script>
 <script defer src="assets/home.js"></script>
 </head>
 <body>
-<canvas id="campo" aria-hidden="true"></canvas>
+<canvas id="escena" aria-hidden="true"></canvas>
 <a class="saltar" href="#inicio">Saltar al contenido</a>
 
 <header class="nav" id="nav">
-  <a class="marca" href="#inicio" aria-label="Aicore Agency, inicio"><img src="assets/logo.svg" alt="Aicore Agency" width="1467" height="389"></a>
+  <a class="marca" href="#inicio" aria-label="Aicore Agency, inicio"><img src="assets/logo-tinta.svg" alt="Aicore Agency" width="1467" height="389"></a>
   <nav aria-label="Principal" id="menu"><a href="#sistema">Sistema</a><a href="#productos">Productos</a><a href="#infraestructura">Infraestructura</a><a href="#metodo">Método</a><a href="#preguntas">Preguntas</a></nav>
   <a class="btn chico" href="https://wa.me/56975680702?text=Hola%2C%20quiero%20conversar%20sobre%20automatizar%20mi%20negocio" target="_blank" rel="noopener">Hablar por WhatsApp</a>
   <button class="abrir" id="abrir" aria-expanded="false" aria-controls="menu">Menú</button>
 </header>
 
 <main>
-<section id="inicio" class="track hero" data-forma="0">
-  <div class="pin wrap"><div class="texto">
-    <h1><span>Agentes de IA</span> <span>que responden,</span> <span>agendan y hacen</span> <span>seguimiento</span></h1>
+<section id="inicio" class="hero" data-forma="0">
+  <h1><span>Agentes de IA que</span> <span>responden, agendan</span> <span>y hacen seguimiento</span></h1>
+  <div class="pie">
     <p class="bajada">Atienden por WhatsApp a quienes escriben a tu clínica o negocio, para que tu equipo se dedique a lo que solo una persona puede hacer.</p>
     <div class="acciones"><a class="btn" href="https://wa.me/56975680702?text=Hola%2C%20quiero%20conversar%20sobre%20automatizar%20mi%20negocio" target="_blank" rel="noopener">Hablar por WhatsApp</a><a class="btn borde" href="#productos">Ver los productos</a></div>
-  </div></div>
+  </div>
 </section>
 
 <section id="problema" class="track" data-forma="1">
   <div class="pin">
-    <h2 class="wrap">Lo que pasa mientras nadie contesta</h2>
-    <div class="vuelo">
-      <article class="pena"><h3>El mensaje que nadie responde</h3><p>Llega de noche, en fin de semana o con la recepción ocupada. Cuando alguien lo abre, la persona ya buscó en otro lado.</p></article><article class="pena"><h3>Los minutos que lo deciden</h3><p>Quien pregunta por una hora está comparando. Contesta primero quien tiene a alguien mirando el teléfono.</p></article><article class="pena"><h3>La respuesta que se repite todos los días</h3><p>Precio, dirección, horario, convenio. Las mismas preguntas ocupan horas de tu equipo.</p></article><article class="pena"><h3>El dato que vive en un papel</h3><p>Fichas y notas sueltas, sin historial ni continuidad entre una atención y la siguiente.</p></article><article class="pena"><h3>La hora que se olvidó</h3><p>Sin un recordatorio, el paciente no llega y ese cupo queda vacío.</p></article><article class="pena"><h3>Las herramientas que no se hablan</h3><p>Agenda, fichas y cobros en sistemas separados. El seguimiento se pierde entre uno y otro.</p></article>
-      <p class="suelto" aria-hidden="true">Hola, ¿tienen hora esta semana?<small>22:47</small></p><p class="suelto" aria-hidden="true">¿Atienden sábados?<small>13:12</small></p><p class="suelto" aria-hidden="true">¿Cuánto sale la primera consulta?<small>08:03</small></p><p class="suelto" aria-hidden="true">¿Hola?<small>23:05</small></p><p class="suelto" aria-hidden="true">Necesito cambiar mi hora<small>07:41</small></p><p class="suelto" aria-hidden="true">¿Me pueden llamar?<small>19:58</small></p><p class="suelto" aria-hidden="true">¿Dónde están ubicados?<small>21:20</small></p><p class="suelto" aria-hidden="true">Quedé esperando su respuesta<small>10:36</small></p><p class="suelto" aria-hidden="true">¿Tienen estacionamiento?<small>12:09</small></p><p class="suelto" aria-hidden="true">Ya encontré en otro lado, gracias<small>11:15</small></p>
+    <h2>Lo que pasa mientras nadie contesta</h2>
+    <div class="dia">
+      <article class="momento"><p class="reloj"><time>08:03</time></p><p class="mensaje">¿Cuánto sale la primera consulta?</p><h3>La respuesta que se repite todos los días</h3><p class="cuerpo">Precio, dirección, horario, convenio. Las mismas preguntas ocupan horas de tu equipo.</p></article>
+      <article class="momento"><p class="reloj"><time>10:36</time></p><p class="mensaje">Quedé esperando su respuesta</p><h3>Las herramientas que no se hablan</h3><p class="cuerpo">Agenda, fichas y cobros en sistemas separados. El seguimiento se pierde entre uno y otro.</p></article>
+      <article class="momento"><p class="reloj"><time>11:15</time></p><p class="mensaje">Ya encontré en otro lado, gracias</p><h3>Los minutos que lo deciden</h3><p class="cuerpo">Quien pregunta por una hora está comparando. Contesta primero quien tiene a alguien mirando el teléfono.</p></article>
+      <article class="momento"><p class="reloj"><time>15:30</time></p><p class="mensaje">Se me pasó la hora de hoy, perdón</p><h3>La hora que se olvidó</h3><p class="cuerpo">Sin un recordatorio, el paciente no llega y ese cupo queda vacío.</p></article>
+      <article class="momento"><p class="reloj"><time>16:20</time></p><p class="mensaje">¿Tienen lo que me indicaron la vez pasada?</p><h3>El dato que vive en un papel</h3><p class="cuerpo">Fichas y notas sueltas, sin historial ni continuidad entre una atención y la siguiente.</p></article>
+      <article class="momento"><p class="reloj"><time>22:47</time></p><p class="mensaje">Hola, ¿tienen hora esta semana?</p><h3>El mensaje que nadie responde</h3><p class="cuerpo">Llega de noche, en fin de semana o con la recepción ocupada. Cuando alguien lo abre, la persona ya buscó en otro lado.</p></article>
     </div>
+    <p class="nota">Un día cualquiera, con mensajes de ejemplo</p>
   </div>
 </section>
 
-<section id="sistema" class="track" data-forma="2">
-  <div class="pin"><div class="riel" id="riel">
-    <div class="abre"><h2>De un anuncio a un paciente que vuelve</h2><p class="bajada">Conectamos cuatro etapas para que cada persona que escribe tenga una respuesta, y cada respuesta un resultado que se pueda medir.</p></div>
-    <article class="estacion e0"><div class="obra"><div class="post menta"><img src="assets/img/red-horas.webp" width="512" height="776" alt="" loading="lazy" decoding="async"><small>Anuncio</small><b>Horas disponibles esta semana</b></div></div><div class="texto"><h3>Captación</h3><p>Anuncios en Instagram y Facebook que abren una conversación con la persona correcta.</p><small>Meta Ads y WhatsApp</small></div></article><article class="estacion e1"><div class="obra"><div class="fono "><div class="pantalla"><div class="barra"><i></i><b>Recepción</b><small>en línea</small></div><div class="msgs"><p class="yo">Hola, ¿tienen hora esta semana?</p><p>Hola. Sí, tengo jueves 16:30 o viernes 10:00. ¿Cuál te acomoda?</p><p class="yo">Viernes 10:00</p><p class="ok"><b>Hora agendada</b>Viernes, 10:00</p></div></div></div><p class="nota">Conversación de ejemplo</p></div><div class="texto"><h3>Conversión</h3><p>Un agente responde en segundos, resuelve dudas y ofrece horas.</p><small>n8n, modelos locales y Meta Cloud API</small></div></article><article class="estacion e2"><div class="obra"><div class="ventana"><img src="assets/img/aicoremed-hoy.webp" width="1344" height="840" alt="Pantalla Hoy de AiCoreMed con las horas del día por profesional" loading="lazy" decoding="async"></div></div><div class="texto"><h3>Gestión</h3><p>Agenda, fichas y equipo ordenados, con cada cita ligada a su origen.</p><small>AiCoreMed</small></div></article><article class="estacion e3"><div class="obra"><div class="fono claro"><div class="pantalla"><img src="assets/img/portal-documentos.webp" width="600" height="1237" alt="Certificados del paciente en el Portal" loading="lazy" decoding="async"></div></div></div><div class="texto"><h3>Retención</h3><p>El paciente ve sus citas y documentos, y vuelve sin que nadie lo persiga.</p><small>Portal del Paciente</small></div></article>
+<section id="sistema">
+  <div class="entrada" data-forma="2"><h2>De un anuncio a un paciente que vuelve</h2><p class="bajada">Conectamos cuatro etapas para que cada persona que escribe tenga una respuesta, y cada respuesta un resultado que se pueda medir.</p></div>
+  <div class="track" id="etapas"><div class="pin columnas">
+    <article class="col c0"><h3><a href="#sistema">Captación</a></h3><div class="dentro"><div class="texto"><p>Anuncios en Instagram y Facebook que abren una conversación con la persona correcta.</p><small>Meta Ads y WhatsApp</small></div><div class="obra"><div class="post menta"><img src="assets/img/red-horas.webp" width="512" height="776" alt="" loading="lazy" decoding="async"><small>Anuncio</small><b>Horas disponibles esta semana</b></div></div></div></article>
+    <article class="col c1"><h3><a href="#sistema">Conversión</a></h3><div class="dentro"><div class="texto"><p>Un agente responde en segundos, resuelve dudas y ofrece horas.</p><small>n8n, modelos locales y Meta Cloud API</small></div><div class="obra"><div class="fono "><div class="pantalla"><div class="barra"><i></i><b>Recepción</b><small>en línea</small></div><div class="msgs"><p class="yo">Hola, ¿tienen hora esta semana?</p><p>Hola. Sí, tengo jueves 16:30 o viernes 10:00. ¿Cuál te acomoda?</p><p class="yo">Viernes 10:00</p><p class="ok"><b>Hora agendada</b>Viernes, 10:00</p></div></div></div><p class="nota">Conversación de ejemplo</p></div></div></article>
+    <article class="col c2"><h3><a href="#sistema">Gestión</a></h3><div class="dentro"><div class="texto"><p>Agenda, fichas y equipo ordenados, con cada cita ligada a su origen.</p><small>AiCoreMed</small></div><div class="obra"><div class="ventana"><img src="assets/img/aicoremed-hoy.webp" width="1344" height="840" alt="Pantalla Hoy de AiCoreMed con las horas del día por profesional" loading="lazy" decoding="async"></div></div></div></article>
+    <article class="col c3"><h3><a href="#sistema">Retención</a></h3><div class="dentro"><div class="texto"><p>El paciente ve sus citas y documentos, y vuelve sin que nadie lo persiga.</p><small>Portal del Paciente</small></div><div class="obra"><div class="fono claro"><div class="pantalla"><img src="assets/img/portal-documentos.webp" width="600" height="1237" alt="Certificados del paciente en el Portal" loading="lazy" decoding="async"></div></div></div></div></article>
   </div></div>
 </section>
 
-<section id="productos" class="track" data-forma="3">
-  <div class="pin">
-    <h2 class="oculto">Productos que construimos y operamos</h2>
-    <article class="panel p-aicoremed" id="p-aicoremed"><div class="texto"><p class="estado">En producción</p><h3>AiCoreMed</h3><p class="tag">Gestión clínica para médicos independientes y clínicas.</p><ul><li>Agenda, fichas clínicas y equipo en un solo lugar</li><li>Varios consultorios en la misma plataforma, cada uno con sus datos aislados</li><li>Un asistente de IA que resume, redacta y encuentra información</li></ul><div class="acciones"><a class="btn" href="https://med.aicorebots.com" rel="noopener">Abrir AiCoreMed</a><a class="mas" href="productos/aicoremed/">Ver detalle</a></div></div><div class="obra"><div class="ventana"><img src="assets/img/aicoremed-agenda.webp" width="1344" height="840" alt="Agenda de AiCoreMed con las horas de cuatro profesionales" loading="lazy" decoding="async"></div></div></article><article class="panel p-captacion" id="p-captacion"><div class="texto"><p class="estado">Abriendo cupos piloto</p><h3>Captación 360</h3><p class="tag">Del anuncio a la hora agendada, en una sola conversación.</p><ul><li>Anuncios en Meta que abren WhatsApp, no un formulario</li><li>Un agente que resuelve dudas y ofrece horas al instante</li><li>Cada hora queda ligada a la campaña que la originó</li></ul><div class="acciones"><a class="btn" href="https://captacion360.aicorebots.com" rel="noopener">Abrir Captación 360</a><a class="mas" href="productos/captacion-360/">Ver detalle</a></div></div><div class="obra"><div class="abanico"><div class="post crema"><img src="assets/img/red-visita.webp" width="512" height="776" alt="" loading="lazy" decoding="async"><small>Reel</small><b>Así es tu primera visita</b></div><div class="post hondo"><img src="assets/img/red-lunares.webp" width="512" height="776" alt="" loading="lazy" decoding="async"><small>Reel</small><b>¿Cada cuánto conviene revisar tus lunares?</b></div><div class="post menta"><img src="assets/img/red-horas.webp" width="512" height="776" alt="" loading="lazy" decoding="async"><small>Anuncio</small><b>Horas disponibles esta semana</b></div></div></div></article><article class="panel p-portal" id="p-portal"><div class="texto"><p class="estado">Disponible</p><h3>Portal del Paciente</h3><p class="tag">Citas, recetas y exámenes en el celular del paciente.</p><ul><li>Sin usuario ni contraseña: entra con su número de WhatsApp</li><li>Ve sus citas y pide reprogramar por el mismo canal</li><li>Recetas y exámenes disponibles después de la consulta</li></ul><div class="acciones"><a class="btn" href="https://consultorio.aicorebots.com/portal" rel="noopener">Abrir el portal</a><a class="mas" href="productos/portal-paciente/">Ver detalle</a></div></div><div class="obra"><div class="par"><div class="fono acc"><div class="pantalla"><img src="assets/img/portal-acceso.webp" width="400" height="455" alt="Acceso al Portal del Paciente con el número de teléfono" loading="lazy" decoding="async"></div></div><div class="fono claro"><div class="pantalla"><img src="assets/img/portal-citas.webp" width="600" height="1237" alt="Mis turnos en el Portal del Paciente" loading="lazy" decoding="async"></div></div></div></div></article><article class="panel p-link" id="p-link"><div class="texto"><p class="estado">En construcción</p><h3>AicoreLink</h3><p class="tag">WhatsApp, correo y redes en una sola bandeja.</p><ul><li>Un agente redacta la respuesta con el contexto de cada cliente</li><li>Nada sale sin que una persona lo apruebe</li><li>Cada cliente enciende solo los canales que necesita</li></ul><div class="acciones"><a class="btn" href="productos/aicorelink/">Ver AicoreLink</a></div></div><div class="obra"><div class="bandeja" role="img" aria-label="Boceto de la bandeja de AicoreLink: conversaciones de WhatsApp, correo e Instagram, y un borrador que espera aprobación">
+<section id="productos">
+  <h2>Cinco productos que construimos y operamos</h2>
+  <div class="mosaico">
+    <article class="pieza p-aicoremed" id="p-aicoremed"><div class="texto"><p class="estado">En producción</p><h3>AiCoreMed</h3><p class="tag">Gestión clínica para médicos independientes y clínicas.</p><ul><li>Agenda, fichas clínicas y equipo en un solo lugar</li><li>Varios consultorios en la misma plataforma, cada uno con sus datos aislados</li><li>Un asistente de IA que resume, redacta y encuentra información</li></ul><div class="acciones"><a class="btn" href="https://med.aicorebots.com" rel="noopener">Abrir AiCoreMed</a><a class="mas" href="productos/aicoremed/">Ver detalle</a></div></div><div class="obra"><div class="ventana"><img src="assets/img/aicoremed-agenda.webp" width="1344" height="840" alt="Agenda de AiCoreMed con las horas de cuatro profesionales" loading="lazy" decoding="async"></div></div></article>
+    <article class="pieza p-captacion" id="p-captacion"><div class="texto"><p class="estado">Abriendo cupos piloto</p><h3>Captación 360</h3><p class="tag">Del anuncio a la hora agendada, en una sola conversación.</p><ul><li>Anuncios en Meta que abren WhatsApp, no un formulario</li><li>Un agente que resuelve dudas y ofrece horas al instante</li><li>Cada hora queda ligada a la campaña que la originó</li></ul><div class="acciones"><a class="btn" href="https://captacion360.aicorebots.com" rel="noopener">Abrir Captación 360</a><a class="mas" href="productos/captacion-360/">Ver detalle</a></div></div><div class="obra"><div class="abanico"><div class="post crema"><img src="assets/img/red-visita.webp" width="512" height="776" alt="" loading="lazy" decoding="async"><small>Reel</small><b>Así es tu primera visita</b></div><div class="post hondo"><img src="assets/img/red-lunares.webp" width="512" height="776" alt="" loading="lazy" decoding="async"><small>Reel</small><b>¿Cada cuánto conviene revisar tus lunares?</b></div><div class="post menta"><img src="assets/img/red-horas.webp" width="512" height="776" alt="" loading="lazy" decoding="async"><small>Anuncio</small><b>Horas disponibles esta semana</b></div></div></div></article>
+    <article class="pieza p-portal" id="p-portal"><div class="texto"><p class="estado">Disponible</p><h3>Portal del Paciente</h3><p class="tag">Citas, recetas y exámenes en el celular del paciente.</p><ul><li>Sin usuario ni contraseña: entra con su número de WhatsApp</li><li>Ve sus citas y pide reprogramar por el mismo canal</li><li>Recetas y exámenes disponibles después de la consulta</li></ul><div class="acciones"><a class="btn" href="https://consultorio.aicorebots.com/portal" rel="noopener">Abrir el portal</a><a class="mas" href="productos/portal-paciente/">Ver detalle</a></div></div><div class="obra"><div class="par"><div class="fono acc"><div class="pantalla"><img src="assets/img/portal-acceso.webp" width="400" height="455" alt="Acceso al Portal del Paciente con el número de teléfono" loading="lazy" decoding="async"></div></div><div class="fono claro"><div class="pantalla"><img src="assets/img/portal-citas.webp" width="600" height="1237" alt="Mis turnos en el Portal del Paciente" loading="lazy" decoding="async"></div></div></div></div></article>
+    <article class="pieza p-link" id="p-link"><div class="texto"><p class="estado">En construcción</p><h3>AicoreLink</h3><p class="tag">WhatsApp, correo y redes en una sola bandeja.</p><ul><li>Un agente redacta la respuesta con el contexto de cada cliente</li><li>Nada sale sin que una persona lo apruebe</li><li>Cada cliente enciende solo los canales que necesita</li></ul><div class="acciones"><a class="btn" href="productos/aicorelink/">Ver AicoreLink</a></div></div><div class="obra"><div class="bandeja" role="img" aria-label="Boceto de la bandeja de AicoreLink: conversaciones de WhatsApp, correo e Instagram, y un borrador que espera aprobación">
 <ul><li class="act"><b>Camila Reyes</b><span>¿Me envían la cotización?</span><small>Correo</small></li><li><b>Jorge Soto</b><span>Nota de voz, 0:18</span><small>WhatsApp</small></li><li><b>Paula Vera</b><span>¿Tienen horas en enero?</span><small>Instagram</small></li><li><b>Andrés Molina</b><span>Gracias, quedo atento</span><small>WhatsApp</small></li></ul>
-<div><p>Hola, vi su servicio y necesito una cotización para dos personas. ¿Me la envían?</p><div class="borrador"><small>Borrador del agente</small><p>Hola, Camila. Claro que sí. Para prepararla necesito saber qué fechas les acomodan. ¿Me las cuentas?</p><span><i>Aprobar y enviar</i><i>Editar</i></span></div></div></div></div></article><article class="panel p-iapo" id="p-iapo"><div class="texto"><p class="estado">Comunidad</p><h3>iapo.cl</h3><p class="tag">Tips, prompts y repositorios de IA en español.</p><ul><li>Prompts listos para copiar y adaptar a tu trabajo</li><li>Skills y repositorios que usamos a diario, sin jerga</li><li>Una comunidad para quienes quieren usar IA en su negocio</li></ul><div class="acciones"><a class="btn" href="https://iapo.cl" rel="noopener">Abrir iapo.cl</a><a class="mas" href="productos/iapo/">Ver detalle</a></div></div><div class="obra"><div class="hojas"><div><small>Prompt</small><b>Resumen de ficha clínica para el profesional</b><i></i><i></i><i></i></div><div><small>Artículo</small><b>Cómo automatizamos WhatsApp para clínicas</b><i></i><i></i><i></i></div><div><small>Prompt</small><b>Calificación de leads por WhatsApp</b><i></i><i></i><i></i></div></div></div></article>
-    <nav class="indice" id="indice" aria-label="Productos"><a href="#p-aicoremed">AiCoreMed</a><a href="#p-captacion">Captación 360</a><a href="#p-portal">Portal del Paciente</a><a href="#p-link">AicoreLink</a><a href="#p-iapo">iapo.cl</a></nav>
+<div><p>Hola, vi su servicio y necesito una cotización para dos personas. ¿Me la envían?</p><div class="borrador"><small>Borrador del agente</small><p>Hola, Camila. Claro que sí. Para prepararla necesito saber qué fechas les acomodan. ¿Me las cuentas?</p><span><i>Aprobar y enviar</i><i>Editar</i></span></div></div></div></div></article>
+    <article class="pieza p-iapo" id="p-iapo"><div class="texto"><p class="estado">Comunidad</p><h3>iapo.cl</h3><p class="tag">Tips, prompts y repositorios de IA en español.</p><ul><li>Prompts listos para copiar y adaptar a tu trabajo</li><li>Skills y repositorios que usamos a diario, sin jerga</li><li>Una comunidad para quienes quieren usar IA en su negocio</li></ul><div class="acciones"><a class="btn" href="https://iapo.cl" rel="noopener">Abrir iapo.cl</a><a class="mas" href="productos/iapo/">Ver detalle</a></div></div><div class="obra"><div class="hojas"><div><small>Prompt</small><b>Resumen de ficha clínica para el profesional</b><i></i><i></i><i></i></div><div><small>Artículo</small><b>Cómo automatizamos WhatsApp para clínicas</b><i></i><i></i><i></i></div><div><small>Prompt</small><b>Calificación de leads por WhatsApp</b><i></i><i></i><i></i></div></div></div></article>
   </div>
 </section>
 
-<section id="infraestructura" class="track" data-forma="4">
-  <div class="pin wrap"><div class="texto">
+<section id="infraestructura" data-forma="3">
+  <div class="texto">
     <h2>Corre en servidores propios, con nuestro equipo a cargo</h2>
     <p class="bajada">Construimos los sistemas y también los operamos todos los días.</p>
     <dl class="lista">
@@ -97,26 +107,24 @@
       <div><dt>Cada cliente, aislado</dt><dd>Tus datos no se mezclan con los de otro negocio.</dd></div>
       <div><dt>Probado antes de llegar a tu equipo</dt><dd>Cada cambio se despliega y se revisa primero.</dd></div>
     </dl>
-  </div></div>
+  </div>
 </section>
 
-<section id="metodo" class="wrap metodo" data-forma="5">
-  <div class="fija"><h2>Partimos por el proceso, no por la herramienta</h2><p class="bajada">Si automatizarlo no vale la pena, te lo decimos.</p></div>
+<section id="metodo" data-forma="4">
+  <div class="cabeza"><h2>Partimos por el proceso, no por la herramienta</h2><p class="bajada">Si automatizarlo no vale la pena, te lo decimos.</p></div>
   <ol id="pasos"><li><h3>Diagnóstico</h3><p>Mapeamos dónde se pierden horas, pacientes y clientes, con tu equipo y tus datos reales.</p></li><li><h3>Piloto funcional</h3><p>Levantamos un primer flujo que ya atiende mensajes de verdad.</p></li><li><h3>Despliegue</h3><p>Conectamos WhatsApp, correo y agenda sobre infraestructura dedicada, con tu marca al frente.</p></li><li><h3>Medición y ajuste</h3><p>Miramos conversaciones, citas, asistencia y costo por cliente agendado. Si un número no se mueve, cambiamos el flujo.</p></li></ol>
 </section>
 
-<section id="preguntas" class="wrap preguntas" data-forma="5">
-  <h2>Preguntas frecuentes</h2>
+<section id="preguntas" class="preguntas">
+  <div class="wrap"><h2>Preguntas frecuentes</h2>
   <div><details><summary>¿Solo trabajan con clínicas?</summary><p>No. Nuestro foco es la atención por WhatsApp, que comparten casi todos los negocios de servicios. La ficha y las recetas son propias de AiCoreMed. El resto sirve a cualquier negocio que atienda por mensajes.</p></details><details><summary>¿Necesito saber programar?</summary><p>No. El trabajo técnico lo hacemos nosotros. De tu parte necesitamos acceso a lo que ya usas y tu criterio profesional.</p></details><details><summary>¿Cuál elijo, AiCoreMed o Captación 360?</summary><p>Si ya tienes la agenda llena, empieza por AiCoreMed, que ordena lo que tienes. Si te sobran horas, por Captación 360, que trae pacientes nuevos.</p></details><details><summary>¿Por dónde parto?</summary><p>Escríbenos por WhatsApp y cuéntanos en un párrafo cómo atiendes hoy. En una conversación de 20 minutos te decimos qué producto te sirve y cuál todavía no.</p></details><a class="mas" href="faq/">Ver todas las preguntas</a></div>
-</section>
+</div></section>
 
-<section id="contacto" class="cierre" data-forma="6">
-  <div class="wrap">
-    <h2>¿Qué proceso te gustaría que funcione solo?</h2>
-    <p class="bajada">Cuéntanos dónde se te va el tiempo. En 20 minutos te decimos si vale la pena automatizarlo.</p>
-    <a class="btn grande" href="https://wa.me/56975680702?text=Hola%2C%20quiero%20conversar%20sobre%20automatizar%20mi%20negocio" target="_blank" rel="noopener">Hablar por WhatsApp</a>
-    <p class="correo">También puedes escribir a <a href="mailto:contacto@aicorebots.com">contacto@aicorebots.com</a></p>
-  </div>
+<section id="contacto" class="cierre" data-forma="5">
+  <h2>¿Qué proceso te gustaría que funcione solo?</h2>
+  <p class="bajada">Cuéntanos dónde se te va el tiempo. En 20 minutos te decimos si vale la pena automatizarlo.</p>
+  <a class="btn grande" href="https://wa.me/56975680702?text=Hola%2C%20quiero%20conversar%20sobre%20automatizar%20mi%20negocio" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+  <p class="correo">También puedes escribir a <a href="mailto:contacto@aicorebots.com">contacto@aicorebots.com</a></p>
 </section>
 </main>
 
