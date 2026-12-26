@@ -101,7 +101,7 @@ Ver detalle Disponible
 Citas, recetas y exámenes en el celular del paciente.
 
 - Sin usuario ni contraseña: entra con su número de WhatsApp
-- Ve sus citas y pide reprogramar por el mismo canal
+- Toma hora al momento y pide cambios por el mismo canal
 - Recetas y exámenes disponibles después de la consulta
 Abrir el portal: https://consultorio.aicorebots.com/portal
 Ver detalle En construcción
@@ -190,135 +190,68 @@ Agentes de IA y automatización para clínicas y negocios. Viña del Mar, Chile.
 https://aicorebots.com/productos/
 ================================================================================
 
-Productos: AiCoreMed, Captación 360, Portal del Paciente y más
+Productos: AiCoreMed, Captación 360, Portal del Paciente y más | Aicore Agency
 
-# Cinco herramientas, un mismo pulso.
+# ¿Qué te está quitando tiempo?
 
-Cada producto funciona por su cuenta. Juntos cubren el camino completo: desde la
-persona que escribe por WhatsApp hasta el paciente que vuelve a la clínica.
+Cada producto nace de un problema concreto. Parte por el que reconozcas.
 
-Mapa de cómo se conectan los productos:
+AiCoreMed, en producción
 
-- Captación 360 — Trae pacientes nuevos
-- Portal del Paciente — Los retiene
-- AiCoreMed — Ordena la clínica
-- AicoreLink — Mensajería con agentes
-- iapo.cl — Comunidad de IA
+## Deja de buscar la ficha mientras el paciente espera
 
-Recorrido del paciente; se complementa.
-
-## AiCoreMed
-
-Estado: en producción.
-
-El sistema que ordena tu consultorio o tu clínica.
-
-Gestión clínica en la nube, hecha en Chile para médicos independientes y clínicas
-pequeñas y medianas. Reúne agenda, fichas y equipo, y suma inteligencia artificial
-donde de verdad ahorra tiempo.
-
-- Agenda y fichas clínicas: en un solo lugar, sin planillas sueltas.
-- Varias clínicas en una plataforma, cada una con sus datos aislados de las demás.
-- Asistente de IA: para resumir, redactar y encontrar información.
-- Pensado para WhatsApp, el canal por el que hoy agenda tu paciente.
-
-Ideal para: Médicos independientes y clínicas de 1 a 10 profesionales.
-Se conecta con: Captación 360 y Portal del Paciente.
-Datos: Multi-tenant, sobre infraestructura propia.
+Agenda, fichas y equipo en una sola pantalla, con un asistente que resume, redacta y encuentra.
 
 Abrir AiCoreMed: https://med.aicorebots.com
 
-## Captación 360
+Captación 360, abriendo cupos piloto
 
-Estado: abriendo cupos piloto.
+## El anuncio funciona. Falta que alguien conteste a tiempo
 
-Pacientes nuevos cada mes, con gestión y retención automatizadas.
+Anuncios, un agente que agenda por WhatsApp y el origen de cada hora.
 
-Un sistema de crecimiento, no solo un software. Une anuncios, un agente de
-conversación, AiCoreMed y el Portal del Paciente para que cada persona que escribe
-reciba respuesta y cada respuesta se pueda medir.
+Conocer el sitio: https://captacion360.aicorebots.com
 
-- Captación: Anuncios en Meta con Click-to-WhatsApp que abren una conversación, no
-  un formulario que nadie responde.
-- Conversión: Un agente califica al interesado, resuelve dudas y ofrece horas en
-  segundos.
-- Gestión: AiCoreMed ordena agenda y equipo; cada cita queda ligada a su campaña.
-- Retención: El Portal del Paciente mantiene citas y documentos a mano para que
-  vuelva.
+Portal del Paciente, disponible
 
-Ideal para: Especialistas privados: odontología estética, medicina estética y
-dermatología, oftalmología, kinesiología y psicología.
-Qué mides: Conversaciones por WhatsApp, horas agendadas por campaña, asistencia y
-costo por paciente agendado.
-Incluye: AiCoreMed y Portal del Paciente.
+## Que tu recepción deje de contestar siempre lo mismo
 
-Conocer Captación 360: https://captacion360.aicorebots.com
-
-## Portal del Paciente
-
-Estado: disponible.
-
-Citas, recetas y exámenes en el celular del paciente.
-
-Un portal liviano y sin contraseñas. El paciente entra desde WhatsApp, ve lo que
-necesita y, si quiere cambiar una hora, la solicitud le llega a la clínica por el
-mismo canal que ya usa.
-
-- Mis citas: Próximas y pasadas, con reprogramación por WhatsApp.
-- Mis documentos: Recetas y exámenes disponibles después de la consulta.
-- Historial básico: Un resumen simple, sin exponer más de lo necesario.
-- Sin usuario ni contraseña: El acceso llega por WhatsApp.
-
-Ideal para: Clínicas que quieren menos llamadas para confirmar y reprogramar.
-Se conecta con: AiCoreMed. Es parte de Captación 360.
+El paciente toma hora y encuentra sus citas, recetas y exámenes, sin claves.
 
 Abrir el portal: https://consultorio.aicorebots.com/portal
 
-## AicoreLink
+AicoreLink, en construcción
 
-Estado: en construcción.
+## Te escriben por todos lados. Responde desde uno solo
 
-Mensajería con agentes para WhatsApp, correo y redes.
+WhatsApp, correo y redes en una bandeja. Nada sale sin tu aprobación.
 
-Una plataforma modular que reúne WhatsApp, correo con IA y mensajes de redes
-sociales en un solo lugar. Se despliega por cliente y cada módulo se enciende solo
-si se necesita.
+iapo.cl, comunidad
 
-- WhatsApp en texto y voz: El agente entiende notas de voz y responde.
-- Correo con IA: Borradores y respuestas que tu equipo revisa y envía.
-- Redes sociales: Mensajes directos en la misma bandeja.
-- Módulos por cliente: Pagas y activas solo lo que usas.
+## IA explicada en español, lista para copiar y usar hoy
 
-Ideal para: Negocios que reciben muchos mensajes por varios canales y no quieren
-perder ninguno.
-Estado: Estamos construyéndolo por fases. Escríbenos si quieres ser de los primeros
-en probarlo.
-
-## iapo.cl
-
-Estado: comunidad.
-
-Tips, prompts y repositorios de IA en español.
-
-Un lugar para aprender inteligencia artificial haciendo. Compartimos lo que usamos a
-diario en Aicore, explicado sin jerga y listo para copiar y adaptar a tu trabajo.
-
-- Prompts listos: Para atención al cliente, contenido, ventas y administración.
-- Skills y repositorios: Herramientas que puedes instalar o clonar hoy.
-- Tips prácticos: Trucos cortos para sacarle más partido a la IA.
-
-Ideal para: Quienes quieren usar IA en su negocio sin ser programadores.
-Se complementa con: AiCoreMed y el resto de los productos.
+Prompts, herramientas y consejos. Gratis y sin registro.
 
 Visitar iapo.cl: https://iapo.cl
 
+## Funcionan solos y también encadenados
+
+Captación 360 ya incluye AiCoreMed y el Portal del Paciente. AicoreLink e iapo.cl sirven a cualquier negocio.
+
+Alguien escribe. Llega desde un anuncio a WhatsApp
+
+Recibe una hora. El agente responde y agenda
+
+Se atiende. Su ficha queda en AiCoreMed
+
+Vuelve. Con sus citas en el portal
+
 ## ¿No sabes con cuál partir?
 
-Cuéntanos cómo trabajas hoy. En 20 minutos te decimos qué producto te sirve y cuál
-todavía no.
+Cuéntanos cómo trabajas hoy. En 20 minutos te decimos qué producto te sirve y cuál todavía no.
 
-Escribir por WhatsApp: https://wa.me/56975680702
-contacto@aicorebots.com
+Escribir por WhatsApp: https://wa.me/56975680702?text=Hola%2C%20quiero%20conversar%20sobre%20sus%20productos
+contacto@aicorebots.com: mailto:contacto@aicorebots.com
 
 ================================================================================
 https://aicorebots.com/productos/aicoremed/
@@ -326,111 +259,94 @@ https://aicorebots.com/productos/aicoremed/
 
 AiCoreMed: software de gestión clínica con IA | Aicore Agency
 
-# AiCoreMed: software de gestión clínica con IA
+Producto: AiCoreMed. Estado: En producción.
 
-El sistema que ordena tu consultorio o tu clínica
+# Deja de buscar la ficha mientras el paciente espera
 
-Agenda, fichas y equipo en un solo lugar, con un asistente de IA que hace el trabajo repetitivo por ti. Hecho en Chile, pensado para trabajar por WhatsApp.
+Agenda, fichas y equipo en una sola pantalla, con un asistente de IA que resume, redacta y encuentra. Tú atiendes, revisas y firmas.
 
-En producción
+Pedir una demostración: https://wa.me/56975680702?text=Hola%2C%20quiero%20una%20demostraci%C3%B3n%20de%20AiCoreMed
+Abrir AiCoreMed: https://med.aicorebots.com
 
-## El problema no es la falta de horas, es que nadie las encuentra
+## Dónde se va el tiempo de una consulta
 
-Un consultorio no se cae por falta de pacientes. Se cae por las dos horas que se van en buscar la ficha de un paciente que atiende cada veinte minutos, en confirmar por teléfono lo que ya estaba anotado, en reconstruir un historial que nadie dejó ordenado. Ese trabajo no aparece en ningún plan de negocio y aun así decide si el mes cierra bien o mal.
+Seis momentos que se repiten en consultas de uno a diez profesionales, y cómo cambian.
 
-La promesa de AiCoreMed es angosta a propósito: que la agenda, la ficha clínica y la información del equipo dejen de estar repartidos. No prometemos más pacientes. Prometemos que el tiempo que hoy se pierde buscando datos se devuelva a la atención.
+### La agenda dice una hora y el cuaderno dice otra
 
-Y hay una segunda razón, más silenciosa. Casi todas las clínicas chilenas agendan por WhatsApp. Cualquier sistema que no hable ese idioma termina siendo un segundo lugar donde nadie mira. AiCoreMed se integra con el canal real en vez de reemplazarlo.
+Agenda, fichas y equipo comparten la misma información. Lo que cambia una persona lo ven todas.
 
-## Para quién es, y para quién no
+### Terminas de atender y recién empiezas a escribir
 
-Es para médicos independientes y para clínicas de uno a diez profesionales. El tamaño no es un capricho estadístico: es el punto donde la agenda, las fichas y el equipo siguen siendo manejables por una o dos personas y todavía no hay una persona dedicada a que nada se caiga.
+El asistente deja la nota redactada a partir de la consulta. Tú corriges y firmas.
 
-No es para ti si tienes un hospital con departamentos estructurados y personal administrativo dedicado, porque ahí el problema son los procesos internos y esto es solo una pieza del rompecabezas. Tampoco es para consultorios que no usan ficha clínica en ningún sentido: no hay nada que ordenar y el sistema no aporta.
+### “¿Qué me recetó la última vez?”
 
-Y conviene decirlo claro: no es un producto para quien busca replacear un software clínico que ya le funciona y conoce todo su equipo. Cambiar de sistema clínico cuesta tiempo real, y si el tuyo anda bien, la decisión honesta es no cambiar.
+Le preguntas a la ficha en palabras simples. La respuesta viene con la fecha de la atención, para que la verifiques.
 
-## Cómo funciona, paso por paso
+### Confirmar las horas de mañana, una llamada a la vez
 
-El flujo real es este, y funciona con las herramientas que ya tienes:
+La confirmación sale por WhatsApp. Si el paciente necesita cambiar la hora, lo pide ahí mismo y se refleja en la agenda.
 
-- El paciente escribe por WhatsApp, como escribe hoy. No cambia de app ni aprende nada nuevo.
-- El sistema conecta esa conversación con la ficha del paciente y con la agenda del profesional, no en un chat paralelo sino sobre los datos reales.
-- La IA de Aicore trabaja en segundo plano. Resume una consulta, redacta la nota a partir de lo que se conversó y recupera un antecedente cuando alguien pregunta.
-- Lo que la IA produce queda en la ficha, listo para que el profesional lo revise y lo firme. Nada se archiva sin que alguien lo mire.
-- Cuando llega una hora, el paciente recibe la confirmación por el mismo WhatsApp. Si necesita cambiarla, la solicitud vuelve al mismo canal y se refleja en la agenda.
+### ¿Y si la IA se equivoca?
 
-La IA corre en un VPS privado, junto con el resto del sistema, y no en una API externa. Ninguna ficha clínica sale de nuestros servidores para que un modelo de terceros la procese. Eso no es un detalle técnico: es la diferencia entre una clínica que puede decir que sí y una que tiene que pedir permiso.
+Lo que escribe queda como borrador. Sin la firma del profesional no entra a la ficha, y tampoco agenda por su cuenta.
 
-## Qué incluye
+### ¿Quién más puede ver las fichas de mis pacientes?
 
-- Agenda y fichas clínicas en un solo lugar. Sin planillas sueltas, sin un cuaderno y un sistema que nunca coinciden.
-- Varias clínicas en una plataforma. Cada una con sus datos aislados de las demás, como si fueran sistemas separados.
-- Asistente de IA. Para resumir, redactar y encontrar información dentro de las fichas.
-- Integración con WhatsApp. El canal por el que tu paciente agenda hoy queda conectado a la agenda de verdad.
-- Datos multi-tenant sobre infraestructura propia. Aislamiento entre clínicas, cifrado en tránsito y reposo, respaldos diarios.
+Todo vive en un VPS privado, también la IA. Los datos van cifrados, con respaldo diario y bajo la Ley 19.628.
 
-## Qué no incluye
+## Te sirve si
 
-### Los límites, por escrito
+- Atiendes por tu cuenta o en una clínica de hasta diez profesionales
+- Tus pacientes ya te escriben por WhatsApp
+- Hoy usas planillas, papel o varios sistemas a la vez
 
-No reemplaza el juicio clínico. La IA redacta y ordena. La firma, el diagnóstico y la indicación siguen siendo del profesional tratante, siempre.
+## Lo que no hace
 
-No es un sistema de imagen ni de laboratorio. Si tu clínica necesita integrar SAD, RIS o un laboratorio externo con intercambio estructurado, eso se conversa aparte y no viene incluido.
+- No reemplaza tu criterio: diagnóstico, indicación y firma son tuyos
+- No integra imágenes ni laboratorio; se evalúa aparte
+- No carga tu historial antiguo de forma automática; se cotiza aparte
+- No incluye equipos ni licencias de terceros
+- Si tu sistema actual funciona bien, no conviene cambiarlo
 
-No migra tu historia clínica automáticamente. Si vienes de otro sistema y quieres el historial histórico, esa carga se cotiza por separado.
+## El precio depende de tres cosas
 
-No incluye hardware, impresoras ni configuradores de laboratorio. Tampoco incluye licencias de terceros que hoy ya pagas.
+No cobramos por usar la IA ni por la cantidad de horas que agendas.
 
-No sustituye el resguardo físico que ya tienes. Nosotros respaldamos; el respaldo en papel de tu consulta sigue siendo tuyo.
+- Profesionales: Cuántas agendas y perfiles se administran.
 
-## Si tu problema es conseguir pacientes, esto no es lo que buscas
+- Sedes: Una clínica o varias, cada una aislada.
 
-Conviene decirlo antes de que lo descubras en una demostración. AiCoreMed ordena lo que ya tienes. Si el cuello de botella es que entran seis consultas al mes y necesitas veinte, ordenar seis consults no sirve de nada.
+- Tus datos de hoy: Partir de cero es más simple que traer un historial.
 
-Para eso existe Captación 360, que une anuncios, un agente de conversación y la agenda para medir de dónde viene cada paciente nuevo. Y si lo que más te pesa es el tiempo que se va en confirmar y reprogramar, el Portal del Paciente reduce esas llamadas por sí solo.
+## Antes de decidir
 
-**Captación 360** - Si te faltan pacientes, no horas para atenderlos.
+### ¿La IA puede agendar o cambiar una hora sola?
 
-**Portal del Paciente** - Si gastas el día en confirmaciones por teléfono.
+Puede proponer una hora y escribirle al paciente. La disponibilidad la define la agenda real: si la hora está tomada, no se ofrece.
 
-**AicoreLink** - Si el problema son los mensajes que entran por correo y redes.
+### ¿Mis datos pasan por una IA externa?
 
-**iapo.cl** - Si quieres aprender a usar IA antes de contratar nada.
+No. El modelo corre en el mismo VPS privado que el resto del sistema.
 
-## Qué determina el precio
+### ¿Mis pacientes tienen que instalar algo?
 
-No publicamos cifras porque no serían ciertas para ti. El precio se calcula sobre tres cosas concretas, y estas son las únicas que lo mueven:
+No. Siguen escribiendo por WhatsApp, como hoy.
 
-- Cantidad de profesionales
+## Si lo que te duele es otra cosa
 
-Cuántas agendas y cuántos perfiles de equipo se administran.
+- Te sobran horas y los mensajes se enfrían: Captación 360
+- El teléfono no para por lo mismo de siempre: Portal del Paciente
+- Te escriben por varios canales y algo se pierde: AicoreLink
+- Quieres aprender a usar IA por tu cuenta: iapo.cl
 
-- Cantidad de sedes
+## Muéstranos cómo trabajas hoy
 
-Si es una clínica o son varias. Cada sede queda aislada de las demás.
+Cuéntanos cuántos profesionales son y qué sistema usan. En 20 minutos te decimos si AiCoreMed te sirve.
 
-- Estado actual de los datos
-
-Partir de cero es más rápido que migrar un historial histórico.
-
-Lo que no cambia el precio: cuántas horas agendas, si la consulta dura quince minutos o una hora, o si el paciente escribe mucho. No cobramos por uso de la IA.
-
-## La pregunta que más nos hacen: ¿y si el asistente se equivoca?
-
-Es la pregunta correcta y no tiene una respuesta de folleto. Estas son las tres cosas que operan en verdad:
-
-Primero, la IA no firma nada. Todo lo que produce queda en estado de borrador en la ficha. Un profesional tiene que revisarlo y validarlo antes de que forme parte del historial. Si nadie lo valida, no existe como ficha.
-
-Segundo, la IA no agenda por su cuenta. Puede proponer una hora y escribir al paciente, pero la disponibilidad la define la agenda real, no el modelo. Si la hora está tomada, la propuesta simplemente no existe.
-
-Tercero, corre donde nosotros la vemos. La IA vive en nuestra infraestructura y operamos bajo la Ley 19.628. Esto no vuelve perfecto al sistema, pero sí permite que sepas exactamente dónde están tus datos, quién los ve y que no están en un servidor ajeno sin que lo sepas.
-
-Y si algún día un paciente o un inspector pregunta, la respuesta no es una promesa: es que puedes mostrarle dónde vive la información.
-
-## ¿Quieres ver AiCoreMed con datos tuyos?
-
-Cuéntanos cuántos profesionales atiende tu consultorio y qué sistema usas hoy. En 20 minutos te decimos si AiCoreMed te sirve o si de verdad necesitas otra cosa.
+Pedir una demostración: https://wa.me/56975680702?text=Hola%2C%20quiero%20una%20demostraci%C3%B3n%20de%20AiCoreMed
+Abrir AiCoreMed: https://med.aicorebots.com
 
 ================================================================================
 https://aicorebots.com/productos/captacion-360/
@@ -438,110 +354,94 @@ https://aicorebots.com/productos/captacion-360/
 
 Captación 360: pacientes nuevos por WhatsApp | Aicore Agency
 
-# Captación 360: pacientes nuevos cada mes
+Producto: Captación 360. Estado: Abriendo cupos piloto.
 
-Captación, conversión, gestión y retención, medidas juntas
+# El anuncio funciona. Falta que alguien conteste a tiempo
 
-Un sistema de crecimiento, no solo un software: une anuncios, un agente de conversación, la agenda y la retención en un mismo recorrido que puedes medir de punta a punta.
+Une tus anuncios, un agente que responde y agenda por WhatsApp, y la gestión de cada paciente. Sabes qué campaña trajo cada hora.
 
-Abriendo cupos piloto
+Ser clínica piloto: https://wa.me/56975680702?text=Hola%2C%20quiero%20ser%20cl%C3%ADnica%20piloto%20de%20Captaci%C3%B3n%20360
+Conocer Captación 360: https://captacion360.aicorebots.com
 
-## El problema no es que nadie escriba. Es que nadie responde a tiempo
+## Dónde se pierde el paciente que ya pagaste por traer
 
-Casi todos los especialistas que revisamos tienen el mismo problema y no lo ven como un problema. Pagan un anuncio que funciona, reciben los mensajes, y creen que están captando pacientes. En la práctica están captando lo que un contestador automático responde en la primera hora. El resto se pierde, sin fecha ni rastro.
+Del anuncio a la segunda visita hay seis puntos donde se puede perder. Captación 360 se ocupa de cada uno.
 
-La diferencia entre una clínica que crece y una que no crece casi nunca está en el presupuesto del anuncio. Está en los minutos que pasan entre el mensaje del paciente y la respuesta. En odontología, cinco minutos. En una tarde de domingo, cinco horas.
+### Escriben el domingo y les contestan el lunes
 
-Captación 360 existe para cerrar ese hueco. La promesa no es más pacientes en abstracto: es que cada conversación termine en una hora efectivamente ocupada, y que sepas cuánto costó.
+El agente responde en segundos, también de noche y en fin de semana, y ofrece horas de tu agenda real.
 
-## Para quién es, y para quién no
+### Agendas a alguien que buscaba otra cosa
 
-Es para el especialista privado que trabaja con agenda propia y necesita un volumen constante de pacientes nuevos: odontología estética, medicina estética y dermatología, oftalmología, kinesiología y psicología.
+El agente pregunta primero lo que tú definiste. Ofrece una hora solo a quien corresponde.
 
-El perfil es más específico de lo que parece. Necesitas un tratamiento que se pueda agendar en una consulta de quince o veinte minutos, un precio que se pueda comunicar por mensaje sin letras chicas, y una agenda con horas libres reales. Si tu consulta dura dos horas y se coordina con un equipo entero, la mecánica de este sistema no te sirve.
+### No sabes qué anuncio trajo a cada paciente
 
-No es para clínicas que ya tienen lista de espera. Si no puedes atender a quien te pide hora, gastar en captarlos es la forma más cara de no resolver nada.
+Cada hora queda ligada a la campaña que la originó. Dejas de invertir a ciegas.
 
-Tampoco es para quien no quiere medir. Si la idea de saber cuánto cuesta cada paciente agendado te incomoda, este sistema te va a incomodar de verdad.
+### El reporte habla de clics y tú necesitas horas ocupadas
 
-## Cómo funciona: cuatro capas encadenadas
+El panel sigue a cada persona desde el anuncio hasta la consulta y calcula cuánto costó cada paciente agendado.
 
-El recorrido completo es este, y cada capa deja un registro que se puede revisar:
+### La hora quedó tomada y no llegó nadie
 
-- Captación. Un anuncio en Meta con Click-to-WhatsApp. El paciente no llena un formulario: abre una conversación, que es el único formato donde la mayoría responde de verdad.
-- Conversión. Un agente de conversación atiende en segundos, resuelve las dudas frecuentes de tu servicio, califica al interesado y ofrece horas concretas de tu agenda real.
-- Gestión. La cita queda registrada en AiCoreMed y ligada a la campaña que la trajo. No hay una caja de Pandora de teléfonos sin origen.
-- Retención. El Portal del Paciente deja las citas, las recetas y los exámenes a mano, para que el motivo de volver sea el sistema y no tu memoria.
+El paciente confirma por WhatsApp. El panel registra quién llegó, no solo quién reservó, para corregir el filtro o el anuncio.
 
-Lo que cierra el circuito es la medición. De cada campaña puedes saber cuántas conversaciones hubo, cuántas horas se agendaron, cuántas consultas llegaron de verdad y cuánto costó cada paciente agendado.
+### Vino una vez y no supiste más
 
-## Qué incluye
+AiCoreMed y el Portal del Paciente vienen incluidos: sus citas y documentos quedan a mano para volver.
 
-- Campañas en Meta con Click-to-WhatsApp. Conversaciones en lugar de formularios que nadie responde.
-- Agente de conversación que agenda. Responde, califica y ofrece horas reales, también fuera del horario de atención.
-- AiCoreMed y Portal del Paciente incluidos. No son extras: son las capas de gestión y retención de este mismo recorrido.
-- Cita ligada a su campaña. Puedes saber de dónde vino cada paciente y cuánto costó traerlo.
-- Panel de métricas. Conversaciones por WhatsApp, horas agendadas por campaña, asistencia y costo por paciente agendado.
+## Te sirve si
 
-## Qué no incluye
+- Eres especialista privado y tienes horas libres reales
+- Tu primera consulta se puede agendar por mensaje: estética, dermatología, odontología, oftalmología, kinesiología o psicología
+- Ya inviertes en anuncios o estás por empezar
 
-### Los límites, por escrito
+## Lo que no hace
 
-No garantiza un número de pacientes. Cualquiera que te prometa un volumen fijo te está vendiendo algo. Lo que prometemos es que la demanda que genere tu anuncio se responde y se mide.
+- No garantiza un número de pacientes
+- No adivina tu filtro: lo escribimos contigo al partir
+- No incluye producir los anuncios; se cotiza aparte
+- No opera fuera de Meta y WhatsApp
+- Si tienes lista de espera, no necesitas captar más
 
-No reemplaza tu criterio sobre el paciente. El agente califica con la información que le des. Si tu filtro de admisión no está escrito en las respuestas, el agente no lo va a adivinar.
+## El precio depende de tres cosas
 
-No incluye la producción de los anuncios. Diseño, textos y tratamiento de las campañas se cotizan aparte si los necesitas.
+Cobramos por operar el sistema, no por paciente atendido.
 
-No opera fuera de Meta Ads ni de WhatsApp. Hoy es el canal donde está la demanda de estos servicios en Chile; si el tuyo es otro, se conversa antes de firmar cualquier cosa.
+- Tu inversión en anuncios: El sistema se dimensiona a ese monto.
 
-No cubre la primera atención clínica. La consulta es tuya y con tu tiempo. El sistema trabaja hasta la puerta.
+- Tus horas libres: Cuántos pacientes nuevos puedes recibir de verdad.
 
-## Si no tienes presupuesto para anuncios, esto no es para ti
+- Lo que hay que responder: Cuántas dudas aparecen antes de poder agendar.
 
-Captación 360 gasta en adquisición. Si todavía no estás invirtiendo en publicidad y tu problema es otro, empezar por acá es empezar por el costoso.
+## Antes de decidir
 
-Si lo que te falta es ordenar lo que ya tienes, empieza por AiCoreMed: agenda, fichas y equipo en un solo lugar, sin depender de un peso invertido en publicidad. Y si lo que te pesa es el volumen de llamadas para confirmar y reprogramar, el Portal del Paciente es un paso más chico y más barato.
+### ¿Y si agenda a gente que no se presenta?
 
-**AiCoreMed** - Para ordenar agenda y fichas, sin gastar en anuncios.
+Por eso el filtro se escribe antes y la asistencia se mide después. Si un anuncio trae personas que no llegan, se ve en el panel y se cambia.
 
-**Portal del Paciente** - Para dejar de confirmar citas por teléfono.
+### ¿Tengo que contratar AiCoreMed aparte?
 
-**AicoreLink** - Para el correo y los mensajes de redes que entran aparte.
+No. AiCoreMed y el Portal del Paciente son parte de Captación 360.
 
-**iapo.cl** - Para aprender el método antes de contratarlo.
+### ¿Qué necesito para partir?
 
-## Qué determina el precio
+Una agenda con horas libres, un presupuesto para anuncios y tus criterios para aceptar un paciente nuevo.
 
-El precio de Captación 360 no es una tarifa fija, y tampoco incluye una promesa de retorno. Se determina por tres cosas que puedes verificar en una conversación antes de firmar:
+## Si lo que te duele es otra cosa
 
-- Presupuesto publicitario
+- Buscar fichas te quita tiempo de consulta: AiCoreMed
+- El teléfono no para por lo mismo de siempre: Portal del Paciente
+- Te escriben por varios canales y algo se pierde: AicoreLink
+- Quieres aprender a usar IA por tu cuenta: iapo.cl
 
-Cuánto vas a invertir en Meta cada mes. El sistema se dimensiona a ese número, no al revés.
+## ¿Cuántas horas libres tienes esta semana?
 
-- Volumen de la agenda
+Abrimos cupos por fases. Cuéntanos tu especialidad y en 20 minutos te decimos si tiene sentido probarlo.
 
-Cuántas horas libres tienes de verdad para recibir a los pacientes que lleguen.
-
-- Complejidad de la respuesta
-
-Cuántas preguntas distintas hay que responder antes de poder agendar una hora.
-
-Lo que no determina el precio: cuántos pacientes terminasen atendiendo, ni cuánto factura la clínica. Cobramos por la operación del sistema, no por el resultado clínico, que no nos corresponde.
-
-## La pregunta que más nos hacen: ¿y si agenda a gente que no se presenta?
-
-Es la objeción más seria de todo este sistema, y la única que puede hacer que la inversión se pierda. La respuesta tiene dos partes.
-
-Por un lado, hay que medir la asistencia, no solo la reserva. Por eso el panel incluye cuántos pacientes agendados efectivamente llegaron. Una clínica que solo mira reservas termina creyendo que su sistema funciona cuando en realidad está llenando la agenda de horas vacías. Mirar la asistencia cambia la conversación, y a veces obliga a cambiar el anuncio.
-
-Por otro, la calificación se escribe antes, no después. Si el agente ofrece horas a cualquiera que escriba, vas a tener muchos no-shows. Si antes le preguntamos lo que de verdad discrimina —motivo de consulta, tratamiento que busca, disponibilidad, si ya fue paciente antes— los no-shows caen, y no por magia: porque el filtro estaba definido.
-
-Ese filtro lo escribes tú con tu criterio clínico, no nosotros. Lo que hacemos es ponerlo a trabajar a cualquier hora. Si no alcanzaste a definirlo, la primera conversación con nosotros es precisamente para escribirlo.
-
-## ¿Quieres ser una de las clínicas piloto?
-
-Abrimos cupos por fases. Cuéntanos qué especialidad tienes y cuántas horas libres tienes: en 20 minutos te decimos si tiene sentido probarlo o si necesitas otra cosa primero.
+Ser clínica piloto: https://wa.me/56975680702?text=Hola%2C%20quiero%20ser%20cl%C3%ADnica%20piloto%20de%20Captaci%C3%B3n%20360
+Conocer Captación 360: https://captacion360.aicorebots.com
 
 ================================================================================
 https://aicorebots.com/productos/portal-paciente/
@@ -549,113 +449,98 @@ https://aicorebots.com/productos/portal-paciente/
 
 Portal del Paciente: citas y recetas por WhatsApp | Aicore Agency
 
-# Portal del Paciente: citas y recetas en el celular
+Producto: Portal del Paciente. Estado: Disponible.
 
-Sin usuario, sin contraseña y sin otro canal que aprender
+# Que tu recepción deje de contestar siempre lo mismo
 
-Un portal liviano donde el paciente ve lo que necesita y, si quiere cambiar una hora, la solicitud le llega a la clínica por el mismo WhatsApp que ya usa.
+El paciente toma su hora, ve sus citas y abre sus recetas en el celular. Entra desde WhatsApp, sin instalar nada ni recordar una clave.
 
-Disponible
+Consultar por mi clínica: https://wa.me/56975680702?text=Hola%2C%20quiero%20consultar%20por%20el%20Portal%20del%20Paciente%20de%20mi%20cl%C3%ADnica
+Abrir el portal: https://consultorio.aicorebots.com/portal
 
-## Tu recepción no está mal configurada. Está repitiendo
+## Las llamadas que tu equipo no debería recibir
 
-La clínica promedio pierde entre quince y veinte llamadas al día en una sola tarea: confirmar y reprogramar. No es un problema de atención, es una tarea administrativa que se repite porque no hay otro canal. Y cada una de esas llamadas es tiempo que la recepción podría usar en algo que un paciente recuerda.
+Cada una tiene una respuesta que el paciente puede encontrar solo.
 
-El problema se hace más caro cuando el paciente tiene que llamar dos veces: una para saber que la receta ya está lista, otra porque no se acordaba de que la pedía por el mismo canal. Cada olvido de un dato termina en una llamada.
+### “¿Tienen hora para esta semana?”
 
-El Portal del Paciente existe para que la respuesta esté donde el paciente ya está. No es una app que hay que instalar y no es un correo que hay que revisar. Es el mismo WhatsApp, del otro lado.
+El paciente elige médico, día y hora, y queda reservada al momento. Tu recepción no levanta el teléfono.
 
-## Para quién es, y para quién no
+### “¿A qué hora era mi control?”
 
-Es para clínicas que quieren menos llamadas de confirmación y reprogramación. El perfil que mejor se ajusta es el de una clínica con volumen sostenido de atenciones y pacientes que vuelven: controles, tratamientos de seguimiento y entregas de recetas.
+Sus próximas citas y las anteriores están en el portal, con fecha, hora y profesional.
 
-No es para una clínica que atiende dos pacientes al día. El costo no se justifica con ese volumen.
+### “No me acuerdo de la clave”
 
-Tampoco es para clínicas que necesitan que el paciente firme consentimientos, pague en línea, o descargue documentos con verificación de identidad avanzada. Eso es otra categoría de producto, con otros requisitos legales, y no lo resuelve este portal.
+No hay clave. Escribe su número, recibe un enlace por WhatsApp y entra. Si el número no está en tus fichas, no ve nada.
 
-Y conviene decirlo de una vez: un portal sin nada detrás es decorativo. Si tu ficha clínica sigue en papel, el portal puede mostrar citas, pero no puede entregarte recetas ni exámenes. El sentido real aparece cuando hay un sistema del otro lado.
+### “¿Me reenvían la receta?”
 
-## Cómo funciona, paso por paso
+Recetas, exámenes y certificados quedan disponibles después de la consulta. Los abre cuando los necesita.
 
-- El paciente entra al portal desde su propia conversación de WhatsApp. No crea usuario, no elige contraseña, no busca un correo que no recuerda haber usado.
-- El sistema verifica que ese número realmente corresponde a un paciente de tu clínica antes de mostrarle nada. Si no corresponde, no ve nada.
-- Dentro ve sus próximas citas, sus citas pasadas y los documentos que la clínica habilitó para él.
-- Si necesita cambiar una hora, elige la que le acomoda y envía la solicitud. No elige una hora libre directamente: la agenda real decide.
-- La solicitud te llega a ti por WhatsApp, con el contexto de quién es y qué está pidiendo. Tú confirmas y el paciente recibe la respuesta por el mismo canal.
+### “Necesito cambiar mi hora”
 
-El punto que más importa: el paciente nunca escribe a un sistema que la clínica no controla. Cada cambio pasa por una persona. Eso es más lento que un portal que se auto-gestiona, y es exactamente lo que hace que una clínica pueda usarlo sin miedo.
+La solicitud llega a tu equipo por WhatsApp con el nombre y la hora que pide. Tu equipo confirma con un toque.
 
-## Qué incluye
+### ¿Qué parte de la ficha va a ver el paciente?
 
-- Mis citas. Próximas y pasadas, con la opción de solicitar un cambio de hora.
-- Mis documentos. Recetas y exámenes disponibles después de la consulta.
-- Historial básico. Un resumen simple de lo relevante, sin exponer más de lo necesario.
-- Sin usuario ni contraseña. El acceso llega por WhatsApp y se verifica contra la ficha del paciente.
-- Solicitudes que llegan a tu equipo. Por WhatsApp, con el contexto necesario para responder sin adivinar.
+La que tú decidas. Ve un resumen, nunca la ficha completa, y puedes cortar el acceso cuando quieras. Prueba los controles.
 
-## Qué no incluye
+## Te sirve si
 
-### Los límites, por escrito
+- Tienes pacientes que vuelven a controles o tratamientos
+- La recepción pasa el día dando horas, cambiándolas y reenviando documentos
+- Ya usas AiCoreMed u otro sistema con fichas digitales
 
-No deja que el paciente agende ni cancele por su cuenta. Puede solicitar; la confirmación la hace tu equipo. Es una decisión de seguridad, no una funcionalidad pendiente.
+## Lo que no hace
 
-No expone la ficha clínica completa. El paciente ve un resumen. El detalle profesional sigue donde debe estar.
+- No muestra la ficha completa ni las notas del profesional
+- No cambia una hora sin que tu equipo la confirme
+- No recibe pagos ni firma electrónica avanzada
+- No funciona solo: necesita AiCoreMed u otra fuente de datos
+- Si atiendes a pocos pacientes al día, no se justifica
 
-No reemplaza la firma digital de recetas. Si en tu país una receta electrónica exige firma con clave advanced, esa parte se conversa aparte.
+## El precio depende de tres cosas
 
-No funciona sin AiCoreMed o sin un sistema que le alimente los datos. El portal es la capa visible de la información clínica; sin ella es una pantalla vacía.
+No cobramos por paciente ni por cita.
 
-No es un canal de pago. Cobrar por el portal es una función aparte, y conviene analizarla con calma antes de activarla.
+- Sedes: Cada una se activa con sus propios pacientes.
 
-## Si tu problema no son las llamadas, esto no te va a servir
+- Documentos: Solo citas, o también recetas y exámenes.
 
-El Portal del Paciente ataca un problema concreto: el trabajo administrativo repetitivo. Si lo que sufres es otro, agregar un portal no lo arregla.
+- De dónde vienen los datos: Con AiCoreMed es directo. Con otro sistema se evalúa.
 
-Si tu problema es que entran muy pocos pacientes, el problema no es la confirmación sino la captación, y eso es trabajo de Captación 360. Si el problema es que la agenda, las fichas y el equipo están repartidos, antes de todo eso necesitas AiCoreMed, porque el portal se alimenta de esa información.
+## Antes de decidir
 
-**AiCoreMed** - La fuente de datos que el portal necesita para existir.
+### ¿Quién controla la agenda?
 
-**Captación 360** - Si lo que falta son pacientes, no confirmaciones.
+Tu clínica. El portal ofrece solo las horas que están libres en tu agenda, y los cambios pasan por tu equipo.
 
-**AicoreLink** - Si el volumen de mensajes te desborda por varios canales.
+### ¿Es seguro ver esto en el celular?
 
-**iapo.cl** - Para ver el método completo antes de decidir.
+El acceso llega al número que está en la ficha, sin claves que se puedan compartir. El paciente ve un resumen y los datos van cifrados, con respaldo diario y bajo la Ley 19.628.
 
-## Qué determina el precio
+### ¿Dónde quedan los datos?
 
-El precio del portal se determina por cuántas clínicas lo usan y cuántas personas acceden, no por la cantidad de citas. Esto es a propósito: no cobramos por el uso que le das a tus pacientes.
+En nuestro VPS privado, junto con el resto del sistema.
 
-- Cantidad de sedes
+### ¿Y si un paciente cambia de número?
 
-Cada sede se activa por separado, con sus propios pacientes.
+Tu equipo actualiza el número en la ficha. Mientras no coincida, el portal no muestra nada.
 
-- Alcance de los documentos
+## Si lo que te duele es otra cosa
 
-Si además de citas habilitas recetas y exámenes, el alcance del portal crece.
+- Buscar fichas te quita tiempo de consulta: AiCoreMed
+- Te sobran horas y los mensajes se enfrían: Captación 360
+- Te escriben por varios canales y algo se pierde: AicoreLink
+- Quieres aprender a usar IA por tu cuenta: iapo.cl
 
-- Integración de origen
+## ¿Qué te preguntan más por teléfono?
 
-Alimentarlo desde AiCoreMed es lo más simple; desde otro sistema se evalúa caso a caso.
+Cuéntanos cuántas sedes tienes y qué sistema usas. En 20 minutos te decimos si el portal te sirve.
 
-Lo que no determina el precio: cuántos pacientes tengas, cuántas veces llamen ni cuántas horas agendas. Si el portal te ahorra veinte llamadas al día, ya está pagando su costo.
-
-## La pregunta que más nos hacen: ¿es seguro poner la ficha de un paciente en el celular?
-
-Es la pregunta correcta, y cualquiera que diga que sí sin explicar está vendiendo. Lo que hacemos es acotar el riesgo por diseño, en cuatro puntos concretos.
-
-Primero, no hay contraseña que se comparta ni que se roben. El acceso llega por el canal que ya está verificado en el teléfono del paciente. Nadie memoriza un usuario, nadie escribe una clave en un formulario de internet, nadie comparte credenciales con un familiar. La ausencia de formularios de acceso es justamente esa garantía.
-
-Segundo, el acceso se valida contra la ficha, no contra un formulario. Si el número no corresponde a un paciente tuyo, el portal no muestra nada. No hay un modo de prueba donde se vea información de otra persona.
-
-Tercero, el paciente ve un resumen, no la ficha completa. Decidimos de antemano que el portal no es el lugar donde vive el detalle clínico profesional. Reduce el daño potencial de un acceso indebido, no solo porque se lo advertimos.
-
-Cuarto, la infraestructura es nuestra y operamos bajo la Ley 19.628. Con cifrado en tránsito y reposo, y respaldos diarios cifrados.
-
-Y el punto final: puedes desactivar el acceso a un paciente en cualquier momento, y puedes decidir qué documentos son visibles para cuál paciente. Esa decisión es de la clínica, no del sistema.
-
-## ¿Cuántas llamadas al día te quita?
-
-Cuéntanos cuántas sedes tienes y si usas ficha clínica en algún sistema. En 20 minutos te decimos si el portal te sirve y cuánto trabajo te ahorra.
+Consultar por mi clínica: https://wa.me/56975680702?text=Hola%2C%20quiero%20consultar%20por%20el%20Portal%20del%20Paciente%20de%20mi%20cl%C3%ADnica
+Abrir el portal: https://consultorio.aicorebots.com/portal
 
 ================================================================================
 https://aicorebots.com/productos/aicorelink/
@@ -663,114 +548,88 @@ https://aicorebots.com/productos/aicorelink/
 
 AicoreLink: WhatsApp, correo y redes en un solo lugar | Aicore Agency
 
-# AicoreLink: mensajería con agentes de IA
+Producto: AicoreLink. Estado: En construcción.
 
-Correo, WhatsApp y redes sociales en una sola bandeja
+# Te escriben por todos lados. Responde desde uno solo
 
-Un solo lugar donde ver todo lo que te escriben, con un agente que redacta la respuesta y una persona que decide si se manda.
+WhatsApp, correo y redes en una bandeja. Un agente deja la respuesta escrita y una persona decide si se envía.
 
-En construcción
+Avísenme cuando esté listo: https://wa.me/56975680702?text=Hola%2C%20quiero%20saber%20cu%C3%A1ndo%20est%C3%A9%20listo%20AicoreLink
 
-## La consulta que llega por Instagram no está en tu correo
+## Cómo se pierde un cliente que ya quería comprar
 
-Hoy tu negocio se escribe por cinco lados distintos y ninguno se habla con el otro. El correo de una persona que pide una cotización, el WhatsApp de otra que ya está lista para venir, el mensaje de Instagram que nadie vio, el chat de Facebook que quedó en tres semanas atrás. Todo junto suma un número que ningún negocio puede responder bien, y lo que se pierde son consultas que ya estaban decididas a comprar.
+No hace falta contestar mal. Basta con no ver el mensaje, contestar tarde o creer que lo hizo otra persona.
 
-El daño no es sólo la consulta perdida. También es que nadie sabe qué respondió cada uno, qué quedó pendiente, ni por qué un cliente que estaba listo no volvió a escribir. Se aprende de los resultados en lugar de mirar los resultados.
+### El mensaje de Instagram que nadie vio
 
-AicoreLink junta esos canales en una sola bandeja y pone un agente al frente, no para hablar con tus clientes por ti, sino para que la respuesta esté escrita y esperando cuando la abras.
+Todo entra en una lista ordenada por cliente. Si Camila escribe por correo y después por WhatsApp, ves una sola conversación.
 
-## Para quién es, y para quién no
+### Cada respuesta parte desde cero
 
-Es para negocios que reciben consultas comerciales por varios canales a la vez y hoy las responden a ratos: estudios, agencias, consultoras y servicios profesionales con equipo chico. El perfil ideal es el de un negocio con dos o más personas escribiendo, y con volumen suficiente para que las respuestas tardías cuesten ventas.
+El agente lee lo que ya conversaron y redacta con tu tono, tomado de tus respuestas anteriores.
 
-No es para el negocio que recibe tres mensajes al día. Con ese volumen, la bandeja unificada no se paga sola.
+### ¿Y si la IA le escribe cualquier cosa a un cliente?
 
-Tampoco es para el negocio que ya tiene un CRM que le resuelve el problema. Si tus consultas entran, se reparten y se responden dentro de tu sistema actual, agregar otra bandeja es ruido.
+Nada sale sin que una persona lo apruebe. Si la consulta es delicada o ambigua, el agente no improvisa y te la entrega.
 
-Y conviene decirlo claro: AicoreLink no es un constructor de bots. No es una automatización que se instala y se olvida, ni un script que conteste a todos. Es una bandeja de trabajo con un asistente que redacta, para que la decisión siga siendo de una persona.
+### “Pensé que le habías respondido tú”
 
-## Cómo funciona, paso por paso
+Cada conversación muestra quién la tomó, qué se envió y quién lo aprobó.
 
-- Se conectan los canales que ya usas: WhatsApp Business, tu cuenta de correo y las redes sociales que te interesen. No se cambia el número que tus clientes ya tienen guardado.
-- Todo entra en una bandeja única, ordenado por cliente y no por canal. Ves la conversación completa de esa persona, no un fragmento suelto de cada lado.
-- El agente lee el contexto —qué te preguntó antes, qué le respondiste, en qué está tu negocio— y redacta una respuesta posible con tu tono, no con uno genérico.
-- Si la consulta es clara, la respuesta queda lista para que la apruebes con un clic. Si es ambigua o delicada, el agente no inventa: marca la conversación y te la entrega para que respondas tú.
-- Nada sale sin que alguien lo apruebe. Queda registro de qué se respondió, qué quedó pendiente y quién lo tomó.
+### Quedó para después y se olvidó
 
-El resultado no es que las conversaciones dejen de ser tuyas. Es que dejas de empezar cada una desde cero, sin contexto y con prisa.
+Las conversaciones sin respuesta quedan a la vista, con el tiempo que llevan esperando.
 
-## Qué incluye
+## Te sirve si
 
-- Una bandeja, varios canales. WhatsApp, correo y redes sociales juntos, ordenados por cliente.
-- Respuestas redactadas. El agente propone la respuesta con el contexto de esa conversación y tu tono.
-- Historial del cliente. Lo que ya conversaste y lo que le respondiste, a la vista al contestar.
-- Pendientes que se ven. Sabes qué conversación quedó sin respuesta y hace cuánto.
-- Escalamiento a una persona. Cuando la consulta no es obvia, el agente la marca y te la pasa.
-- Registro de lo enviado. Cada respuesta queda guardada con quién la aprobó.
+- Recibes consultas comerciales por dos o más canales
+- Responden varias personas y a veces se cruzan
+- Contestar tarde ya te ha costado ventas
 
-## Qué no incluye
+## Lo que no hace
 
-### Los límites, por escrito
+- No responde solo ni en tu nombre
+- No es un CRM ni lleva tu embudo de ventas
+- No atiende llamadas
+- No publica en redes ni maneja campañas
+- Si recibes pocos mensajes al día, no lo necesitas
 
-No responde solo ni a tu nombre. El agente redacta. El envío lo apruebas tú. No hay modo automático en que una IA hable con tus clientes sin que alguien lo revise.
+## El precio dependerá de tres cosas
 
-No es un CRM. Es la capa donde se responde. Si necesitas registrar el embudo de ventas, las propuestas y sus etapas, eso es otra herramienta y hay que decirlo antes.
+No de la cantidad de mensajes que recibas.
 
-No contesta llamadas ni voz. Si el volumen de llamadas es tu problema real, mira el Portal del Paciente o Captación 360, que atacan otro punto.
+- Canales: WhatsApp, correo y cada red que conectes.
 
-No sincroniza tus cuentas de redes para publicar. Une las conversaciones que llegan por esos canales; no publica contenido ni gestiona campañas.
+- Personas: Quienes leen y aprueban respuestas.
 
-No es un constructor de bots. Si quieres que un bot atienda solo y aprenda solo, este no es el producto.
+- Memoria del negocio: Cuánto contexto propio usa el agente.
 
-## Si tu problema son los pacientes, no los mensajes, esto no te sirve
+## Antes de anotarte
 
-AicoreLink resuelve un problema de comunicación comercial. Si el tuyo es clínico, agregar un asistente de correo no lo toca.
+### ¿Ya lo puedo usar?
 
-Si lo que se te desordena son las citas, las fichas y el equipo, lo que necesitas es AiCoreMed. Si el problema es que entran muy pocos pacientes, y no que se te pierdan los que ya te escribieron, el trabajo es de Captación 360. Y si lo que necesitas es aprender el método antes de contratar nada, iapo.cl es gratuito y tiene lo mismo que enseñamos en público.
+Todavía no. Está en construcción y lo que ves aquí son bocetos. Si nos escribes, te avisamos cuando puedas probarlo.
 
-**AiCoreMed** - Para ordenar agenda y fichas clínicas.
+### ¿Tengo que cambiar mi número de WhatsApp?
 
-**Captación 360** - Para conseguir más pacientes, no más respuestas.
+No. Se conectan los canales que ya usas, con el número que tus clientes tienen guardado.
 
-**Portal del Paciente** - Para sacar las llamadas de confirmación de encima.
+### ¿De dónde saca mi tono?
 
-**iapo.cl** - Para aprender el método sin contratar nada.
+De tus respuestas anteriores. Si no tiene suficiente información para imitarlo, avisa y no propone.
 
-## Qué determina el precio
+## Si lo que te duele es otra cosa
 
-AicoreLink se habilita por cliente y se activa según los canales que conectes, no según la cantidad de conversaciones. Cobrar por mensaje incentiva justo lo contrario de lo que quieres: que el agente responda menos.
+- Buscar fichas te quita tiempo de consulta: AiCoreMed
+- Te sobran horas y los mensajes se enfrían: Captación 360
+- El teléfono no para por lo mismo de siempre: Portal del Paciente
+- Quieres aprender a usar IA por tu cuenta: iapo.cl
 
-- Canales conectados
+## ¿Por dónde te escriben tus clientes?
 
-WhatsApp, correo y cada red social que sumes funcionan como una unidad.
+Cuéntanos qué canales usas y dónde se te pierden mensajes. Te avisamos cuando AicoreLink esté listo para probar.
 
-- Cuentas y usuarios
-
-El precio sube con las personas que leen y aprueban respuestas, no con los clientes que escriben.
-
-- Memoria del negocio
-
-Cuanto más contexto propio se le da, mejores son las propuestas de respuesta.
-
-Lo que no determina el precio: cuántos mensajes recibes. Un negocio con muchos mensajes y respuestas rápidas paga lo mismo que uno con pocos.
-
-## La pregunta que más nos hacen: ¿qué pasa si la IA le escribe algo que no era?
-
-Es la pregunta correcta, y la respuesta corta es esta: no se manda nada sin que una persona lo apruebe. Todo el diseño está pensado para que la IA nunca hable con tu cliente en tu nombre sin revisión.
-
-Nada sale automáticamente. El agente redacta; tú lees y apruebas. Ese es todo el mecanismo, y por eso funciona en negocios donde un error de tono cuesta más que el tiempo que ahorra.
-
-El tono se aprende de lo que ya escribiste. No inventa la voz de tu empresa: usa tus respuestas reales. Y si el agente no encuentra el tono con confianza, no propone, avisa.
-
-Las consultas ambiguas se devuelven. Si la pregunta pide un precio que no puedes fijar por chat, o toca algo delicado, el agente marca la conversación y te la entrega. No improvisa.
-
-Queda registro de quién aprobó qué. Si algo sale mal, no es un misterio: está en el historial, con la conversación y la persona que la aprobó.
-
-Y por último, lo más importante: AicoreLink está en construcción. No lo estamos vendiendo como si ya estuviera listo. Si quieres saber cuándo lo esté, escríbenos y te avisamos.
-
-## ¿Quieres que te avisemos cuando esté?
-
-Cuéntanos por qué canales te escriben hoy y cuántos mensajes quedan sin responder. Con eso te decimos si AicoreLink te sirve y en qué te ahorra tiempo.
+Avísenme cuando esté listo: https://wa.me/56975680702?text=Hola%2C%20quiero%20saber%20cu%C3%A1ndo%20est%C3%A9%20listo%20AicoreLink
 
 ================================================================================
 https://aicorebots.com/productos/iapo/
@@ -778,97 +637,80 @@ https://aicorebots.com/productos/iapo/
 
 iapo.cl: IA aplicada en español para copiar y adaptar | Aicore Agency
 
-# iapo.cl: IA aplicada en español, sin jerga
+Producto: iapo.cl. Estado: Comunidad.
 
-Gratis, sin registro y sin venta detrás
+# IA explicada en español, lista para copiar y usar hoy
 
-Tips, prompts y repositorios de inteligencia artificial en español. Lo que usamos a diario en Aicore, publicado en abierto y listo para copiar y adaptar a tu trabajo.
+Prompts, herramientas y consejos que usamos a diario en Aicore. Gratis, sin registro y sin una venta detrás.
 
-Comunidad
+Visitar iapo.cl: https://iapo.cl
 
-## ¿Esto es otro producto que me estás vendiendo?
+## Lo que frena a quien quiere usar IA en su trabajo
 
-Es la pregunta más razonable que se puede hacer al ver iapo.cl listado junto a AiCoreMed y Captación 360 en la misma página. Y la respuesta es no, aunque la forma en que lo presentemos no ayude mucho.
+Casi nunca es falta de ganas. Es que la explicación viene en otro idioma, en jerga o detrás de un formulario.
 
-iapo.cl no es un producto. No se contrata, no tiene plan, no cobra, no pide tarjeta. Es un sitio abierto donde publicamos lo que usamos para trabajar, en el mismo español que hablamos, sin la jerga que suele acompañar a esto.
+### El tutorial viene en inglés y supone que programas
 
-Está en la lista de productos porque cumple la misma función que los demás: es la forma más directa de resolver una duda que antes te habría costado horas. La diferencia es que los otros se resuelven con un contrato y este se resuelve abriendo el enlace.
+Aquí está en español, sin jerga y pensado para una tarea concreta: atender, escribir, vender o administrar.
 
-## Para quién es, y para quién no
+### Le pides algo y responde cualquier cosa
 
-Es para quienes quieren usar inteligencia artificial en su trabajo y no son programadores. El perfil es el de alguien que ya la usa un poco, sabe que le sirve, y se frustra con la mitad de las explicaciones que encuentra: las que vienen en inglés, o las que asumen que sabes cosas que no tiene por qué saber.
+La diferencia está en cómo lo pides. Copias un prompt probado y cambias lo que va entre corchetes.
 
-También es para quien tiene una tarea concreta y repetitiva y quiere copiar algo que funciona en lugar de construirlo desde cero. La mayoría de lo que publicamos está pensado justo para eso.
+### “Regístrate para seguir leyendo”
 
-No es para quien busca un curso con certificado. No hay certificado, no hay horas cronometradas, ni evaluación al final.
+Entras y lees. No hay cuenta, tarjeta ni lista de correo.
 
-No es para quien necesita que alguien le resuelva un problema técnico específico en su empresa. Eso se conversa por WhatsApp como una asesoría, y se cotiza aparte.
+## Te sirve si
 
-Y no es para quien quiere que el contenido aparezca filtrado por email. No hay lista de espera ni registro. Se entra y se lee.
+- Ya usas IA de vez en cuando y quieres sacarle más partido
+- Tienes una tarea repetitiva y prefieres copiar algo que funciona
+- No programas ni quieres aprender a hacerlo
 
-## Cómo funciona, que es bastante simple
+## Lo que no es
 
-- Entras a iapo.cl. No hay muro, no hay formulario, no hay que crear una cuenta.
-- Eliges de qué te sirve: un prompt, un tip o un repositorio.
-- Lo copias y lo pruebas en tu propia herramienta. Lo que funciona te lo quedas; lo que no, lo descartas.
-- Si te sirve, sigues por tu cuenta. Nadie te escribe para venderte nada ni te pide referidos.
+- No es un curso ni entrega certificado
+- No es soporte técnico ni consultoría
+- No garantiza respuesta a cada pregunta
+- Si necesitas que alguien lo haga por ti, conversemos por WhatsApp
 
-Todo lo que hay ahí sale de trabajo real: lo usamos en Aicore antes de publicarlo. Esa es la diferencia con un directorio de recursos genéricos, y también la razón por la que no hay relleno.
+## Cuesta cero
 
-## Qué incluye
+No hay planes, prueba que se acabe ni tarjeta. Los que tienen precio son nuestros otros productos.
 
-- Prompts listos. Para atención al cliente, contenido, ventas y administración.
-- Skills y repositorios. Herramientas que puedes instalar o clonar hoy mismo.
-- Tips prácticos. Trucos cortos para sacarle más partido a la IA en el trabajo de todos los días.
-- Todo en español. Explicado sin jerga y listo para adaptar, no para traducir.
+- Entras: Sin cuenta ni formulario.
 
-## Qué no incluye
+- Copias: Prompts, tips y repositorios.
 
-### Los límites, por escrito
+- Lo adaptas: Lo que te sirve te lo quedas.
 
-No es soporte técnico. Si algo no te funciona, no hay un ticket que abrir ni alguien con una mesa de ayuda esperándote.
+## La duda razonable
 
-No es un curso certificado. No hay diploma, ni horas, ni evaluación. Es contenido abierto, no un programa con aprobación.
+### ¿Por qué es gratis?
 
-No es consultoría. Nada de lo que hay ahí viene con un diagnóstico de tu empresa ni con un plan para implementarlo. Eso se conversa aparte y se cobra.
+Porque es la forma más honesta de mostrar cómo trabajamos. Lees, pruebas y juzgas por tu cuenta.
 
-No es una comunidad privada con respuestas garantizadas. Publicamos lo que sabemos en abierto. Si haces una pregunta, la respuesta depende de que alguien la responda, no de un compromiso.
+### ¿Me van a llamar para venderme algo?
 
-No reemplaza un producto. Si tu problema es la agenda de tu clínica o la confirmación de tus citas, necesitas AiCoreMed o el Portal del Paciente, no más tutoriales.
+No tenemos cómo: no te pedimos ningún dato para entrar.
 
-## Si necesitas que alguien lo haga por ti, esto no es lo que buscas
+### ¿Quién escribe el contenido?
 
-Toda la diferencia está en quién hace el trabajo. iapo.cl te entrega el método. Los otros productos lo ejecutan contigo.
+El equipo de Aicore, a partir de lo que usa en su propio trabajo.
 
-Si tu problema es clínico y quieres que el sistema exista, empieza por AiCoreMed. Si el problema es que entran muy pocos pacientes, es Captación 360. Si lo que se te desordena son las llamadas para confirmar citas, el Portal del Paciente. Y si lo que se te desordena son las respuestas comerciales que escribes a mano todos los días, entonces AicoreLink.
+## Si lo que te duele es otra cosa
 
-**AiCoreMed** - Agenda, fichas clínicas y equipo en un solo lugar.
-
-**Captación 360** - Para conseguir más pacientes, no más respuestas.
-
-**Portal del Paciente** - Para sacar las llamadas de confirmación de encima.
-
-**AicoreLink** - Cuando el problema son las respuestas comerciales.
-
-## El precio, que es el que cuesta responder
-
-iapo.cl no tiene precio porque no se contrata. No hay planes, ni niveles, ni cotización, ni botón de pagar.
-
-Cuesta cero, sin trampas: no hay registro, no hay tarjeta, no hay prueba que se termine sola. Si alguien te ofrece acceso a iapo.cl con una condición, no es iapo.cl.
-
-Lo que sí tiene precio son los productos de esta misma página. Publicamos el método gratis por dos razones concretas: es lo correcto, y es la forma más honesta de demostrar de qué estamos hablando antes de que alguien confíe en algo más serio que una promesa.
-
-## Entonces, ¿en qué me beneficia si todo está gratis?
-
-En una sola cosa, y es verificable por ti mismo en cinco minutos: en la calidad. Si lo que publicamos fuera peor que lo que vendemos, la página gratis te serviría como referencia para descartar la versión de pago. Si es bueno, ya tienes la manera de juzgar el resto.
-
-Es la forma menos defensiva de demostrar criterio, y no requiere que nos creas. Abres el sitio, lees, te das cuenta de si sabes o no, y de ahí saques la conclusión que te parezca.
-
-Y para que quede dicho: no usamos el contenido gratuito como cebo para una llamada de venta. Si lo publicamos, es para que lo uses. Si después quieres que lo hagamos por ti, ahí lo decides tú, con la información en la mano.
+- Buscar fichas te quita tiempo de consulta: AiCoreMed
+- Te sobran horas y los mensajes se enfrían: Captación 360
+- El teléfono no para por lo mismo de siempre: Portal del Paciente
+- Te escriben por varios canales y algo se pierde: AicoreLink
 
 ## Entra, lee y copia
 
-No hay registro, no hay tarjeta y no hay llamada de venta detrás. Si te sirve, úsalo; si no, sigue con lo tuyo.
+Si te sirve, úsalo. Si después quieres que lo hagamos contigo, escríbenos.
+
+Visitar iapo.cl: https://iapo.cl
+Hablar con el equipo: https://wa.me/56975680702
 
 ================================================================================
 https://aicorebots.com/faq/
@@ -920,8 +762,8 @@ negocio que atienda por mensajes.
 ## ¿Qué es el Portal del Paciente?
 
 Es el acceso que tiene tu paciente desde el celular, sin usuario ni contraseña: entra
-desde un enlace de WhatsApp y ve sus citas, recetas y exámenes. Si quiere cambiar una
-hora, la solicitud te llega por el mismo canal que ya usas.
+desde un enlace de WhatsApp, reserva una hora y ve sus citas, recetas y exámenes. Si
+quiere cambiar una hora, la solicitud te llega por el mismo canal que ya usas.
 
 ## ¿Cuál elijo: AiCoreMed o Captación 360?
 

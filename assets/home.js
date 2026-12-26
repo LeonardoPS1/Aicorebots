@@ -16,8 +16,8 @@
   const formas = $$('[data-forma]').map(el => ({ el, n: +el.dataset.forma })), enlaces = $$('#menu a').map(a => ({ a, el: $(a.getAttribute('href')) }));
   const momentos = $$('.momento'), cols = $$('.col'), pasos = $$('#pasos li'), lugares = $$('.lugar'), N = momentos.length;
   // color del campo por sección, para la luz que rebota en los bloques; el del día va del amanecer a la noche
-  const DIA = ['#ffc49a', '#f4f4f1', '#ffffff', '#ffe19a', '#ff9455', '#0b1f38'], CAMPO = ['#35aaff', null, '#f4f4f1', '#35aaff', '#f4f4f1', '#ff5a1f'].map(c => c && lineal(c)), CIELO = DIA.map(lineal);
-  const BRASA = lineal('#ff5a1f'), AZUL = lineal('#0a7dff'), e = { v: 0, campo: CAMPO[0], luz: BRASA, noche: 0, dia: 0, paso: 0, lugares: [] };
+  const DIA = ['#dfe4e8', '#e9ecec', '#f4f5f4', '#efeeea', '#dcdad6', '#121b23'], CAMPO = ['#e6eaec', null, '#f4f5f4', '#e6eaec', '#f4f5f4', '#10181f'].map(c => c && lineal(c)), CIELO = DIA.map(lineal);
+  const LUZ = lineal('#0a8cff'), e = { v: 0, campo: CAMPO[0], luz: LUZ, noche: 0, dia: 0, paso: 0, lugares: [] };
 
   const caja = new Map(); let vh = 1, hora = 0, cielo = CIELO[0], limpio = false;
   function medir() { vh = innerHeight; Nucleo.medir(); for (const el of new Set([...Object.values(T), ...formas.map(x => x.el), ...enlaces.map(x => x.el)])) { const r = el.getBoundingClientRect(); caja.set(el, { y: r.top + scrollY, h: r.height }); } }
@@ -28,7 +28,7 @@
   function escena(y) {
     const p = av(T.dia, y), i = Math.min(N - 1, Math.floor(p * N)), q = av(T.met, y) * pasos.length, j = Math.min(pasos.length - 1, Math.floor(q));
     // el cielo cambia con cada hora; el texto pasa a blanco solo de noche
-    T.dia.style.setProperty('--fondo', DIA[i]); T.dia.style.setProperty('--tx', i === N - 1 ? '#fff' : '#061a2b');
+    T.dia.style.setProperty('--fondo', DIA[i]); T.dia.style.setProperty('--tx', i === N - 1 ? '#fff' : '#10181f');
     e.dia = .1 + .9 * p; e.paso = j; hora = i;
     if (!quieto) { momentos.forEach((m, n) => m.classList.toggle('ve', n === i)); pasos.forEach((m, n) => m.classList.toggle('ve', n === j)); const c = Math.min(cols.length - 1, Math.floor(av(T.eta, y) * cols.length)); cols.forEach((m, n) => m.classList.toggle('ve', n === c)); }
     nav.classList.toggle('solida', y > 40);
@@ -42,7 +42,7 @@
     e.lugares = lugares.map(x => x.getBoundingClientRect()); let v = 0;
     e.lugares.forEach((r, n) => { if (n) { const k = lim((vh * 1.3 - (r.top + r.height / 2)) / (vh * .5)); if (k > 0) v = Math.max(v, e.lugares[n - 1].bottom < 0 ? n : n - 1 + k); } });
     e.v = v; const a = Math.min(4, Math.floor(v)), col = n => CAMPO[n] || cielo;
-    cielo = directo ? CIELO[hora] : mezC(cielo, CIELO[hora], .08); e.campo = mezC(col(a), col(a + 1), v - a); e.luz = mezC(BRASA, AZUL, lim(v - 4));
+    cielo = directo ? CIELO[hora] : mezC(cielo, CIELO[hora], .08); e.campo = mezC(col(a), col(a + 1), v - a);
     e.noche = lim(1 - (e.campo[0] * .21 + e.campo[1] * .72 + e.campo[2] * .07) / .2);
     const seVe = [a, a + 1].some(n => e.lugares[n].bottom > -vh * .3 && e.lugares[n].top < vh * 1.3);
     if (!seVe && !limpio) Nucleo.limpiar(); limpio = !seVe; return seVe;

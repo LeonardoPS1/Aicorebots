@@ -6,16 +6,17 @@ Sitio web de Aicore Agency (aicorebots.com). HTML, CSS y JS estáticos, sin buil
 
 ```
 index.html            Home
-productos/index.html  Detalle de cada producto (/productos/)
+productos/index.html  Índice de productos (/productos/)
+productos/*/           Una página por producto
 assets/home.css        Estilos de la portada
 assets/home.js         Movimiento de la portada con el scroll
-assets/nucleo.js       Escena 3D de bloques en WebGL2 (portada)
+assets/nucleo.js       Núcleo 3D de cubos en WebGL2 (portada)
 assets/interior.css    Estilo nuevo de las páginas interiores (se carga al final)
 assets/img/            Pantallas de los productos y piezas de redes
 assets/site.css       Base de las páginas interiores
 assets/site.js         JS de las páginas interiores
-assets/productos.css  Estilos de /productos/
-assets/productos.js   JS de /productos/ (índice lateral, mapa)
+assets/ficha.css       Páginas de producto (sobre home.css): escenas "Hoy / Con el producto"
+assets/ficha.js        Interruptores y piezas interactivas de esas páginas
 assets/favicon.svg
 Dockerfile            nginx:alpine
 nginx.conf

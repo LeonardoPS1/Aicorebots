@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AicoreLink: WhatsApp, correo y redes en un solo lugar | Aicore Agency</title>
 <meta name="description" content="AicoreLink junta WhatsApp, correo y redes sociales en una sola bandeja, con un agente que redacta la respuesta y una persona que la aprueba antes de enviarla.">
-<meta name="theme-color" content="#0b5fd0">
+<meta name="theme-color" content="#e6eaec">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AicoreLink: todos tus mensajes en una sola bandeja">
 <meta property="og:description" content="Correo, WhatsApp y redes en un solo lugar. El agente redacta con el contexto del cliente; tú apruebas antes de que salga.">
@@ -18,188 +18,81 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://aicorebots.com/assets/og-aicorelink.png">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="../../assets/site.css">
-<link rel="stylesheet" href="../../assets/productos.css">
-<link rel="stylesheet" href="../../assets/producto.css">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://aicorebots.com/#website", "url": "https://aicorebots.com", "name": "Aicore Agency", "inLanguage": "es-CL"}, {"@type": "Organization", "@id": "https://aicorebots.com/#org", "name": "Aicore Agency", "url": "https://aicorebots.com", "logo": {"@type": "ImageObject", "url": "https://aicorebots.com/assets/logo.svg", "width": 1467, "height": 389, "caption": "aicorebots"}, "description": "Agentes de IA y automatización para clínicas y negocios que atienden por WhatsApp.", "telephone": "+56 9 7568 0702", "email": "contacto@aicorebots.com", "areaServed": "Viña del Mar, Valparaiso Region, Chile", "address": {"@type": "PostalAddress", "streetAddress": "1 Oriente 714", "addressLocality": "Viña del Mar", "addressCountry": "CL"}, "foundingDate": "2025", "sameAs": ["https://iapo.cl"]}, {"@type": "Service", "@id": "https://aicorebots.com/#svc-link", "name": "AicoreLink", "serviceType": "Mensajería unificada con agentes de IA", "description": "Bandeja única para WhatsApp, correo y redes sociales. Un agente redacta la respuesta con el contexto del cliente y una persona la aprueba antes de enviarla, dejando registro de lo que quedó sin respuesta.", "url": "https://aicorebots.com/productos/aicorelink/", "provider": {"@id": "https://aicorebots.com/#org"}, "areaServed": {"@type": "Country", "name": "Chile"}, "audience": {"@type": "Audience", "audienceType": "Negocios que reciben consultas comerciales por correo, WhatsApp y redes sociales a la vez"}, "mainEntity": {"@id": "https://aicorebots.com/productos/aicorelink/"}, "inLanguage": "es-CL"}, {"@type": "WebPage", "@id": "https://aicorebots.com/productos/aicorelink/", "url": "https://aicorebots.com/productos/aicorelink/", "name": "AicoreLink: WhatsApp, correo y redes en un solo lugar | Aicore Agency", "isPartOf": {"@id": "https://aicorebots.com/#website"}, "inLanguage": "es-CL", "breadcrumb": {"@id": "https://aicorebots.com/productos/aicorelink/#breadcrumb"}, "mainEntity": {"@id": "https://aicorebots.com/#svc-link"}}, {"@type": "BreadcrumbList", "@id": "https://aicorebots.com/productos/aicorelink/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://aicorebots.com/"}, {"@type": "ListItem", "position": 2, "name": "Productos", "item": "https://aicorebots.com/productos/"}, {"@type": "ListItem", "position": 3, "name": "AicoreLink", "item": "https://aicorebots.com/productos/aicorelink/"}]}]}
 </script>
-<link rel="stylesheet" href="../../assets/interior.css">
+<link rel="preload" href="../../assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/home.css">
+<link rel="stylesheet" href="../../assets/ficha.css">
 </head>
-<body class="page-aicorelink">
-<div class="prog" id="prog" aria-hidden="true"></div>
-
-<header class="nav">
-  <div class="bar">
-    <a class="brand" href="../../" aria-label="Aicore Agency, inicio">
-      <img class="brand-img" src="../../assets/logo-tinta.svg" alt="Aicore Agency" width="1467" height="389">
-    </a>
-    <nav class="links" aria-label="Principal">
-      <a href="../">Productos</a>
-      <a href="../../#sistema">Sistema</a>
-      <a href="../../#metodo">Método</a>
-      <a href="../../#infraestructura">Infraestructura</a>
-    </nav>
-    <a class="btn p" href="#contacto">Hablar por WhatsApp</a>
-  </div>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="nav estatica" id="nav">
+  <a class="marca" href="../../" aria-label="Aicore Agency, inicio"><img src="../../assets/logo-tinta.svg" alt="Aicore Agency" width="1467" height="389"></a>
+  <nav aria-label="Principal" id="menu"><a href="../../#sistema">Sistema</a><a class="activo" href="../">Productos</a><a href="../../#infraestructura">Infraestructura</a><a href="../../#metodo">Método</a><a href="../../faq/">Preguntas</a></nav>
+  <a class="btn chico" href="#contacto">Hablar por WhatsApp</a>
+  <button class="abrir" id="abrir" aria-expanded="false" aria-controls="menu">Menú</button>
 </header>
 
-<main>
-<section class="phead" id="top">
-  <div class="wrap">
-    <nav class="crumbs" aria-label="Ruta"><a href="../../">Inicio</a><i>/</i><a href="../">Productos</a><i>/</i><span>AicoreLink</span></nav>
-    <h1>AicoreLink: mensajería con agentes de IA</h1>
-    <p class="h1-sub">Correo, WhatsApp y redes sociales en una sola bandeja</p>
-    <p class="sub">Un solo lugar donde ver todo lo que te escriben, con un agente que redacta la respuesta y una persona que decide si se manda.</p>
-    <span class="st">En construcción</span>
+<main id="contenido">
+<section class="cab">
+  <div class="texto">
+    <nav class="ruta" aria-label="Ruta"><a href="../../">Inicio</a><i>/</i><a href="../">Productos</a><i>/</i><span>AicoreLink</span></nav>
+    <p class="nombre">AicoreLink <span>En construcción</span></p>
+    <h1>Te escriben por todos lados. Responde desde uno solo</h1>
+    <p class="bajada">WhatsApp, correo y redes en una bandeja. Un agente deja la respuesta escrita y una persona decide si se envía.</p>
+    <div class="acciones"><a class="btn" href="https://wa.me/56975680702?text=Hola%2C%20quiero%20saber%20cu%C3%A1ndo%20est%C3%A9%20listo%20AicoreLink" target="_blank" rel="noopener">Avísenme cuando esté listo</a></div>
+  </div>
+  <div class="obra"><div class="bandeja viva" role="group" aria-label="Boceto de la bandeja de AicoreLink"><ul><li><button type="button" aria-pressed="true"><b>Camila Reyes</b><small>Correo</small><span>¿Me envían la cotización?</span></button></li><li><button type="button" aria-pressed="false"><b>Paula Vera</b><small>Instagram</small><span>¿Tienen horas en enero?</span></button></li><li><button type="button" aria-pressed="false"><b>Jorge Soto</b><small>WhatsApp</small><span>Necesito hablar del cobro</span></button></li><li><button type="button" aria-pressed="false"><b>Andrés Molina</b><small>WhatsApp</small><span>Gracias, quedo atento</span></button></li></ul><div data-charla><p>Hola, vi su servicio y necesito una cotización para dos personas. ¿Me la envían?</p><div class="borrador"><small>Borrador del agente</small><p>Hola, Camila. Claro que sí. Para prepararla necesito saber qué fechas les acomodan. ¿Me las cuentas?</p><button class="accion" type="button" data-hecho="Aprobada por ti">Aprobar y enviar</button></div></div><div data-charla hidden><p>Hola, ¿tienen horas en enero? Prefiero en la tarde.</p><div class="borrador"><small>Borrador del agente</small><p>Hola, Paula. Sí, en enero atendemos en la tarde. ¿Qué día de la semana te queda mejor?</p><button class="accion" type="button" data-hecho="Aprobada por ti">Aprobar y enviar</button></div></div><div data-charla hidden><p>Me cobraron dos veces. Necesito que alguien lo vea hoy.</p><div class="borrador manual"><small>Para que respondas tú</small><p>Es un reclamo por un cobro. El agente no propone respuesta y te deja la conversación.</p><button class="accion" type="button" data-hecho="La tienes tú">Tomar la conversación</button></div></div><div data-charla hidden><p>Gracias, quedo atento a la propuesta.</p><div class="borrador"><small>Borrador del agente</small><p>Gracias a ti, Andrés. Te la envío hoy antes de las 18:00.</p><button class="accion" type="button" data-hecho="Aprobada por ti">Aprobar y enviar</button></div></div></div></div>
+</section>
+
+<section class="casos" id="dolores">
+  <h2>Cómo se pierde un cliente que ya quería comprar</h2>
+  <p class="guia">No hace falta contestar mal. Basta con no ver el mensaje, contestar tarde o creer que lo hizo otra persona.</p>
+  <div class="malla" id="incluye">
+    <article class="caso ancho" id="canales"><div class="dice"><h3>El mensaje de Instagram que nadie vio</h3><p>Todo entra en una lista ordenada por cliente. Si Camila escribe por correo y después por WhatsApp, ves una sola conversación.</p></div><div class="cambio"><div class="antes"><div class="regueros apagado"><div class="hoja"><small>Correo</small><b>Camila Reyes</b><br>¿Me envían la cotización?</div><div class="hoja"><small>WhatsApp</small><b>+56 9 …</b><br>Hola, les escribí por correo</div><div class="hoja"><small>Instagram</small><b>cami.reyes</b><br>¿Hay alguien?</div><div class="hoja"><small>Facebook</small>3 mensajes sin leer</div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="despues"><div class="panel"><header><b>Camila Reyes</b><small>una conversación</small></header><div class="fila"><span>¿Me envían la cotización?</span><span class="tenue">Correo, lunes</span></div><div class="fila"><span>Hola, les escribí por correo</span><span class="tenue">WhatsApp, martes</span></div><div class="fila"><span>¿Hay alguien?</span><span class="tenue">Instagram, hoy</span></div><div class="fila"><span class="marcado">Responder a Camila</span></div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con AicoreLink</button></div></div></article>
+    <article class="caso medio" id="contexto"><div class="dice"><h3>Cada respuesta parte desde cero</h3><p>El agente lee lo que ya conversaron y redacta con tu tono, tomado de tus respuestas anteriores.</p></div><div class="cambio"><div class="antes"><div class="hoja apagado"><small>Responder a Andrés</small><p style="margin-top:12px">Hola,<span class="cursor"></span></p><div class="nota-larga" style="opacity:0"></div><p class="tenue" style="margin-top:42px">¿Qué le habíamos ofrecido?</p></div><p class="pie-ej">Escena de ejemplo</p></div><div class="despues"><div class="panel"><header><b>Andrés Molina</b><small>lo que ya se sabe</small></header><div class="fila"><span>Pidió una propuesta para marzo</span></div><div class="fila"><span>Se le ofreció enviarla hoy</span></div><div style="padding:16px"><div class="borrador"><small>Borrador del agente</small><p style="margin-bottom:0">Hola, Andrés. Te dejo la propuesta para marzo que conversamos. ¿La revisamos mañana?</p></div></div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con AicoreLink</button></div></div></article>
+    <article class="caso medio" id="aprobar"><div class="dice"><h3>¿Y si la IA le escribe cualquier cosa a un cliente?</h3><p>Nada sale sin que una persona lo apruebe. Si la consulta es delicada o ambigua, el agente no improvisa y te la entrega.</p></div><div class="cambio"><div class="fijo-v"><div class="camino" style="--n:3"><div><b>Llega</b>El agente lee la consulta</div><div class="luz"><b>Tú decides</b>Apruebas, editas o respondes tú</div><div><b>Sale</b>Solo con tu visto bueno</div></div></div></div></article>
+    <article class="caso medio" id="quien"><div class="dice"><h3>“Pensé que le habías respondido tú”</h3><p>Cada conversación muestra quién la tomó, qué se envió y quién lo aprobó.</p></div><div class="cambio"><div class="antes"><div class="regueros apagado"><div class="hoja">¿Le contestaste a Paula?</div><div class="hoja">No, pensé que tú</div><div class="hoja">¿Y a Jorge?</div><div class="hoja">Tampoco</div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="despues"><div class="panel"><header><b>Actividad</b><small>hoy</small></header><div class="fila"><span>Paula Vera</span><span class="marcado">Aprobó Daniela, 10:12</span></div><div class="fila"><span>Camila Reyes</span><span class="marcado">Aprobó Marco, 11:40</span></div><div class="fila"><span>Jorge Soto</span><span class="tenue">La tomó Daniela</span></div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con AicoreLink</button></div></div></article>
+    <article class="caso medio" id="pendientes"><div class="dice"><h3>Quedó para después y se olvidó</h3><p>Las conversaciones sin respuesta quedan a la vista, con el tiempo que llevan esperando.</p></div><div class="cambio"><div class="antes"><div class="hoja apagado mano">Contestar:<br>Paula (¿o Paola?)<br>el del correo<br><span class="tachado">Andrés</span></div><p class="pie-ej">Escena de ejemplo</p></div><div class="despues"><div class="panel"><header><b>Sin respuesta</b><small>primero la más antigua</small></header><div class="fila"><span>Paula Vera</span><span>hace 3 horas</span></div><div class="fila"><span>Rodrigo Díaz</span><span>hace 40 minutos</span></div><div class="fila"><span>Camila Reyes</span><span>hace 5 minutos</span></div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con AicoreLink</button></div></div></article>
   </div>
 </section>
 
-<section class="doc">
-  <div class="wrap">
-    <nav class="sidx" aria-label="En esta página">
-      <a href="#problema">El problema real</a>
-      <a href="#para-quien">Para quién es</a>
-      <a href="#como-funciona">Cómo funciona</a>
-      <a href="#incluye">Qué incluye</a>
-      <a href="#no-incluye">Qué no incluye</a>
-      <a href="#cual-elegir">Cuál elegir</a>
-      <a href="#precio">Qué define el precio</a>
-      <a href="#objecion">La pregunta difícil</a>
-    </nav>
-
-    <div class="prose">
-      <h2 id="problema">La consulta que llega por Instagram no está en tu correo</h2>
-
-      <p class="abre">Hoy tu negocio se escribe por cinco lados distintos y ninguno se habla con el otro. El correo de una persona que pide una cotización, el WhatsApp de otra que ya está lista para venir, el mensaje de Instagram que nadie vio, el chat de Facebook que quedó en tres semanas atrás. Todo junto suma un número que ningún negocio puede responder bien, y lo que se pierde son consultas que ya estaban decididas a comprar.</p>
-
-      <p>El daño no es sólo la consulta perdida. También es que nadie sabe qué respondió cada uno, qué quedó pendiente, ni por qué un cliente que estaba listo no volvió a escribir. Se aprende de los resultados en lugar de mirar los resultados.</p>
-
-      <p>AicoreLink junta esos canales en una sola bandeja y pone un agente al frente, no para hablar con tus clientes por ti, sino para que la respuesta esté escrita y esperando cuando la abras.</p>
-
-      <h2 id="para-quien">Para quién es, y para quién no</h2>
-
-      <p>Es para negocios que reciben consultas comerciales por varios canales a la vez y hoy las responden a ratos: estudios, agencias, consultoras y servicios profesionales con equipo chico. El perfil ideal es el de un negocio con dos o más personas escribiendo, y con volumen suficiente para que las respuestas tardías cuesten ventas.</p>
-
-      <p>No es para el negocio que recibe tres mensajes al día. Con ese volumen, la bandeja unificada no se paga sola.</p>
-
-      <p>Tampoco es para el negocio que ya tiene un CRM que le resuelve el problema. Si tus consultas entran, se reparten y se responden dentro de tu sistema actual, agregar otra bandeja es ruido.</p>
-
-      <p>Y conviene decirlo claro: AicoreLink <strong>no es un constructor de bots</strong>. No es una automatización que se instala y se olvida, ni un script que conteste a todos. Es una bandeja de trabajo con un asistente que redacta, para que la decisión siga siendo de una persona.</p>
-
-      <h2 id="como-funciona">Cómo funciona, paso por paso</h2>
-
-      <ol>
-        <li>Se conectan los canales que ya usas: WhatsApp Business, tu cuenta de correo y las redes sociales que te interesen. No se cambia el número que tus clientes ya tienen guardado.</li>
-        <li>Todo entra en una bandeja única, ordenado por cliente y no por canal. Ves la conversación completa de esa persona, no un fragmento suelto de cada lado.</li>
-        <li>El agente lee el contexto —qué te preguntó antes, qué le respondiste, en qué está tu negocio— y redacta una respuesta posible con tu tono, no con uno genérico.</li>
-        <li>Si la consulta es clara, la respuesta queda lista para que la apruebes con un clic. Si es ambigua o delicada, el agente no inventa: marca la conversación y te la entrega para que respondas tú.</li>
-        <li>Nada sale sin que alguien lo apruebe. Queda registro de qué se respondió, qué quedó pendiente y quién lo tomó.</li>
-      </ol>
-
-      <p>El resultado no es que las conversaciones dejen de ser tuyas. Es que dejas de empezar cada una desde cero, sin contexto y con prisa.</p>
-
-      <h2 id="incluye">Qué incluye</h2>
-
-      <ul class="feat">
-        <li><strong>Una bandeja, varios canales.</strong> <span>WhatsApp, correo y redes sociales juntos, ordenados por cliente.</span></li>
-        <li><strong>Respuestas redactadas.</strong> <span>El agente propone la respuesta con el contexto de esa conversación y tu tono.</span></li>
-        <li><strong>Historial del cliente.</strong> <span>Lo que ya conversaste y lo que le respondiste, a la vista al contestar.</span></li>
-        <li><strong>Pendientes que se ven.</strong> <span>Sabes qué conversación quedó sin respuesta y hace cuánto.</span></li>
-        <li><strong>Escalamiento a una persona.</strong> <span>Cuando la consulta no es obvia, el agente la marca y te la pasa.</span></li>
-        <li><strong>Registro de lo enviado.</strong> <span>Cada respuesta queda guardada con quién la aprobó.</span></li>
-      </ul>
-
-      <h2 id="no-incluye">Qué no incluye</h2>
-
-      <div class="limites">
-        <h3>Los límites, por escrito</h3>
-        <p><strong>No responde solo ni a tu nombre.</strong> El agente redacta. El envío lo apruebas tú. No hay modo automático en que una IA hable con tus clientes sin que alguien lo revise.</p>
-        <p><strong>No es un CRM.</strong> Es la capa donde se responde. Si necesitas registrar el embudo de ventas, las propuestas y sus etapas, eso es otra herramienta y hay que decirlo antes.</p>
-        <p><strong>No contesta llamadas ni voz.</strong> Si el volumen de llamadas es tu problema real, mira el <a href="../portal-paciente/">Portal del Paciente</a> o <a href="../captacion-360/">Captación 360</a>, que atacan otro punto.</p>
-        <p><strong>No sincroniza tus cuentas de redes para publicar.</strong> Une las conversaciones que llegan por esos canales; no publica contenido ni gestiona campañas.</p>
-        <p><strong>No es un constructor de bots.</strong> Si quieres que un bot atienda solo y aprenda solo, este no es el producto.</p>
-      </div>
-
-      <h2 id="cual-elegir">Si tu problema son los pacientes, no los mensajes, esto no te sirve</h2>
-
-      <p>AicoreLink resuelve un problema de comunicación comercial. Si el tuyo es clínico, agregar un asistente de correo no lo toca.</p>
-
-      <p>Si lo que se te desordena son las <strong>citas, las fichas y el equipo</strong>, lo que necesitas es <a href="../aicoremed/">AiCoreMed</a>. Si el problema es que <strong>entran muy pocos pacientes</strong>, y no que se te pierdan los que ya te escribieron, el trabajo es de <a href="../captacion-360/">Captación 360</a>. Y si lo que necesitas es <strong>aprender el método antes de contratar nada</strong>, <a href="../iapo/">iapo.cl</a> es gratuito y tiene lo mismo que enseñamos en público.</p>
-
-      <div class="sibs">
-        <a href="../aicoremed/"><b>AiCoreMed</b><span>Para ordenar agenda y fichas clínicas.</span></a>
-        <a href="../captacion-360/"><b>Captación 360</b><span>Para conseguir más pacientes, no más respuestas.</span></a>
-        <a href="../portal-paciente/"><b>Portal del Paciente</b><span>Para sacar las llamadas de confirmación de encima.</span></a>
-        <a href="../iapo/"><b>iapo.cl</b><span>Para aprender el método sin contratar nada.</span></a>
-      </div>
-
-      <h2 id="precio">Qué determina el precio</h2>
-
-      <p>AicoreLink se habilita por cliente y se activa según los canales que conectes, no según la cantidad de conversaciones. Cobrar por mensaje incentiva justo lo contrario de lo que quieres: que el agente responda menos.</p>
-
-      <dl class="facts2">
-        <div><dt>Canales conectados</dt><dd>WhatsApp, correo y cada red social que sumes funcionan como una unidad.</dd></div>
-        <div><dt>Cuentas y usuarios</dt><dd>El precio sube con las personas que leen y aprueban respuestas, no con los clientes que escriben.</dd></div>
-        <div><dt>Memoria del negocio</dt><dd>Cuanto más contexto propio se le da, mejores son las propuestas de respuesta.</dd></div>
-      </dl>
-
-      <p>Lo que <strong>no</strong> determina el precio: cuántos mensajes recibes. Un negocio con muchos mensajes y respuestas rápidas paga lo mismo que uno con pocos.</p>
-
-      <div class="objecion" id="objecion">
-        <h2>La pregunta que más nos hacen: ¿qué pasa si la IA le escribe algo que no era?</h2>
-        <p>Es la pregunta correcta, y la respuesta corta es esta: no se manda nada sin que una persona lo apruebe. Todo el diseño está pensado para que la IA nunca hable con tu cliente en tu nombre sin revisión.</p>
-        <p><strong>Nada sale automáticamente.</strong> El agente redacta; tú lees y apruebas. Ese es todo el mecanismo, y por eso funciona en negocios donde un error de tono cuesta más que el tiempo que ahorra.</p>
-        <p><strong>El tono se aprende de lo que ya escribiste.</strong> No inventa la voz de tu empresa: usa tus respuestas reales. Y si el agente no encuentra el tono con confianza, no propone, avisa.</p>
-        <p><strong>Las consultas ambiguas se devuelven.</strong> Si la pregunta pide un precio que no puedes fijar por chat, o toca algo delicado, el agente marca la conversación y te la entrega. No improvisa.</p>
-        <p><strong>Queda registro de quién aprobó qué.</strong> Si algo sale mal, no es un misterio: está en el historial, con la conversación y la persona que la aprobó.</p>
-        <p>Y por último, lo más importante: AicoreLink está <strong>en construcción</strong>. No lo estamos vendiendo como si ya estuviera listo. Si quieres saber cuándo lo esté, <a href="#contacto">escríbenos</a> y te avisamos.</p>
-      </div>
-    </div>
-  </div>
+<section class="claro-si" id="para-quien">
+  <div class="si"><h2>Te sirve si</h2><ul><li>Recibes consultas comerciales por dos o más canales</li><li>Responden varias personas y a veces se cruzan</li><li>Contestar tarde ya te ha costado ventas</li></ul></div>
+  <div class="no" id="no-incluye"><h2>Lo que no hace</h2><ul><li>No responde solo ni en tu nombre</li><li>No es un CRM ni lleva tu embudo de ventas</li><li>No atiende llamadas</li><li>No publica en redes ni maneja campañas</li><li>Si recibes pocos mensajes al día, no lo necesitas</li></ul></div>
 </section>
 
-<section class="cta sheet" id="contacto">
-  <div class="wrap">
-    <h2>¿Quieres que te avisemos cuando esté?</h2>
-    <p class="sub">Cuéntanos por qué canales te escriben hoy y cuántos mensajes quedan sin responder. Con eso te decimos si AicoreLink te sirve y en qué te ahorra tiempo.</p>
-    <div class="actions">
-      <a class="btn p" href="https://wa.me/56975680702?text=Hola%2C%20quiero%20saber%20cu%C3%A1ndo%20est%C3%A9%20listo%20AicoreLink" rel="noopener">Avísenme cuando esté listo</a>
-      <a class="btn g" href="../iapo/">Ver material público</a>
-    </div>
-  </div>
-  <svg class="cta-line" id="cta-line" viewBox="0 0 1600 140" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 100H300l12-8 12 8H420l10-70 18 100 10-40H700l12-8 12 8H820l10-70 18 100 10-40H1100l12-8 12 8H1220l10-70 18 100 10-40H1600"/></svg>
+<section class="precio" id="precio">
+  <h2>El precio dependerá de tres cosas</h2>
+  <p>No de la cantidad de mensajes que recibas.</p>
+  <dl class="lista"><div><dt>Canales</dt><dd>WhatsApp, correo y cada red que conectes.</dd></div><div><dt>Personas</dt><dd>Quienes leen y aprueban respuestas.</dd></div><div><dt>Memoria del negocio</dt><dd>Cuánto contexto propio usa el agente.</dd></div></dl>
+</section>
+
+<section class="preguntas" id="objecion"><div class="wrap">
+  <h2>Antes de anotarte</h2>
+  <div><details><summary>¿Ya lo puedo usar?</summary><p>Todavía no. Está en construcción y lo que ves aquí son bocetos. Si nos escribes, te avisamos cuando puedas probarlo.</p></details><details><summary>¿Tengo que cambiar mi número de WhatsApp?</summary><p>No. Se conectan los canales que ya usas, con el número que tus clientes tienen guardado.</p></details><details><summary>¿De dónde saca mi tono?</summary><p>De tus respuestas anteriores. Si no tiene suficiente información para imitarlo, avisa y no propone.</p></details></div>
+</div></section>
+
+<nav class="otros" id="cual-elegir" aria-label="Otros productos">
+  <h2>Si lo que te duele es otra cosa</h2>
+  <a href="../aicoremed/">Buscar fichas te quita tiempo de consulta<small>AiCoreMed</small></a><a href="../captacion-360/">Te sobran horas y los mensajes se enfrían<small>Captación 360</small></a><a href="../portal-paciente/">El teléfono no para por lo mismo de siempre<small>Portal del Paciente</small></a><a href="../iapo/">Quieres aprender a usar IA por tu cuenta<small>iapo.cl</small></a>
+</nav>
+
+<section class="fin" id="contacto">
+  <h2>¿Por dónde te escriben tus clientes?</h2>
+  <p>Cuéntanos qué canales usas y dónde se te pierden mensajes. Te avisamos cuando AicoreLink esté listo para probar.</p>
+  <div class="acciones"><a class="btn" href="https://wa.me/56975680702?text=Hola%2C%20quiero%20saber%20cu%C3%A1ndo%20est%C3%A9%20listo%20AicoreLink" target="_blank" rel="noopener">Avísenme cuando esté listo</a></div>
 </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-in">
-      <div>
-        <a class="brand" href="../../"><img class="brand-img" src="../../assets/logo.svg" alt="Aicore Agency" width="1467" height="389"></a>
-        <p style="margin-top:14px;max-width:24em">Agentes de IA y automatización para clínicas y negocios. Viña del Mar, Chile.</p>
-      </div>
-      <div><h4>Productos</h4><ul>
-        <li><a href="../aicoremed/">AiCoreMed</a></li>
-        <li><a href="../captacion-360/">Captación 360</a></li>
-        <li><a href="../portal-paciente/">Portal del Paciente</a></li>
-        <li><a href="./">AicoreLink</a></li>
-        <li><a href="../iapo/">iapo.cl</a></li>
-      </ul></div>
-      <div><h4>Contacto</h4><ul>
-        <li><a href="https://wa.me/56975680702" rel="noopener">WhatsApp</a></li>
-        <li><a href="mailto:contacto@aicorebots.com">contacto@aicorebots.com</a></li>
-      </ul></div>
-      <div><h4>Legal</h4><ul>
-        <li><a href="../../privacidad/">Privacidad</a></li>
-        <li><a href="../../terminos/">Términos</a></li>
-        <li><a href="../../aviso-legal/">Aviso legal</a></li>
-      </ul></div>
-    </div>
-    <p class="legal">© 2026 Aicore Agency. Todos los derechos reservados.</p>
-  </div>
-</footer>
-
-<script src="../../assets/site.js" defer></script>
+<footer><div class="wrap">
+  <div><img src="../../assets/logo.svg" alt="Aicore Agency" width="1467" height="389" loading="lazy"><p>Agentes de IA y automatización para clínicas y negocios. Viña del Mar, Chile.</p></div>
+  <nav aria-label="Productos"><b>Productos</b><a href="../aicoremed/">AiCoreMed</a><a href="../captacion-360/">Captación 360</a><a href="../portal-paciente/">Portal del Paciente</a><a href="../aicorelink/">AicoreLink</a><a href="../iapo/">iapo.cl</a></nav>
+  <nav aria-label="Contacto"><b>Contacto</b><a href="https://wa.me/56975680702" rel="noopener">WhatsApp</a><a href="mailto:contacto@aicorebots.com">contacto@aicorebots.com</a><a href="../../faq/">Preguntas frecuentes</a></nav>
+  <nav aria-label="Legal"><b>Legal</b><a href="../../privacidad/">Privacidad</a><a href="../../terminos/">Términos</a><a href="../../aviso-legal/">Aviso legal</a></nav>
+  <small>© 2026 Aicore Agency</small>
+</div></footer>
+<script src="../../assets/ficha.js" defer></script>
 </body>
 </html>

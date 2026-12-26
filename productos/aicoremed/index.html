@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AiCoreMed: software de gestión clínica con IA | Aicore Agency</title>
 <meta name="description" content="AiCoreMed ordena agenda, fichas y equipo de tu consultorio en la nube, con un asistente de IA que resume y busca. Datos aislados por clínica, hecho en Chile.">
-<meta name="theme-color" content="#a9dcc7">
+<meta name="theme-color" content="#e6eaec">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AiCoreMed: software de gestión clínica con IA">
 <meta property="og:description" content="Agenda, fichas y equipo en un solo lugar, con un asistente de IA que resume, redacta y busca. Pensado para el canal por el que hoy agendas.">
@@ -18,186 +18,82 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://aicorebots.com/assets/og-aicoremed.png">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="../../assets/site.css">
-<link rel="stylesheet" href="../../assets/productos.css">
-<link rel="stylesheet" href="../../assets/producto.css">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://aicorebots.com/#website", "url": "https://aicorebots.com", "name": "Aicore Agency", "inLanguage": "es-CL"}, {"@type": "Organization", "@id": "https://aicorebots.com/#org", "name": "Aicore Agency", "url": "https://aicorebots.com", "logo": {"@type": "ImageObject", "url": "https://aicorebots.com/assets/logo.svg", "width": 1467, "height": 389, "caption": "aicorebots"}, "description": "Agentes de IA y automatización para clínicas y negocios que atienden por WhatsApp.", "telephone": "+56 9 7568 0702", "email": "contacto@aicorebots.com", "areaServed": "Viña del Mar, Valparaiso Region, Chile", "address": {"@type": "PostalAddress", "streetAddress": "1 Oriente 714", "addressLocality": "Viña del Mar", "addressCountry": "CL"}, "foundingDate": "2025", "sameAs": ["https://iapo.cl"]}, {"@type": "Service", "@id": "https://aicorebots.com/#svc-aicoremed", "name": "AiCoreMed", "serviceType": "Software de gestión clínica con IA", "description": "Gestión clínica en la nube para médicos independientes y clínicas pequeñas y medianas. Reúne agenda, fichas y equipo, y suma un asistente de IA que resume, redacta y busca.", "url": "https://med.aicorebots.com", "provider": {"@id": "https://aicorebots.com/#org"}, "areaServed": {"@type": "Country", "name": "Chile"}, "audience": {"@type": "MedicalAudience", "audienceType": "Médicos independientes y clínicas de 1 a 10 profesionales"}, "mainEntity": {"@id": "https://aicorebots.com/productos/aicoremed/"}, "inLanguage": "es-CL"}, {"@type": "WebPage", "@id": "https://aicorebots.com/productos/aicoremed/", "url": "https://aicorebots.com/productos/aicoremed/", "name": "AiCoreMed: software de gestión clínica con IA | Aicore Agency", "isPartOf": {"@id": "https://aicorebots.com/#website"}, "inLanguage": "es-CL", "breadcrumb": {"@id": "https://aicorebots.com/productos/aicoremed/#breadcrumb"}, "mainEntity": {"@id": "https://aicorebots.com/#svc-aicoremed"}}, {"@type": "BreadcrumbList", "@id": "https://aicorebots.com/productos/aicoremed/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://aicorebots.com/"}, {"@type": "ListItem", "position": 2, "name": "Productos", "item": "https://aicorebots.com/productos/"}, {"@type": "ListItem", "position": 3, "name": "AiCoreMed", "item": "https://aicorebots.com/productos/aicoremed/"}]}]}
 </script>
-<link rel="stylesheet" href="../../assets/interior.css">
+<link rel="preload" href="../../assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/home.css">
+<link rel="stylesheet" href="../../assets/ficha.css">
 </head>
-<body class="page-aicoremed">
-<div class="prog" id="prog" aria-hidden="true"></div>
-
-<header class="nav">
-  <div class="bar">
-    <a class="brand" href="../../" aria-label="Aicore Agency, inicio">
-      <img class="brand-img" src="../../assets/logo-tinta.svg" alt="Aicore Agency" width="1467" height="389">
-    </a>
-    <nav class="links" aria-label="Principal">
-      <a href="../">Productos</a>
-      <a href="../../#sistema">Sistema</a>
-      <a href="../../#metodo">Método</a>
-      <a href="../../#infraestructura">Infraestructura</a>
-    </nav>
-    <a class="btn p" href="#contacto">Hablar por WhatsApp</a>
-  </div>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="nav estatica" id="nav">
+  <a class="marca" href="../../" aria-label="Aicore Agency, inicio"><img src="../../assets/logo-tinta.svg" alt="Aicore Agency" width="1467" height="389"></a>
+  <nav aria-label="Principal" id="menu"><a href="../../#sistema">Sistema</a><a class="activo" href="../">Productos</a><a href="../../#infraestructura">Infraestructura</a><a href="../../#metodo">Método</a><a href="../../faq/">Preguntas</a></nav>
+  <a class="btn chico" href="#contacto">Hablar por WhatsApp</a>
+  <button class="abrir" id="abrir" aria-expanded="false" aria-controls="menu">Menú</button>
 </header>
 
-<main>
-<section class="phead" id="top">
-  <div class="wrap">
-    <nav class="crumbs" aria-label="Ruta"><a href="../../">Inicio</a><i>/</i><a href="../">Productos</a><i>/</i><span>AiCoreMed</span></nav>
-    <h1>AiCoreMed: software de gestión clínica con IA</h1>
-    <p class="h1-sub">El sistema que ordena tu consultorio o tu clínica</p>
-    <p class="sub">Agenda, fichas y equipo en un solo lugar, con un asistente de IA que hace el trabajo repetitivo por ti. Hecho en Chile, pensado para trabajar por WhatsApp.</p>
-    <span class="st">En producción</span>
+<main id="contenido">
+<section class="cab">
+  <div class="texto">
+    <nav class="ruta" aria-label="Ruta"><a href="../../">Inicio</a><i>/</i><a href="../">Productos</a><i>/</i><span>AiCoreMed</span></nav>
+    <p class="nombre">AiCoreMed <span>En producción</span></p>
+    <h1>Deja de buscar la ficha mientras el paciente espera</h1>
+    <p class="bajada">Agenda, fichas y equipo en una sola pantalla, con un asistente de IA que resume, redacta y encuentra. Tú atiendes, revisas y firmas.</p>
+    <div class="acciones"><a class="btn" href="https://wa.me/56975680702?text=Hola%2C%20quiero%20una%20demostraci%C3%B3n%20de%20AiCoreMed" target="_blank" rel="noopener">Pedir una demostración</a><a class="btn borde" href="https://med.aicorebots.com" rel="noopener">Abrir AiCoreMed</a></div>
+  </div>
+  <div class="obra"><div class="ventana"><img src="../../assets/img/aicoremed-hoy.webp" width="1344" height="840" alt="Pantalla Hoy de AiCoreMed: las horas del día de cuatro profesionales y lo que falta por resolver" decoding="async"></div></div>
+</section>
+
+<section class="casos" id="dolores">
+  <h2>Dónde se va el tiempo de una consulta</h2>
+  <p class="guia">Seis momentos que se repiten en consultas de uno a diez profesionales, y cómo cambian.</p>
+  <div class="malla" id="incluye">
+    <article class="caso ancho" id="agenda"><div class="dice"><h3>La agenda dice una hora y el cuaderno dice otra</h3><p>Agenda, fichas y equipo comparten la misma información. Lo que cambia una persona lo ven todas.</p></div><div class="cambio"><div class="antes"><div class="regueros apagado"><div class="hoja mano">Bruno S.<br>10:30, trae exámenes</div><div class="hoja"><small>Planilla del equipo</small><b>Salas, Bruno</b><br>11:00, sin confirmar</div><div class="hoja"><small>WhatsApp</small>¿Al final mi hora era a las 10 o a las 11?</div><div class="hoja mano">Llamar a Bruno<br>(¿cambió la hora?)</div></div><p class="pie-ej">Datos de ejemplo</p></div><div class="despues"><div class="ventana"><img src="../../assets/img/aicoremed-agenda.webp" width="1344" height="840" alt="Agenda de AiCoreMed con las horas de cuatro profesionales en la misma vista" loading="lazy" decoding="async"></div><p class="pie-ej">Datos de ejemplo</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con AiCoreMed</button></div></div></article>
+    <article class="caso medio" id="nota"><div class="dice"><h3>Terminas de atender y recién empiezas a escribir</h3><p>El asistente deja la nota redactada a partir de la consulta. Tú corriges y firmas.</p></div><div class="cambio"><div class="antes"><div class="hoja apagado"><small>20:40, ficha de Marta Godoy</small><b>Motivo de consulta</b><br><span class="cursor"></span><div class="nota-larga"></div><div class="nota-larga"></div><div class="nota-larga" style="width:60%"></div><p class="tenue" style="margin-top:22px">Quedan otras fichas por escribir</p></div><p class="pie-ej">Escena de ejemplo</p></div><div class="despues"><div class="panel"><header><b>Marta Godoy</b><small>Borrador del asistente</small></header><div><b>Motivo</b><br>Control de presión arterial.<br><b>Evolución</b><br>Refiere buena tolerancia al tratamiento.<br><b>Plan</b><br>Mantener indicación y control en tres meses.</div><div class="fila"><span class="tenue" id="firma" hidden>Ya forma parte de la ficha</span><button class="accion" type="button" data-hecho="Firmada" data-luego="firma">Revisar y firmar</button></div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con AiCoreMed</button></div></div></article>
+    <article class="caso medio" id="busqueda"><div class="dice"><h3>“¿Qué me recetó la última vez?”</h3><p>Le preguntas a la ficha en palabras simples. La respuesta viene con la fecha de la atención, para que la verifiques.</p></div><div class="cambio"><div class="antes"><div class="regueros apagado"><div class="hoja"><small>14 de agosto</small><div class="nota-larga"></div><div class="nota-larga"></div></div><div class="hoja"><small>Sin fecha</small><div class="nota-larga"></div><div class="nota-larga"></div></div><div class="hoja"><small>30 de julio</small><div class="nota-larga"></div><div class="nota-larga"></div></div><div class="hoja mano">¿Está en la otra carpeta?</div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="despues"><div class="panel"><header><b>Buscar en la ficha</b><small>Carla Núñez</small></header><div>¿Qué se le indicó en el último control?</div><div><b>Losartán 50 mg, una vez al día.</b><br><span class="tenue">Control del 14 de agosto de 2026, firmado por la Dra. Fuentes.</span></div><div class="fila"><span class="marcado">Abrir esa atención</span></div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con AiCoreMed</button></div></div></article>
+    <article class="caso ancho vuelta" id="confirmar"><div class="dice"><h3>Confirmar las horas de mañana, una llamada a la vez</h3><p>La confirmación sale por WhatsApp. Si el paciente necesita cambiar la hora, lo pide ahí mismo y se refleja en la agenda.</p></div><div class="cambio"><div class="antes"><div class="panel apagado"><header><b>Llamar hoy</b><small>lista en papel</small></header><div class="fila"><span>Ana Pérez</span><span class="tenue">no contesta</span></div><div class="fila"><span>Hugo Bravo</span><span class="tenue">buzón de voz</span></div><div class="fila"><span class="tachado">Elena Vargas</span><span class="tenue">confirmada</span></div><div class="fila"><span>Luis Araya</span><span class="tenue">llamar después de las 18</span></div><div class="fila"><span>Nicolás Pino</span><span class="tenue">número equivocado</span></div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="despues"><div class="duo"><div class="fono"><div class="pantalla"><div class="barra"><i></i><b>Tu consulta</b><small>en línea</small></div><div class="msgs"><p>Hola, Ana. Te esperamos mañana a las 10:00 con la Dra. Fuentes. ¿Confirmas?</p><p class="yo">Sí, ahí estaré</p><p class="ok"><b>Hora confirmada</b>Mañana, 10:00</p></div></div></div><div class="panel"><header><b>Mañana</b><small>Dra. Fuentes</small></header><div class="fila"><span>10:00 Ana Pérez</span><span class="marcado">Confirmada</span></div><div class="fila"><span>10:30 Hugo Bravo</span><span class="marcado">Confirmada</span></div><div class="fila"><span>11:00 Luis Araya</span><span class="tenue">Pide cambiar</span></div></div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con AiCoreMed</button></div></div></article>
+    <article class="caso medio" id="error-ia"><div class="dice"><h3>¿Y si la IA se equivoca?</h3><p>Lo que escribe queda como borrador. Sin la firma del profesional no entra a la ficha, y tampoco agenda por su cuenta.</p></div><div class="cambio"><div class="fijo-v"><div class="camino" style="--n:3"><div class="nada"><b>Borrador</b>Lo redacta el asistente</div><div class="luz"><b>Tu revisión</b>Corriges o descartas</div><div><b>Ficha</b>Solo lo que firmaste</div></div></div></div></article>
+    <article class="caso medio" id="datos"><div class="dice"><h3>¿Quién más puede ver las fichas de mis pacientes?</h3><p>Todo vive en un VPS privado, también la IA. Los datos van cifrados, con respaldo diario y bajo la Ley 19.628.</p></div><div class="cambio"><div class="fijo-v"><div class="boveda"><b>VPS privado</b><div>Clínica A</div><div>Tu clínica</div><div>Clínica C</div><div class="ia">La IA también corre aquí dentro</div></div><p class="pie-ej">Cada clínica con sus datos aislados</p></div></div></article>
   </div>
 </section>
 
-<section class="doc">
-  <div class="wrap">
-    <nav class="sidx" aria-label="En esta página">
-      <a href="#problema">El problema real</a>
-      <a href="#para-quien">Para quién es</a>
-      <a href="#como-funciona">Cómo funciona</a>
-      <a href="#incluye">Qué incluye</a>
-      <a href="#no-incluye">Qué no incluye</a>
-      <a href="#cual-elegir">Cuál elegir</a>
-      <a href="#precio">Qué define el precio</a>
-      <a href="#objecion">La pregunta difícil</a>
-    </nav>
-
-    <div class="prose">
-      <h2 id="problema">El problema no es la falta de horas, es que nadie las encuentra</h2>
-
-      <p class="abre">Un consultorio no se cae por falta de pacientes. Se cae por las dos horas que se van en buscar la ficha de un paciente que atiende cada veinte minutos, en confirmar por teléfono lo que ya estaba anotado, en reconstruir un historial que nadie dejó ordenado. Ese trabajo no aparece en ningún plan de negocio y aun así decide si el mes cierra bien o mal.</p>
-
-      <p>La promesa de AiCoreMed es angosta a propósito: que la agenda, la ficha clínica y la información del equipo dejen de estar repartidos. No prometemos más pacientes. Prometemos que el tiempo que hoy se pierde buscando datos se devuelva a la atención.</p>
-
-      <p>Y hay una segunda razón, más silenciosa. Casi todas las clínicas chilenas agendan por WhatsApp. Cualquier sistema que no hable ese idioma termina siendo un segundo lugar donde nadie mira. AiCoreMed se integra con el canal real en vez de reemplazarlo.</p>
-
-      <h2 id="para-quien">Para quién es, y para quién no</h2>
-
-      <p>Es para médicos independientes y para clínicas de uno a diez profesionales. El tamaño no es un capricho estadístico: es el punto donde la agenda, las fichas y el equipo siguen siendo manejables por una o dos personas y todavía no hay una persona dedicada a que nada se caiga.</p>
-
-      <p>No es para ti si tienes un hospital con departamentos estructurados y personal administrativo dedicado, porque ahí el problema son los procesos internos y esto es solo una pieza del rompecabezas. Tampoco es para consultorios que no usan ficha clínica en ningún sentido: no hay nada que ordenar y el sistema no aporta.</p>
-
-      <p>Y conviene decirlo claro: no es un producto para quien busca replacear un software clínico que ya le funciona y conoce todo su equipo. Cambiar de sistema clínico cuesta tiempo real, y si el tuyo anda bien, la decisión honesta es no cambiar.</p>
-
-      <h2 id="como-funciona">Cómo funciona, paso por paso</h2>
-
-      <p>El flujo real es este, y funciona con las herramientas que ya tienes:</p>
-
-      <ol>
-        <li>El paciente escribe por WhatsApp, como escribe hoy. No cambia de app ni aprende nada nuevo.</li>
-        <li>El sistema conecta esa conversación con la ficha del paciente y con la agenda del profesional, no en un chat paralelo sino sobre los datos reales.</li>
-        <li>La IA de Aicore trabaja en segundo plano. Resume una consulta, redacta la nota a partir de lo que se conversó y recupera un antecedente cuando alguien pregunta.</li>
-        <li>Lo que la IA produce queda en la ficha, listo para que el profesional lo revise y lo firme. Nada se archiva sin que alguien lo mire.</li>
-        <li>Cuando llega una hora, el paciente recibe la confirmación por el mismo WhatsApp. Si necesita cambiarla, la solicitud vuelve al mismo canal y se refleja en la agenda.</li>
-      </ol>
-
-      <p>La IA corre en un VPS privado, junto con el resto del sistema, y no en una API externa. Ninguna ficha clínica sale de nuestros servidores para que un modelo de terceros la procese. Eso no es un detalle técnico: es la diferencia entre una clínica que puede decir que sí y una que tiene que pedir permiso.</p>
-
-      <h2 id="incluye">Qué incluye</h2>
-
-      <ul class="feat">
-        <li><strong>Agenda y fichas clínicas en un solo lugar.</strong> <span>Sin planillas sueltas, sin un cuaderno y un sistema que nunca coinciden.</span></li>
-        <li><strong>Varias clínicas en una plataforma.</strong> <span>Cada una con sus datos aislados de las demás, como si fueran sistemas separados.</span></li>
-        <li><strong>Asistente de IA.</strong> <span>Para resumir, redactar y encontrar información dentro de las fichas.</span></li>
-        <li><strong>Integración con WhatsApp.</strong> <span>El canal por el que tu paciente agenda hoy queda conectado a la agenda de verdad.</span></li>
-        <li><strong>Datos multi-tenant sobre infraestructura propia.</strong> <span>Aislamiento entre clínicas, cifrado en tránsito y reposo, respaldos diarios.</span></li>
-      </ul>
-
-      <h2 id="no-incluye">Qué no incluye</h2>
-
-      <div class="limites">
-        <h3>Los límites, por escrito</h3>
-        <p><strong>No reemplaza el juicio clínico.</strong> La IA redacta y ordena. La firma, el diagnóstico y la indicación siguen siendo del profesional tratante, siempre.</p>
-        <p><strong>No es un sistema de imagen ni de laboratorio.</strong> Si tu clínica necesita integrar SAD, RIS o un laboratorio externo con intercambio estructurado, eso se conversa aparte y no viene incluido.</p>
-        <p><strong>No migra tu historia clínica automáticamente.</strong> Si vienes de otro sistema y quieres el historial histórico, esa carga se cotiza por separado.</p>
-        <p><strong>No incluye hardware, impresoras ni configuradores de laboratorio.</strong> Tampoco incluye licencias de terceros que hoy ya pagas.</p>
-        <p><strong>No sustituye el resguardo físico que ya tienes.</strong> Nosotros respaldamos; el respaldo en papel de tu consulta sigue siendo tuyo.</p>
-      </div>
-
-      <h2 id="cual-elegir">Si tu problema es conseguir pacientes, esto no es lo que buscas</h2>
-
-      <p>Conviene decirlo antes de que lo descubras en una demostración. AiCoreMed ordena lo que ya tienes. Si el cuello de botella es que entran seis consultas al mes y necesitas veinte, ordenar seis consults no sirve de nada.</p>
-
-      <p>Para eso existe <a href="../captacion-360/">Captación 360</a>, que une anuncios, un agente de conversación y la agenda para medir de dónde viene cada paciente nuevo. Y si lo que más te pesa es el tiempo que se va en confirmar y reprogramar, el <a href="../portal-paciente/">Portal del Paciente</a> reduce esas llamadas por sí solo.</p>
-
-      <div class="sibs">
-        <a href="../captacion-360/"><b>Captación 360</b><span>Si te faltan pacientes, no horas para atenderlos.</span></a>
-        <a href="../portal-paciente/"><b>Portal del Paciente</b><span>Si gastas el día en confirmaciones por teléfono.</span></a>
-        <a href="../aicorelink/"><b>AicoreLink</b><span>Si el problema son los mensajes que entran por correo y redes.</span></a>
-        <a href="../iapo/"><b>iapo.cl</b><span>Si quieres aprender a usar IA antes de contratar nada.</span></a>
-      </div>
-
-      <h2 id="precio">Qué determina el precio</h2>
-
-      <p>No publicamos cifras porque no serían ciertas para ti. El precio se calcula sobre tres cosas concretas, y estas son las únicas que lo mueven:</p>
-
-      <dl class="facts2">
-        <div><dt>Cantidad de profesionales</dt><dd>Cuántas agendas y cuántos perfiles de equipo se administran.</dd></div>
-        <div><dt>Cantidad de sedes</dt><dd>Si es una clínica o son varias. Cada sede queda aislada de las demás.</dd></div>
-        <div><dt>Estado actual de los datos</dt><dd>Partir de cero es más rápido que migrar un historial histórico.</dd></div>
-      </dl>
-
-      <p>Lo que <strong>no</strong> cambia el precio: cuántas horas agendas, si la consulta dura quince minutos o una hora, o si el paciente escribe mucho. No cobramos por uso de la IA.</p>
-
-      <div class="objecion" id="objecion">
-        <h2>La pregunta que más nos hacen: ¿y si el asistente se equivoca?</h2>
-        <p>Es la pregunta correcta y no tiene una respuesta de folleto. Estas son las tres cosas que operan en verdad:</p>
-        <p><strong>Primero, la IA no firma nada.</strong> Todo lo que produce queda en estado de borrador en la ficha. Un profesional tiene que revisarlo y validarlo antes de que forme parte del historial. Si nadie lo valida, no existe como ficha.</p>
-        <p><strong>Segundo, la IA no agenda por su cuenta.</strong> Puede proponer una hora y escribir al paciente, pero la disponibilidad la define la agenda real, no el modelo. Si la hora está tomada, la propuesta simplemente no existe.</p>
-        <p><strong>Tercero, corre donde nosotros la vemos.</strong> La IA vive en nuestra infraestructura y operamos bajo la Ley 19.628. Esto no vuelve perfecto al sistema, pero sí permite que sepas exactamente dónde están tus datos, quién los ve y que no están en un servidor ajeno sin que lo sepas.</p>
-        <p>Y si algún día un paciente o un inspector pregunta, la respuesta no es una promesa: es que puedes mostrarle dónde vive la información.</p>
-      </div>
-    </div>
-  </div>
+<section class="claro-si" id="para-quien">
+  <div class="si"><h2>Te sirve si</h2><ul><li>Atiendes por tu cuenta o en una clínica de hasta diez profesionales</li><li>Tus pacientes ya te escriben por WhatsApp</li><li>Hoy usas planillas, papel o varios sistemas a la vez</li></ul></div>
+  <div class="no" id="no-incluye"><h2>Lo que no hace</h2><ul><li>No reemplaza tu criterio: diagnóstico, indicación y firma son tuyos</li><li>No integra imágenes ni laboratorio; se evalúa aparte</li><li>No carga tu historial antiguo de forma automática; se cotiza aparte</li><li>No incluye equipos ni licencias de terceros</li><li>Si tu sistema actual funciona bien, no conviene cambiarlo</li></ul></div>
 </section>
 
-<section class="cta sheet" id="contacto">
-  <div class="wrap">
-    <h2>¿Quieres ver AiCoreMed con datos tuyos?</h2>
-    <p class="sub">Cuéntanos cuántos profesionales atiende tu consultorio y qué sistema usas hoy. En 20 minutos te decimos si AiCoreMed te sirve o si de verdad necesitas otra cosa.</p>
-    <div class="actions">
-      <a class="btn p" href="https://wa.me/56975680702?text=Hola%2C%20quiero%20una%20demostraci%C3%B3n%20de%20AiCoreMed" rel="noopener">Pedir una demostración</a>
-      <a class="btn g" href="https://med.aicorebots.com" rel="noopener">Abrir AiCoreMed</a>
-    </div>
-  </div>
-  <svg class="cta-line" id="cta-line" viewBox="0 0 1600 140" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 100H300l12-8 12 8H420l10-70 18 100 10-40H700l12-8 12 8H820l10-70 18 100 10-40H1100l12-8 12 8H1220l10-70 18 100 10-40H1600"/></svg>
+<section class="precio" id="precio">
+  <h2>El precio depende de tres cosas</h2>
+  <p>No cobramos por usar la IA ni por la cantidad de horas que agendas.</p>
+  <dl class="lista"><div><dt>Profesionales</dt><dd>Cuántas agendas y perfiles se administran.</dd></div><div><dt>Sedes</dt><dd>Una clínica o varias, cada una aislada.</dd></div><div><dt>Tus datos de hoy</dt><dd>Partir de cero es más simple que traer un historial.</dd></div></dl>
+</section>
+
+<section class="preguntas" id="objecion"><div class="wrap">
+  <h2>Antes de decidir</h2>
+  <div><details><summary>¿La IA puede agendar o cambiar una hora sola?</summary><p>Puede proponer una hora y escribirle al paciente. La disponibilidad la define la agenda real: si la hora está tomada, no se ofrece.</p></details><details><summary>¿Mis datos pasan por una IA externa?</summary><p>No. El modelo corre en el mismo VPS privado que el resto del sistema.</p></details><details><summary>¿Mis pacientes tienen que instalar algo?</summary><p>No. Siguen escribiendo por WhatsApp, como hoy.</p></details></div>
+</div></section>
+
+<nav class="otros" id="cual-elegir" aria-label="Otros productos">
+  <h2>Si lo que te duele es otra cosa</h2>
+  <a href="../captacion-360/">Te sobran horas y los mensajes se enfrían<small>Captación 360</small></a><a href="../portal-paciente/">El teléfono no para por lo mismo de siempre<small>Portal del Paciente</small></a><a href="../aicorelink/">Te escriben por varios canales y algo se pierde<small>AicoreLink</small></a><a href="../iapo/">Quieres aprender a usar IA por tu cuenta<small>iapo.cl</small></a>
+</nav>
+
+<section class="fin" id="contacto">
+  <h2>Muéstranos cómo trabajas hoy</h2>
+  <p>Cuéntanos cuántos profesionales son y qué sistema usan. En 20 minutos te decimos si AiCoreMed te sirve.</p>
+  <div class="acciones"><a class="btn" href="https://wa.me/56975680702?text=Hola%2C%20quiero%20una%20demostraci%C3%B3n%20de%20AiCoreMed" target="_blank" rel="noopener">Pedir una demostración</a><a class="btn borde" href="https://med.aicorebots.com" rel="noopener">Abrir AiCoreMed</a></div>
 </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-in">
-      <div>
-        <a class="brand" href="../../"><img class="brand-img" src="../../assets/logo.svg" alt="Aicore Agency" width="1467" height="389"></a>
-        <p style="margin-top:14px;max-width:24em">Agentes de IA y automatización para clínicas y negocios. Viña del Mar, Chile.</p>
-      </div>
-      <div><h4>Productos</h4><ul>
-        <li><a href="./">AiCoreMed</a></li>
-        <li><a href="../captacion-360/">Captación 360</a></li>
-        <li><a href="../portal-paciente/">Portal del Paciente</a></li>
-        <li><a href="../aicorelink/">AicoreLink</a></li>
-        <li><a href="../iapo/">iapo.cl</a></li>
-      </ul></div>
-      <div><h4>Contacto</h4><ul>
-        <li><a href="https://wa.me/56975680702" rel="noopener">WhatsApp</a></li>
-        <li><a href="mailto:contacto@aicorebots.com">contacto@aicorebots.com</a></li>
-      </ul></div>
-      <div><h4>Legal</h4><ul>
-        <li><a href="../../privacidad/">Privacidad</a></li>
-        <li><a href="../../terminos/">Términos</a></li>
-        <li><a href="../../aviso-legal/">Aviso legal</a></li>
-      </ul></div>
-    </div>
-    <p class="legal">© 2026 Aicore Agency. Todos los derechos reservados.</p>
-  </div>
-</footer>
-
-<script src="../../assets/site.js" defer></script>
+<footer><div class="wrap">
+  <div><img src="../../assets/logo.svg" alt="Aicore Agency" width="1467" height="389" loading="lazy"><p>Agentes de IA y automatización para clínicas y negocios. Viña del Mar, Chile.</p></div>
+  <nav aria-label="Productos"><b>Productos</b><a href="../aicoremed/">AiCoreMed</a><a href="../captacion-360/">Captación 360</a><a href="../portal-paciente/">Portal del Paciente</a><a href="../aicorelink/">AicoreLink</a><a href="../iapo/">iapo.cl</a></nav>
+  <nav aria-label="Contacto"><b>Contacto</b><a href="https://wa.me/56975680702" rel="noopener">WhatsApp</a><a href="mailto:contacto@aicorebots.com">contacto@aicorebots.com</a><a href="../../faq/">Preguntas frecuentes</a></nav>
+  <nav aria-label="Legal"><b>Legal</b><a href="../../privacidad/">Privacidad</a><a href="../../terminos/">Términos</a><a href="../../aviso-legal/">Aviso legal</a></nav>
+  <small>© 2026 Aicore Agency</small>
+</div></footer>
+<script src="../../assets/ficha.js" defer></script>
 </body>
 </html>
