@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>iapo.cl: IA aplicada en español para copiar y adaptar | Aicore Agency</title>
 <meta name="description" content="Tips, prompts y repositorios de IA en español, explicados sin jerga y listos para copiar y adaptar a tu trabajo. Gratis, sin registro y sin venta detrás.">
-<meta name="theme-color" content="#0A2342">
+<meta name="theme-color" content="#e6eaec">
 <meta property="og:type" content="website">
 <meta property="og:title" content="iapo.cl: IA aplicada en español, sin jerga">
 <meta property="og:description" content="Lo que usamos a diario en Aicore, publicado en abierto. Se entra, se lee y se copia. No hay nada que contratar detrás.">
@@ -17,183 +17,90 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://aicorebots.com/assets/og-iapo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="../../assets/site.css">
-<link rel="stylesheet" href="../../assets/productos.css">
-<link rel="stylesheet" href="../../assets/producto.css">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://aicorebots.com/#website", "url": "https://aicorebots.com", "name": "Aicore Agency", "inLanguage": "es-CL"}, {"@type": "Organization", "@id": "https://aicorebots.com/#org", "name": "Aicore Agency", "url": "https://aicorebots.com", "logo": {"@type": "ImageObject", "url": "https://aicorebots.com/assets/logo.svg", "width": 1467, "height": 389, "caption": "aicorebots"}, "description": "Agentes de IA y automatización para clínicas y negocios que atienden por WhatsApp.", "telephone": "+56 9 7568 0702", "email": "contacto@aicorebots.com", "areaServed": "Viña del Mar, Valparaiso Region, Chile", "address": {"@type": "PostalAddress", "streetAddress": "1 Oriente 714", "addressLocality": "Viña del Mar", "addressCountry": "CL"}, "foundingDate": "2025", "sameAs": ["https://iapo.cl"]}, {"@type": "Service", "@id": "https://aicorebots.com/#svc-iapo", "name": "iapo.cl", "serviceType": "Comunidad y contenido sobre IA aplicada", "description": "Tips, prompts y repositorios de inteligencia artificial en español, explicados sin jerga y listos para copiar y adaptar al trabajo de cada quien. El acceso es abierto y gratuito: no hay nada que contratar ni registro obligatorio.", "url": "https://iapo.cl", "provider": {"@id": "https://aicorebots.com/#org"}, "areaServed": {"@type": "Country", "name": "Chile"}, "audience": {"@type": "Audience", "audienceType": "Personas y negocios que quieren usar IA en su trabajo sin ser programadores"}, "mainEntity": {"@id": "https://aicorebots.com/productos/iapo/"}, "inLanguage": "es-CL"}, {"@type": "WebPage", "@id": "https://aicorebots.com/productos/iapo/", "url": "https://aicorebots.com/productos/iapo/", "name": "iapo.cl: IA aplicada en español para copiar y adaptar | Aicore Agency", "isPartOf": {"@id": "https://aicorebots.com/#website"}, "inLanguage": "es-CL", "breadcrumb": {"@id": "https://aicorebots.com/productos/iapo/#breadcrumb"}, "mainEntity": {"@id": "https://aicorebots.com/#svc-iapo"}}, {"@type": "BreadcrumbList", "@id": "https://aicorebots.com/productos/iapo/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://aicorebots.com/"}, {"@type": "ListItem", "position": 2, "name": "Productos", "item": "https://aicorebots.com/productos/"}, {"@type": "ListItem", "position": 3, "name": "iapo.cl", "item": "https://aicorebots.com/productos/iapo/"}]}]}
 </script>
+<link rel="preload" href="../../assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/home.css">
+<link rel="stylesheet" href="../../assets/ficha.css">
 </head>
-<body class="page-iapo">
-<div class="prog" id="prog" aria-hidden="true"></div>
-
-<header class="nav">
-  <div class="bar">
-    <a class="brand" href="../../" aria-label="Aicore Agency, inicio">
-      <img class="brand-img" src="../../assets/logo.svg" alt="Aicore Agency" width="1514" height="778">
-    </a>
-    <nav class="links" aria-label="Principal">
-      <a href="../" style="color:#fff">Productos</a>
-      <a href="../../#sistema">Sistema</a>
-      <a href="../../#metodo">Método</a>
-      <a href="../../#infraestructura">Infraestructura</a>
-    </nav>
-    <a class="btn p mag" href="#contacto">Hablemos</a>
-  </div>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="nav estatica" id="nav">
+  <a class="marca" href="../../" aria-label="Aicore Agency, inicio"><img src="../../assets/logo-tinta.svg" alt="Aicore Agency" width="1467" height="389"></a>
+  <nav aria-label="Principal" id="menu"><a href="../../#sistema">Sistema</a><a class="activo" href="../">Productos</a><a href="../../#infraestructura">Infraestructura</a><a href="../../#metodo">Método</a><a href="../../faq/">Preguntas</a></nav>
+  <a class="btn chico" href="#contacto">Hablar por WhatsApp</a>
+  <button class="abrir" id="abrir" aria-expanded="false" aria-controls="menu">Menú</button>
 </header>
 
-<main>
-<section class="phead" id="top">
-  <div class="wrap">
-    <nav class="crumbs" aria-label="Ruta"><a href="../../">Inicio</a><i>/</i><a href="../">Productos</a><i>/</i><span>iapo.cl</span></nav>
-    <h1>iapo.cl: IA aplicada en español, sin jerga</h1>
-    <p class="h1-sub">Gratis, sin registro y sin venta detrás</p>
-    <p class="sub">Tips, prompts y repositorios de inteligencia artificial en español. Lo que usamos a diario en Aicore, publicado en abierto y listo para copiar y adaptar a tu trabajo.</p>
-    <span class="st">Comunidad</span>
+<main id="contenido">
+<section class="cab">
+  <div class="texto">
+    <nav class="ruta" aria-label="Ruta"><a href="../../">Inicio</a><i>/</i><a href="../">Productos</a><i>/</i><span>iapo.cl</span></nav>
+    <p class="nombre">iapo.cl <span>Comunidad</span></p>
+    <h1>IA explicada en español, lista para copiar y usar hoy</h1>
+    <p class="bajada">Prompts, herramientas y consejos que usamos a diario en Aicore. Gratis, sin registro y sin una venta detrás.</p>
+    <div class="acciones"><a class="btn" href="https://iapo.cl" rel="noopener">Visitar iapo.cl</a></div>
+  </div>
+  <div class="obra"><div class="panel" style="width:min(100%,560px);border-radius:6px 6px 0 0"><header><b>Responder a un cliente</b><small>Prompt de ejemplo</small></header><div class="prompt" id="p1">Eres la recepción de [nombre del negocio].
+Responde a este mensaje de un cliente: [pega el mensaje].
+Usa un tono cercano y trátalo de tú.
+Máximo tres líneas.
+Si pregunta un precio, dalo solo si está en esta lista: [pega tu lista].
+Si falta un dato, pregúntalo. No lo inventes.</div><div class="fila"><button class="accion" type="button" data-copia="p1">Copiar</button></div></div></div>
+</section>
+
+<section class="casos" id="dolores">
+  <h2>Lo que frena a quien quiere usar IA en su trabajo</h2>
+  <p class="guia">Casi nunca es falta de ganas. Es que la explicación viene en otro idioma, en jerga o detrás de un formulario.</p>
+  <div class="malla" id="incluye">
+    <article class="caso ancho" id="jerga"><div class="dice"><h3>El tutorial viene en inglés y supone que programas</h3><p>Aquí está en español, sin jerga y pensado para una tarea concreta: atender, escribir, vender o administrar.</p></div><div class="cambio"><div class="antes"><pre class="jerga">pip install -r requirements.txt
+export API_KEY=…
+
+# Fine-tune the system prompt and
+# tweak temperature for few-shot
+# inference on your endpoint</pre><p class="pie-ej">Escena de ejemplo</p></div><div class="despues"><div class="panel"><header><b>Cómo pedirle a la IA que ordene tu semana</b><small>Tip</small></header><div>Copia tu lista de pendientes tal como está.</div><div>Dile cuánto tiempo tienes cada día.</div><div>Pídele que te pregunte antes de decidir qué es urgente.</div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con iapo.cl</button></div></div></article>
+    <article class="caso medio" id="generico"><div class="dice"><h3>Le pides algo y responde cualquier cosa</h3><p>La diferencia está en cómo lo pides. Copias un prompt probado y cambias lo que va entre corchetes.</p></div><div class="cambio"><div class="antes"><div class="panel apagado"><div>Escribe un mensaje para un cliente</div><div class="tenue">Estimado cliente: esperamos que se encuentre muy bien. Nos complace comunicarnos con usted para…</div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="despues"><div class="panel"><div>Eres la recepción de una <span class="marcado">[peluquería]</span>. Avisa que la hora del <span class="marcado">[viernes]</span> se corre media hora. Máximo dos líneas.</div><div>Hola, Paula. El viernes te esperamos media hora más tarde, a las 16:30. ¿Te acomoda?</div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con iapo.cl</button></div></div></article>
+    <article class="caso medio" id="registro"><div class="dice"><h3>“Regístrate para seguir leyendo”</h3><p>Entras y lees. No hay cuenta, tarjeta ni lista de correo.</p></div><div class="cambio"><div class="antes"><div class="hoja apagado"><b>Estás a un paso</b><p class="tenue" style="margin:12px 0 6px">Nombre, correo, empresa y cargo</p><div class="nota-larga" style="height:34px;margin:0"></div><div class="nota-larga" style="height:34px"></div><div class="nota-larga" style="height:34px"></div><p class="tenue" style="margin-top:14px">Un ejecutivo te contactará</p></div><p class="pie-ej">Resumen de lo que encuentras en el sitio</p></div><div class="despues"><div class="panel"><header><b>iapo.cl</b><small>abierto</small></header><div class="fila"><span>Prompts</span><span class="tenue">atención, contenido, ventas</span></div><div class="fila"><span>Skills y repositorios</span><span class="tenue">para instalar o clonar</span></div><div class="fila"><span>Tips</span><span class="tenue">para el trabajo diario</span></div></div><p class="pie-ej">Resumen de lo que encuentras en el sitio</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con iapo.cl</button></div></div></article>
   </div>
 </section>
 
-<section class="doc">
-  <div class="wrap">
-    <nav class="sidx" aria-label="En esta página">
-      <a href="#problema">La pregunta incómoda</a>
-      <a href="#para-quien">Para quién es</a>
-      <a href="#como-funciona">Cómo funciona</a>
-      <a href="#incluye">Qué incluye</a>
-      <a href="#no-incluye">Qué no incluye</a>
-      <a href="#cual-elegir">Cuál elegir</a>
-      <a href="#precio">El precio</a>
-      <a href="#objecion">La última objeción</a>
-    </nav>
-
-    <div class="prose">
-      <h2 id="problema">¿Esto es otro producto que me estás vendiendo?</h2>
-
-      <p class="abre">Es la pregunta más razonable que se puede hacer al ver iapo.cl listado junto a AiCoreMed y Captación 360 en la misma página. Y la respuesta es no, aunque la forma en que lo presentemos no ayude mucho.</p>
-
-      <p>iapo.cl no es un producto. No se contrata, no tiene plan, no cobra, no pide tarjeta. Es un sitio abierto donde publicamos lo que usamos para trabajar, en el mismo español que hablamos, sin la jerga que suele acompañar a esto.</p>
-
-      <p>Está en la lista de productos porque cumple la misma función que los demás: es la forma más directa de resolver una duda que antes te habría costado horas. La diferencia es que los otros se resuelven con un contrato y este se resuelve abriendo el enlace.</p>
-
-      <h2 id="para-quien">Para quién es, y para quién no</h2>
-
-      <p>Es para quienes quieren usar inteligencia artificial en su trabajo y no son programadores. El perfil es el de alguien que ya la usa un poco, sabe que le sirve, y se frustra con la mitad de las explicaciones que encuentra: las que vienen en inglés, o las que asumen que sabes cosas que no tiene por qué saber.</p>
-
-      <p>También es para quien tiene una tarea concreta y repetitiva y quiere copiar algo que funciona en lugar de construirlo desde cero. La mayoría de lo que publicamos está pensado justo para eso.</p>
-
-      <p>No es para quien busca un curso con certificado. No hay certificado, no hay horas cronometradas, ni evaluación al final.</p>
-
-      <p>No es para quien necesita que alguien le resuelva un problema técnico específico en su empresa. Eso se conversa por WhatsApp como una asesoría, y se cotiza aparte.</p>
-
-      <p>Y no es para quien quiere que el contenido aparezca filtrado por email. No hay lista de espera ni registro. Se entra y se lee.</p>
-
-      <h2 id="como-funciona">Cómo funciona, que es bastante simple</h2>
-
-      <ol>
-        <li>Entras a <strong>iapo.cl</strong>. No hay muro, no hay formulario, no hay que crear una cuenta.</li>
-        <li>Eliges de qué te sirve: un prompt, un tip o un repositorio.</li>
-        <li>Lo copias y lo pruebas en tu propia herramienta. Lo que funciona te lo quedas; lo que no, lo descartas.</li>
-        <li>Si te sirve, sigues por tu cuenta. Nadie te escribe para venderte nada ni te pide referidos.</li>
-      </ol>
-
-      <p>Todo lo que hay ahí sale de trabajo real: lo usamos en Aicore antes de publicarlo. Esa es la diferencia con un directorio de recursos genéricos, y también la razón por la que no hay relleno.</p>
-
-      <h2 id="incluye">Qué incluye</h2>
-
-      <ul class="feat">
-        <li><strong>Prompts listos.</strong> <span>Para atención al cliente, contenido, ventas y administración.</span></li>
-        <li><strong>Skills y repositorios.</strong> <span>Herramientas que puedes instalar o clonar hoy mismo.</span></li>
-        <li><strong>Tips prácticos.</strong> <span>Trucos cortos para sacarle más partido a la IA en el trabajo de todos los días.</span></li>
-        <li><strong>Todo en español.</strong> <span>Explicado sin jerga y listo para adaptar, no para traducir.</span></li>
-      </ul>
-
-      <h2 id="no-incluye">Qué no incluye</h2>
-
-      <div class="limites">
-        <h3>Los límites, por escrito</h3>
-        <p><strong>No es soporte técnico.</strong> Si algo no te funciona, no hay un ticket que abrir ni alguien con una mesa de ayuda esperándote.</p>
-        <p><strong>No es un curso certificado.</strong> No hay diploma, ni horas, ni evaluación. Es contenido abierto, no un programa con aprobación.</p>
-        <p><strong>No es consultoría.</strong> Nada de lo que hay ahí viene con un diagnóstico de tu empresa ni con un plan para implementarlo. Eso se conversa aparte y se cobra.</p>
-        <p><strong>No es una comunidad privada con respuestas garantizadas.</strong> Publicamos lo que sabemos en abierto. Si haces una pregunta, la respuesta depende de que alguien la responda, no de un compromiso.</p>
-        <p><strong>No reemplaza un producto.</strong> Si tu problema es la agenda de tu clínica o la confirmación de tus citas, necesitas <a href="../aicoremed/">AiCoreMed</a> o el <a href="../portal-paciente/">Portal del Paciente</a>, no más tutoriales.</p>
-      </div>
-
-      <h2 id="cual-elegir">Si necesitas que alguien lo haga por ti, esto no es lo que buscas</h2>
-
-      <p>Toda la diferencia está en quién hace el trabajo. iapo.cl te entrega el método. Los otros productos lo ejecutan contigo.</p>
-
-      <p>Si tu problema es clínico y quieres que el sistema exista, empieza por <a href="../aicoremed/">AiCoreMed</a>. Si el problema es que entran muy pocos pacientes, es <a href="../captacion-360/">Captación 360</a>. Si lo que se te desordena son las llamadas para confirmar citas, el <a href="../portal-paciente/">Portal del Paciente</a>. Y si lo que se te desordena son las respuestas comerciales que escribes a mano todos los días, entonces <a href="../aicorelink/">AicoreLink</a>.</p>
-
-      <div class="sibs">
-        <a href="../aicoremed/"><b>AiCoreMed</b><span>Agenda, fichas clínicas y equipo en un solo lugar.</span></a>
-        <a href="../captacion-360/"><b>Captación 360</b><span>Para conseguir más pacientes, no más respuestas.</span></a>
-        <a href="../portal-paciente/"><b>Portal del Paciente</b><span>Para sacar las llamadas de confirmación de encima.</span></a>
-        <a href="../aicorelink/"><b>AicoreLink</b><span>Cuando el problema son las respuestas comerciales.</span></a>
-      </div>
-
-      <h2 id="precio">El precio, que es el que cuesta responder</h2>
-
-      <p>iapo.cl no tiene precio porque no se contrata. No hay planes, ni niveles, ni cotización, ni botón de pagar.</p>
-
-      <p>Cuesta cero, sin trampas: no hay registro, no hay tarjeta, no hay prueba que se termine sola. Si alguien te ofrece acceso a iapo.cl con una condición, no es iapo.cl.</p>
-
-      <p>Lo que sí tiene precio son los productos de esta misma página. Publicamos el método gratis por dos razones concretas: es lo correcto, y es la forma más honesta de demostrar de qué estamos hablando antes de que alguien confíe en algo más serio que una promesa.</p>
-
-      <div class="objecion" id="objecion">
-        <h2>Entonces, ¿en qué me beneficia si todo está gratis?</h2>
-        <p>En una sola cosa, y es verificable por ti mismo en cinco minutos: en la calidad. Si lo que publicamos fuera peor que lo que vendemos, la página gratis te serviría como referencia para descartar la versión de pago. Si es bueno, ya tienes la manera de juzgar el resto.</p>
-        <p>Es la forma menos defensiva de demostrar criterio, y no requiere que nos creas. Abres el sitio, lees, te das cuenta de si sabes o no, y de ahí saques la conclusión que te parezca.</p>
-        <p>Y para que quede dicho: no usamos el contenido gratuito como cebo para una llamada de venta. Si lo publicamos, es para que lo uses. Si después quieres que lo hagamos por ti, ahí lo decides tú, con la información en la mano.</p>
-      </div>
-    </div>
-  </div>
+<section class="claro-si" id="para-quien">
+  <div class="si"><h2>Te sirve si</h2><ul><li>Ya usas IA de vez en cuando y quieres sacarle más partido</li><li>Tienes una tarea repetitiva y prefieres copiar algo que funciona</li><li>No programas ni quieres aprender a hacerlo</li></ul></div>
+  <div class="no" id="no-incluye"><h2>Lo que no es</h2><ul><li>No es un curso ni entrega certificado</li><li>No es soporte técnico ni consultoría</li><li>No garantiza respuesta a cada pregunta</li><li>Si necesitas que alguien lo haga por ti, conversemos por WhatsApp</li></ul></div>
 </section>
 
-<section class="cta sheet" id="contacto">
-  <div class="wrap">
-    <h2>Entra, lee y copia</h2>
-    <p class="sub">No hay registro, no hay tarjeta y no hay llamada de venta detrás. Si te sirve, úsalo; si no, sigue con lo tuyo.</p>
-    <div class="actions">
-      <a class="btn p mag" href="https://iapo.cl" rel="noopener">Visitar iapo.cl</a>
-      <a class="btn g mag" href="https://wa.me/56975680702" rel="noopener">Hablar con el equipo</a>
-    </div>
-  </div>
-  <svg class="cta-line" id="cta-line" viewBox="0 0 1600 140" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 100H300l12-8 12 8H420l10-70 18 100 10-40H700l12-8 12 8H820l10-70 18 100 10-40H1100l12-8 12 8H1220l10-70 18 100 10-40H1600"/></svg>
+<section class="precio" id="precio">
+  <h2>Cuesta cero</h2>
+  <p>No hay planes, prueba que se acabe ni tarjeta. Los que tienen precio son nuestros otros productos.</p>
+  <dl class="lista"><div><dt>Entras</dt><dd>Sin cuenta ni formulario.</dd></div><div><dt>Copias</dt><dd>Prompts, tips y repositorios.</dd></div><div><dt>Lo adaptas</dt><dd>Lo que te sirve te lo quedas.</dd></div></dl>
+</section>
+
+<section class="preguntas" id="objecion"><div class="wrap">
+  <h2>La duda razonable</h2>
+  <div><details><summary>¿Por qué es gratis?</summary><p>Porque es la forma más honesta de mostrar cómo trabajamos. Lees, pruebas y juzgas por tu cuenta.</p></details><details><summary>¿Me van a llamar para venderme algo?</summary><p>No tenemos cómo: no te pedimos ningún dato para entrar.</p></details><details><summary>¿Quién escribe el contenido?</summary><p>El equipo de Aicore, a partir de lo que usa en su propio trabajo.</p></details></div>
+</div></section>
+
+<nav class="otros" id="cual-elegir" aria-label="Otros productos">
+  <h2>Si lo que te duele es otra cosa</h2>
+  <a href="../aicoremed/">Buscar fichas te quita tiempo de consulta<small>AiCoreMed</small></a><a href="../captacion-360/">Te sobran horas y los mensajes se enfrían<small>Captación 360</small></a><a href="../portal-paciente/">El teléfono no para por lo mismo de siempre<small>Portal del Paciente</small></a><a href="../aicorelink/">Te escriben por varios canales y algo se pierde<small>AicoreLink</small></a>
+</nav>
+
+<section class="fin" id="contacto">
+  <h2>Entra, lee y copia</h2>
+  <p>Si te sirve, úsalo. Si después quieres que lo hagamos contigo, escríbenos.</p>
+  <div class="acciones"><a class="btn" href="https://iapo.cl" rel="noopener">Visitar iapo.cl</a><a class="btn borde" href="https://wa.me/56975680702" target="_blank" rel="noopener">Hablar con el equipo</a></div>
 </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-in">
-      <div>
-        <a class="brand" href="../../" style="color:#fff"><img class="brand-img" src="../../assets/logo.svg" alt="Aicore Agency" width="1514" height="778"></a>
-        <p style="margin-top:14px;max-width:24em">Agentes de IA y automatización para clínicas y negocios. Viña del Mar, Chile.</p>
-      </div>
-      <div><h4>Productos</h4><ul>
-        <li><a href="../aicoremed/">AiCoreMed</a></li>
-        <li><a href="../captacion-360/">Captación 360</a></li>
-        <li><a href="../portal-paciente/">Portal del Paciente</a></li>
-        <li><a href="../aicorelink/">AicoreLink</a></li>
-        <li><a href="./">iapo.cl</a></li>
-      </ul></div>
-      <div><h4>Contacto</h4><ul>
-        <li><a href="https://wa.me/56975680702" rel="noopener">WhatsApp</a></li>
-        <li><a href="mailto:contacto@aicorebots.com">contacto@aicorebots.com</a></li>
-      </ul></div>
-      <div><h4>Legal</h4><ul>
-        <li><a href="../../privacidad/">Privacidad</a></li>
-        <li><a href="../../terminos/">Términos</a></li>
-        <li><a href="../../aviso-legal/">Aviso legal</a></li>
-      </ul></div>
-    </div>
-    <p class="legal">© 2026 Aicore Agency. Todos los derechos reservados.</p>
-  </div>
-</footer>
-
-<script src="../../assets/site.js" defer></script>
+<footer><div class="wrap">
+  <div><img src="../../assets/logo.svg" alt="Aicore Agency" width="1467" height="389" loading="lazy"><p>Agentes de IA y automatización para clínicas y negocios. Viña del Mar, Chile.</p></div>
+  <nav aria-label="Productos"><b>Productos</b><a href="../aicoremed/">AiCoreMed</a><a href="../captacion-360/">Captación 360</a><a href="../portal-paciente/">Portal del Paciente</a><a href="../aicorelink/">AicoreLink</a><a href="../iapo/">iapo.cl</a></nav>
+  <nav aria-label="Contacto"><b>Contacto</b><a href="https://wa.me/56975680702" rel="noopener">WhatsApp</a><a href="mailto:contacto@aicorebots.com">contacto@aicorebots.com</a><a href="../../faq/">Preguntas frecuentes</a></nav>
+  <nav aria-label="Legal"><b>Legal</b><a href="../../privacidad/">Privacidad</a><a href="../../terminos/">Términos</a><a href="../../aviso-legal/">Aviso legal</a></nav>
+  <small>© 2026 Aicore Agency</small>
+</div></footer>
+<script src="../../assets/ficha.js" defer></script>
 </body>
 </html>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Portal del Paciente: citas y recetas por WhatsApp | Aicore Agency</title>
 <meta name="description" content="Portal del paciente con citas, recetas y exámenes en el celular, y acceso por WhatsApp sin usuario ni contraseña. Menos llamadas para confirmar y reprogramar.">
-<meta name="theme-color" content="#0A2342">
+<meta name="theme-color" content="#e6eaec">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Portal del Paciente: citas y recetas en el celular">
 <meta property="og:description" content="Un portal liviano y sin contraseñas. El paciente entra desde WhatsApp y la solicitud le llega a la clínica por el mismo canal.">
@@ -17,190 +17,83 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://aicorebots.com/assets/og-portal-paciente.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="../../assets/site.css">
-<link rel="stylesheet" href="../../assets/productos.css">
-<link rel="stylesheet" href="../../assets/producto.css">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://aicorebots.com/#website", "url": "https://aicorebots.com", "name": "Aicore Agency", "inLanguage": "es-CL"}, {"@type": "Organization", "@id": "https://aicorebots.com/#org", "name": "Aicore Agency", "url": "https://aicorebots.com", "logo": {"@type": "ImageObject", "url": "https://aicorebots.com/assets/logo.svg", "width": 1467, "height": 389, "caption": "aicorebots"}, "description": "Agentes de IA y automatización para clínicas y negocios que atienden por WhatsApp.", "telephone": "+56 9 7568 0702", "email": "contacto@aicorebots.com", "areaServed": "Viña del Mar, Valparaiso Region, Chile", "address": {"@type": "PostalAddress", "streetAddress": "1 Oriente 714", "addressLocality": "Viña del Mar", "addressCountry": "CL"}, "foundingDate": "2025", "sameAs": ["https://iapo.cl"]}, {"@type": "Service", "@id": "https://aicorebots.com/#svc-portal", "name": "Portal del Paciente", "serviceType": "Portal de pacientes accesible por WhatsApp", "description": "Portal liviano y sin contraseñas donde el paciente ve sus citas, recetas y exámenes desde el celular. El acceso llega por WhatsApp y la solicitud de cambio de hora vuelve a la clínica por el mismo canal.", "url": "https://consultorio.aicorebots.com/portal", "provider": {"@id": "https://aicorebots.com/#org"}, "areaServed": {"@type": "Country", "name": "Chile"}, "audience": {"@type": "MedicalAudience", "audienceType": "Clínicas que quieren reducir las llamadas de confirmación y reprogramación"}, "mainEntity": {"@id": "https://aicorebots.com/productos/portal-paciente/"}, "inLanguage": "es-CL"}, {"@type": "WebPage", "@id": "https://aicorebots.com/productos/portal-paciente/", "url": "https://aicorebots.com/productos/portal-paciente/", "name": "Portal del Paciente: citas y recetas por WhatsApp | Aicore Agency", "isPartOf": {"@id": "https://aicorebots.com/#website"}, "inLanguage": "es-CL", "breadcrumb": {"@id": "https://aicorebots.com/productos/portal-paciente/#breadcrumb"}, "mainEntity": {"@id": "https://aicorebots.com/#svc-portal"}}, {"@type": "BreadcrumbList", "@id": "https://aicorebots.com/productos/portal-paciente/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://aicorebots.com/"}, {"@type": "ListItem", "position": 2, "name": "Productos", "item": "https://aicorebots.com/productos/"}, {"@type": "ListItem", "position": 3, "name": "Portal del Paciente", "item": "https://aicorebots.com/productos/portal-paciente/"}]}]}
 </script>
+<link rel="preload" href="../../assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/home.css">
+<link rel="stylesheet" href="../../assets/ficha.css">
 </head>
-<body class="page-portal-paciente">
-<div class="prog" id="prog" aria-hidden="true"></div>
-
-<header class="nav">
-  <div class="bar">
-    <a class="brand" href="../../" aria-label="Aicore Agency, inicio">
-      <img class="brand-img" src="../../assets/logo.svg" alt="Aicore Agency" width="1514" height="778">
-    </a>
-    <nav class="links" aria-label="Principal">
-      <a href="../" style="color:#fff">Productos</a>
-      <a href="../../#sistema">Sistema</a>
-      <a href="../../#metodo">Método</a>
-      <a href="../../#infraestructura">Infraestructura</a>
-    </nav>
-    <a class="btn p mag" href="#contacto">Hablemos</a>
-  </div>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="nav estatica" id="nav">
+  <a class="marca" href="../../" aria-label="Aicore Agency, inicio"><img src="../../assets/logo-tinta.svg" alt="Aicore Agency" width="1467" height="389"></a>
+  <nav aria-label="Principal" id="menu"><a href="../../#sistema">Sistema</a><a class="activo" href="../">Productos</a><a href="../../#infraestructura">Infraestructura</a><a href="../../#metodo">Método</a><a href="../../faq/">Preguntas</a></nav>
+  <a class="btn chico" href="#contacto">Hablar por WhatsApp</a>
+  <button class="abrir" id="abrir" aria-expanded="false" aria-controls="menu">Menú</button>
 </header>
 
-<main>
-<section class="phead" id="top">
-  <div class="wrap">
-    <nav class="crumbs" aria-label="Ruta"><a href="../../">Inicio</a><i>/</i><a href="../">Productos</a><i>/</i><span>Portal del Paciente</span></nav>
-    <h1>Portal del Paciente: citas y recetas en el celular</h1>
-    <p class="h1-sub">Sin usuario, sin contraseña y sin otro canal que aprender</p>
-    <p class="sub">Un portal liviano donde el paciente ve lo que necesita y, si quiere cambiar una hora, la solicitud le llega a la clínica por el mismo WhatsApp que ya usa.</p>
-    <span class="st">Disponible</span>
+<main id="contenido">
+<section class="cab">
+  <div class="texto">
+    <nav class="ruta" aria-label="Ruta"><a href="../../">Inicio</a><i>/</i><a href="../">Productos</a><i>/</i><span>Portal del Paciente</span></nav>
+    <p class="nombre">Portal del Paciente <span>Disponible</span></p>
+    <h1>Que tu recepción deje de contestar siempre lo mismo</h1>
+    <p class="bajada">El paciente toma su hora, ve sus citas y abre sus recetas en el celular. Entra desde WhatsApp, sin instalar nada ni recordar una clave.</p>
+    <div class="acciones"><a class="btn" href="https://wa.me/56975680702?text=Hola%2C%20quiero%20consultar%20por%20el%20Portal%20del%20Paciente%20de%20mi%20cl%C3%ADnica" target="_blank" rel="noopener">Consultar por mi clínica</a><a class="btn borde" href="https://consultorio.aicorebots.com/portal" rel="noopener">Abrir el portal</a></div>
+  </div>
+  <div class="obra"><div class="duo corta"><div class="fono acc"><div class="pantalla"><img src="../../assets/img/portal-acceso.webp" width="400" height="455" alt="Acceso al portal con el número de teléfono" decoding="async"></div></div><div class="fono claro"><div class="pantalla"><img src="../../assets/img/portal-citas.webp" width="600" height="1237" alt="Mis turnos en el Portal del Paciente" decoding="async"></div></div></div></div>
+</section>
+
+<section class="casos" id="dolores">
+  <h2>Las llamadas que tu equipo no debería recibir</h2>
+  <p class="guia">Cada una tiene una respuesta que el paciente puede encontrar solo.</p>
+  <div class="malla" id="incluye">
+    <article class="caso ancho" id="reserva"><div class="dice"><h3>“¿Tienen hora para esta semana?”</h3><p>El paciente elige médico, día y hora, y queda reservada al momento. Tu recepción no levanta el teléfono.</p></div><div class="cambio"><div class="antes"><div class="fono apagado"><div class="pantalla"><div class="barra"><i></i><b>Tu clínica</b><small></small></div><div class="msgs"><p class="yo">Hola, ¿tienen hora para esta semana?<time>09:15</time></p><p>Hola, ¿con qué doctor?<time>10:02</time></p><p class="yo">Con la Dra. Fuentes<time>10:20</time></p><p>¿Te sirve mañana a las 9?<time>11:48</time></p><p class="yo">No puedo a esa hora<time>12:30</time></p></div></div></div><p class="pie-ej">Boceto con datos de ejemplo</p></div><div class="despues"><div class="fono"><div class="pantalla"><div class="ve-paciente"><h4>Tomar una hora</h4><div><small>Médico</small><b>Dra. Laura Fuentes</b>Medicina general</div><div><small>Enero</small><p class="fichas"><i>Mar 5</i><i>Mié 6</i><i class="si">Jue 7</i></p></div><div><small>Hora</small><p class="fichas"><i>10:00</i><i class="si">11:00</i><i>16:30</i></p></div><button class="accion" type="button" data-hecho="Hora reservada" data-luego="reservada">Reservar jueves 11:00</button><p id="reservada" hidden>La verás en Mis citas.</p></div></div></div><p class="pie-ej">Boceto con datos de ejemplo</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con el portal</button></div></div></article>
+    <article class="caso medio" id="citas"><div class="dice"><h3>“¿A qué hora era mi control?”</h3><p>Sus próximas citas y las anteriores están en el portal, con fecha, hora y profesional.</p></div><div class="cambio"><div class="antes"><div class="panel apagado"><header><b>Llamadas de la mañana</b><small>recepción</small></header><div class="fila"><span>09:02</span><span>¿A qué hora es mi control?</span></div><div class="fila"><span>09:10</span><span>¿Era hoy o mañana?</span></div><div class="fila"><span>09:14</span><span>¿Con qué doctor me toca?</span></div><div class="fila"><span>09:21</span><span>¿A qué hora es mi control?</span></div><div class="fila"><span>09:33</span><span class="tenue">perdida</span></div></div><p class="pie-ej">Boceto con datos de ejemplo</p></div><div class="despues"><div class="fono"><div class="pantalla"><div class="ve-paciente"><h4>Mis citas</h4><div class="prox"><small>Próxima</small><b>Jueves 7 de enero, 11:00</b>Control con la Dra. Fuentes</div><div><small>Anterior</small><b>14 de agosto, 09:00</b>Medicina general</div><div><small>Anterior</small><b>30 de julio, 09:00</b>Medicina general</div></div></div></div><p class="pie-ej">Boceto con datos de ejemplo</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con el portal</button></div></div></article>
+    <article class="caso medio" id="clave"><div class="dice"><h3>“No me acuerdo de la clave”</h3><p>No hay clave. Escribe su número, recibe un enlace por WhatsApp y entra. Si el número no está en tus fichas, no ve nada.</p></div><div class="cambio"><div class="antes"><div class="hoja apagado"><b>Iniciar sesión</b><p class="tenue" style="margin:14px 0 6px">RUT o correo</p><div class="nota-larga" style="height:38px;margin:0"></div><p class="tenue" style="margin:12px 0 6px">Contraseña</p><div class="nota-larga" style="height:38px;margin:0"></div><p style="margin-top:14px">Los datos no coinciden. Te queda un intento.</p></div><p class="pie-ej">Escena de ejemplo</p></div><div class="despues"><div class="fono"><div class="pantalla"><div class="barra"><i></i><b>Tu clínica</b><small>en línea</small></div><div class="msgs"><p>Hola, Gloria. Este es tu enlace para entrar al portal.</p><p class="ok"><b>Entrar al portal</b>Sin contraseña</p></div></div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con el portal</button></div></div></article>
+    <article class="caso ancho vuelta" id="receta"><div class="dice"><h3>“¿Me reenvían la receta?”</h3><p>Recetas, exámenes y certificados quedan disponibles después de la consulta. Los abre cuando los necesita.</p></div><div class="cambio"><div class="antes"><div class="fono apagado"><div class="pantalla"><div class="barra"><i></i><b>Tu clínica</b><small></small></div><div class="msgs"><p class="yo">Hola, ¿me reenvían la receta?<time>13:05</time></p><p class="yo">Es que la perdí<time>13:05</time></p><p class="yo">¿Me la pueden mandar hoy?<time>16:48</time></p></div></div></div><p class="pie-ej">Datos de ejemplo</p></div><div class="despues"><div class="fono claro"><div class="pantalla"><img src="../../assets/img/portal-documentos.webp" width="600" height="1237" alt="Certificados del paciente listos para abrir en el portal" loading="lazy" decoding="async"></div></div><p class="pie-ej">Datos de ejemplo</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con el portal</button></div></div></article>
+    <article class="caso ancho" id="cambio"><div class="dice"><h3>“Necesito cambiar mi hora”</h3><p>La solicitud llega a tu equipo por WhatsApp con el nombre y la hora que pide. Tu equipo confirma con un toque.</p></div><div class="cambio"><div class="antes"><div class="duo"><div class="regueros apagado"><div class="hoja">Llamada perdida<br><small>Elena Vargas, 12:14</small></div><div class="hoja">Llamada perdida<br><small>Elena Vargas, 12:15</small></div><div class="hoja">Llamada perdida<br><small>Elena Vargas, 12:31</small></div><div class="hoja mano">Llamar a Elena. ¿Para qué era?</div></div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="despues"><div class="duo"><div class="fono"><div class="pantalla"><div class="barra"><i></i><b>Tu clínica</b><small>en línea</small></div><div class="msgs"><p class="yo">Quiero cambiar mi hora del martes 15:30</p><p>¿Te acomoda jueves 11:00?</p><p class="yo">Sí, jueves 11:00</p><p>Perfecto. Tu clínica te confirma por aquí.</p></div></div></div><div class="panel"><header><b>Solicitud de cambio</b><small>recepción</small></header><div><b>Elena Vargas</b><br><span class="tachado">Martes, 15:30</span><br>Jueves, 11:00</div><div class="fila"><button class="accion" type="button" data-hecho="Confirmada" data-luego="avisada">Confirmar</button><span class="tenue" id="avisada" hidden>Elena ya recibió el aviso</span></div></div></div><p class="pie-ej">Escena de ejemplo</p></div><div class="llave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Con el portal</button></div></div></article>
+    <article class="caso ancho vuelta" id="control"><div class="dice"><h3>¿Qué parte de la ficha va a ver el paciente?</h3><p>La que tú decidas. Ve un resumen, nunca la ficha completa, y puedes cortar el acceso cuando quieras. Prueba los controles.</p></div><div class="cambio"><div class="fijo-v"><div class="duo"><div class="panel"><header><b>Visible para Gloria</b><small>lo decide la clínica</small></header><button class="interr" type="button" role="switch" aria-checked="true" data-para="v1"><span>Próximas citas</span><i></i></button><button class="interr" type="button" role="switch" aria-checked="true" data-para="v2"><span>Recetas</span><i></i></button><button class="interr" type="button" role="switch" aria-checked="true" data-para="v3"><span>Exámenes</span><i></i></button></div><div class="fono"><div class="pantalla"><div class="ve-paciente"><h4>Hola, Gloria</h4><div id="v1"><b>Jueves, 11:00</b>Control con la Dra. Fuentes</div><div id="v2"><b>Receta disponible</b>Del 14 de agosto</div><div id="v3"><b>Examen de sangre</b>Resultado del 7 de agosto</div></div></div></div></div><p class="pie-ej">Boceto con datos de ejemplo</p></div></div></article>
   </div>
 </section>
 
-<section class="doc">
-  <div class="wrap">
-    <nav class="sidx" aria-label="En esta página">
-      <a href="#problema">El problema real</a>
-      <a href="#para-quien">Para quién es</a>
-      <a href="#como-funciona">Cómo funciona</a>
-      <a href="#incluye">Qué incluye</a>
-      <a href="#no-incluye">Qué no incluye</a>
-      <a href="#cual-elegir">Cuál elegir</a>
-      <a href="#precio">Qué define el precio</a>
-      <a href="#objecion">La pregunta difícil</a>
-    </nav>
-
-    <div class="prose">
-      <h2 id="problema">Tu recepción no está mal configurada. Está repitiendo</h2>
-
-      <p class="abre">La clínica promedio pierde entre quince y veinte llamadas al día en una sola tarea: confirmar y reprogramar. No es un problema de atención, es una tarea administrativa que se repite porque no hay otro canal. Y cada una de esas llamadas es tiempo que la recepción podría usar en algo que un paciente recuerda.</p>
-
-      <p>El problema se hace más caro cuando el paciente tiene que llamar dos veces: una para saber que la receta ya está lista, otra porque no se acordaba de que la pedía por el mismo canal. Cada olvido de un dato termina en una llamada.</p>
-
-      <p>El Portal del Paciente existe para que la respuesta esté donde el paciente ya está. No es una app que hay que instalar y no es un correo que hay que revisar. Es el mismo WhatsApp, del otro lado.</p>
-
-      <h2 id="para-quien">Para quién es, y para quién no</h2>
-
-      <p>Es para clínicas que quieren menos llamadas de confirmación y reprogramación. El perfil que mejor se ajusta es el de una clínica con volumen sostenido de atenciones y pacientes que vuelven: controles, tratamientos de seguimiento y entregas de recetas.</p>
-
-      <p>No es para una clínica que atiende dos pacientes al día. El costo no se justifica con ese volumen.</p>
-
-      <p>Tampoco es para clínicas que necesitan que el paciente firme consentimientos, pague en línea, o descargue documentos con verificación de identidad avanzada. Eso es otra categoría de producto, con otros requisitos legales, y no lo resuelve este portal.</p>
-
-      <p>Y conviene decirlo de una vez: un portal sin nada detrás es decorativo. Si tu ficha clínica sigue en papel, el portal puede mostrar citas, pero no puede entregarte recetas ni exámenes. El sentido real aparece cuando hay un sistema del otro lado.</p>
-
-      <h2 id="como-funciona">Cómo funciona, paso por paso</h2>
-
-      <ol>
-        <li>El paciente entra al portal desde su propia conversación de WhatsApp. No crea usuario, no elige contraseña, no busca un correo que no recuerda haber usado.</li>
-        <li>El sistema verifica que ese número realmente corresponde a un paciente de tu clínica antes de mostrarle nada. Si no corresponde, no ve nada.</li>
-        <li>Dentro ve sus próximas citas, sus citas pasadas y los documentos que la clínica habilitó para él.</li>
-        <li>Si necesita cambiar una hora, elige la que le acomoda y envía la solicitud. No elige una hora libre directamente: la agenda real decide.</li>
-        <li>La solicitud te llega a ti por WhatsApp, con el contexto de quién es y qué está pidiendo. Tú confirmas y el paciente recibe la respuesta por el mismo canal.</li>
-      </ol>
-
-      <p>El punto que más importa: el paciente nunca escribe a un sistema que la clínica no controla. Cada cambio pasa por una persona. Eso es más lento que un portal que se auto-gestiona, y es exactamente lo que hace que una clínica pueda usarlo sin miedo.</p>
-
-      <h2 id="incluye">Qué incluye</h2>
-
-      <ul class="feat">
-        <li><strong>Mis citas.</strong> <span>Próximas y pasadas, con la opción de solicitar un cambio de hora.</span></li>
-        <li><strong>Mis documentos.</strong> <span>Recetas y exámenes disponibles después de la consulta.</span></li>
-        <li><strong>Historial básico.</strong> <span>Un resumen simple de lo relevante, sin exponer más de lo necesario.</span></li>
-        <li><strong>Sin usuario ni contraseña.</strong> <span>El acceso llega por WhatsApp y se verifica contra la ficha del paciente.</span></li>
-        <li><strong>Solicitudes que llegan a tu equipo.</strong> <span>Por WhatsApp, con el contexto necesario para responder sin adivinar.</span></li>
-      </ul>
-
-      <h2 id="no-incluye">Qué no incluye</h2>
-
-      <div class="limites">
-        <h3>Los límites, por escrito</h3>
-        <p><strong>No deja que el paciente agende ni cancele por su cuenta.</strong> Puede solicitar; la confirmación la hace tu equipo. Es una decisión de seguridad, no una funcionalidad pendiente.</p>
-        <p><strong>No expone la ficha clínica completa.</strong> El paciente ve un resumen. El detalle profesional sigue donde debe estar.</p>
-        <p><strong>No reemplaza la firma digital de recetas.</strong> Si en tu país una receta electrónica exige firma con clave advanced, esa parte se conversa aparte.</p>
-        <p><strong>No funciona sin AiCoreMed o sin un sistema que le alimente los datos.</strong> El portal es la capa visible de la información clínica; sin ella es una pantalla vacía.</p>
-        <p><strong>No es un canal de pago.</strong> Cobrar por el portal es una función aparte, y conviene analizarla con calma antes de activarla.</p>
-      </div>
-
-      <h2 id="cual-elegir">Si tu problema no son las llamadas, esto no te va a servir</h2>
-
-      <p>El Portal del Paciente ataca un problema concreto: el trabajo administrativo repetitivo. Si lo que sufres es otro, agregar un portal no lo arregla.</p>
-
-      <p>Si tu problema es que <strong>entran muy pocos pacientes</strong>, el problema no es la confirmación sino la captación, y eso es trabajo de <a href="../captacion-360/">Captación 360</a>. Si el problema es que <strong>la agenda, las fichas y el equipo están repartidos</strong>, antes de todo eso necesitas <a href="../aicoremed/">AiCoreMed</a>, porque el portal se alimenta de esa información.</p>
-
-      <div class="sibs">
-        <a href="../aicoremed/"><b>AiCoreMed</b><span>La fuente de datos que el portal necesita para existir.</span></a>
-        <a href="../captacion-360/"><b>Captación 360</b><span>Si lo que falta son pacientes, no confirmaciones.</span></a>
-        <a href="../aicorelink/"><b>AicoreLink</b><span>Si el volumen de mensajes te desborda por varios canales.</span></a>
-        <a href="../iapo/"><b>iapo.cl</b><span>Para ver el método completo antes de decidir.</span></a>
-      </div>
-
-      <h2 id="precio">Qué determina el precio</h2>
-
-      <p>El precio del portal se determina por cuántas clínicas lo usan y cuántas personas acceden, no por la cantidad de citas. Esto es a propósito: no cobramos por el uso que le das a tus pacientes.</p>
-
-      <dl class="facts2">
-        <div><dt>Cantidad de sedes</dt><dd>Cada sede se activa por separado, con sus propios pacientes.</dd></div>
-        <div><dt>Alcance de los documentos</dt><dd>Si además de citas habilitas recetas y exámenes, el alcance del portal crece.</dd></div>
-        <div><dt>Integración de origen</dt><dd>Alimentarlo desde AiCoreMed es lo más simple; desde otro sistema se evalúa caso a caso.</dd></div>
-      </dl>
-
-      <p>Lo que <strong>no</strong> determina el precio: cuántos pacientes tengas, cuántas veces llamen ni cuántas horas agendas. Si el portal te ahorra veinte llamadas al día, ya está pagando su costo.</p>
-
-      <div class="objecion" id="objecion">
-        <h2>La pregunta que más nos hacen: ¿es seguro poner la ficha de un paciente en el celular?</h2>
-        <p>Es la pregunta correcta, y cualquiera que diga que sí sin explicar está vendiendo. Lo que hacemos es acotar el riesgo por diseño, en cuatro puntos concretos.</p>
-        <p><strong>Primero, no hay contraseña que se comparta ni que se roben.</strong> El acceso llega por el canal que ya está verificado en el teléfono del paciente. Nadie memoriza un usuario, nadie escribe una clave en un formulario de internet, nadie comparte credenciales con un familiar. La ausencia de formularios de acceso es justamente esa garantía.</p>
-        <p><strong>Segundo, el acceso se valida contra la ficha, no contra un formulario.</strong> Si el número no corresponde a un paciente tuyo, el portal no muestra nada. No hay un modo de prueba donde se vea información de otra persona.</p>
-        <p><strong>Tercero, el paciente ve un resumen, no la ficha completa.</strong> Decidimos de antemano que el portal no es el lugar donde vive el detalle clínico profesional. Reduce el daño potencial de un acceso indebido, no solo porque se lo advertimos.</p>
-        <p><strong>Cuarto, la infraestructura es nuestra y operamos bajo la Ley 19.628.</strong> Con cifrado en tránsito y reposo, y respaldos diarios cifrados.</p>
-        <p>Y el punto final: puedes desactivar el acceso a un paciente en cualquier momento, y puedes decidir qué documentos son visibles para cuál paciente. Esa decisión es de la clínica, no del sistema.</p>
-      </div>
-    </div>
-  </div>
+<section class="claro-si" id="para-quien">
+  <div class="si"><h2>Te sirve si</h2><ul><li>Tienes pacientes que vuelven a controles o tratamientos</li><li>La recepción pasa el día dando horas, cambiándolas y reenviando documentos</li><li>Ya usas AiCoreMed u otro sistema con fichas digitales</li></ul></div>
+  <div class="no" id="no-incluye"><h2>Lo que no hace</h2><ul><li>No muestra la ficha completa ni las notas del profesional</li><li>No cambia una hora sin que tu equipo la confirme</li><li>No recibe pagos ni firma electrónica avanzada</li><li>No funciona solo: necesita AiCoreMed u otra fuente de datos</li><li>Si atiendes a pocos pacientes al día, no se justifica</li></ul></div>
 </section>
 
-<section class="cta sheet" id="contacto">
-  <div class="wrap">
-    <h2>¿Cuántas llamadas al día te quita?</h2>
-    <p class="sub">Cuéntanos cuántas sedes tienes y si usas ficha clínica en algún sistema. En 20 minutos te decimos si el portal te sirve y cuánto trabajo te ahorra.</p>
-    <div class="actions">
-      <a class="btn p mag" href="https://wa.me/56975680702?text=Hola%2C%20quiero%20consultar%20por%20el%20Portal%20del%20Paciente%20de%20mi%20cl%C3%ADnica" rel="noopener">Consultar por mi clínica</a>
-      <a class="btn g mag" href="https://consultorio.aicorebots.com/portal" rel="noopener">Abrir el portal</a>
-    </div>
-  </div>
-  <svg class="cta-line" id="cta-line" viewBox="0 0 1600 140" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 100H300l12-8 12 8H420l10-70 18 100 10-40H700l12-8 12 8H820l10-70 18 100 10-40H1100l12-8 12 8H1220l10-70 18 100 10-40H1600"/></svg>
+<section class="precio" id="precio">
+  <h2>El precio depende de tres cosas</h2>
+  <p>No cobramos por paciente ni por cita.</p>
+  <dl class="lista"><div><dt>Sedes</dt><dd>Cada una se activa con sus propios pacientes.</dd></div><div><dt>Documentos</dt><dd>Solo citas, o también recetas y exámenes.</dd></div><div><dt>De dónde vienen los datos</dt><dd>Con AiCoreMed es directo. Con otro sistema se evalúa.</dd></div></dl>
+</section>
+
+<section class="preguntas" id="objecion"><div class="wrap">
+  <h2>Antes de decidir</h2>
+  <div><details><summary>¿Quién controla la agenda?</summary><p>Tu clínica. El portal ofrece solo las horas que están libres en tu agenda, y los cambios pasan por tu equipo.</p></details><details><summary>¿Es seguro ver esto en el celular?</summary><p>El acceso llega al número que está en la ficha, sin claves que se puedan compartir. El paciente ve un resumen y los datos van cifrados, con respaldo diario y bajo la Ley 19.628.</p></details><details><summary>¿Dónde quedan los datos?</summary><p>En nuestro VPS privado, junto con el resto del sistema.</p></details><details><summary>¿Y si un paciente cambia de número?</summary><p>Tu equipo actualiza el número en la ficha. Mientras no coincida, el portal no muestra nada.</p></details></div>
+</div></section>
+
+<nav class="otros" id="cual-elegir" aria-label="Otros productos">
+  <h2>Si lo que te duele es otra cosa</h2>
+  <a href="../aicoremed/">Buscar fichas te quita tiempo de consulta<small>AiCoreMed</small></a><a href="../captacion-360/">Te sobran horas y los mensajes se enfrían<small>Captación 360</small></a><a href="../aicorelink/">Te escriben por varios canales y algo se pierde<small>AicoreLink</small></a><a href="../iapo/">Quieres aprender a usar IA por tu cuenta<small>iapo.cl</small></a>
+</nav>
+
+<section class="fin" id="contacto">
+  <h2>¿Qué te preguntan más por teléfono?</h2>
+  <p>Cuéntanos cuántas sedes tienes y qué sistema usas. En 20 minutos te decimos si el portal te sirve.</p>
+  <div class="acciones"><a class="btn" href="https://wa.me/56975680702?text=Hola%2C%20quiero%20consultar%20por%20el%20Portal%20del%20Paciente%20de%20mi%20cl%C3%ADnica" target="_blank" rel="noopener">Consultar por mi clínica</a><a class="btn borde" href="https://consultorio.aicorebots.com/portal" rel="noopener">Abrir el portal</a></div>
 </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-in">
-      <div>
-        <a class="brand" href="../../" style="color:#fff"><img class="brand-img" src="../../assets/logo.svg" alt="Aicore Agency" width="1514" height="778"></a>
-        <p style="margin-top:14px;max-width:24em">Agentes de IA y automatización para clínicas y negocios. Viña del Mar, Chile.</p>
-      </div>
-      <div><h4>Productos</h4><ul>
-        <li><a href="../aicoremed/">AiCoreMed</a></li>
-        <li><a href="../captacion-360/">Captación 360</a></li>
-        <li><a href="./">Portal del Paciente</a></li>
-        <li><a href="../aicorelink/">AicoreLink</a></li>
-        <li><a href="../iapo/">iapo.cl</a></li>
-      </ul></div>
-      <div><h4>Contacto</h4><ul>
-        <li><a href="https://wa.me/56975680702" rel="noopener">WhatsApp</a></li>
-        <li><a href="mailto:contacto@aicorebots.com">contacto@aicorebots.com</a></li>
-      </ul></div>
-      <div><h4>Legal</h4><ul>
-        <li><a href="../../privacidad/">Privacidad</a></li>
-        <li><a href="../../terminos/">Términos</a></li>
-        <li><a href="../../aviso-legal/">Aviso legal</a></li>
-      </ul></div>
-    </div>
-    <p class="legal">© 2026 Aicore Agency. Todos los derechos reservados.</p>
-  </div>
-</footer>
-
-<script src="../../assets/site.js" defer></script>
+<footer><div class="wrap">
+  <div><img src="../../assets/logo.svg" alt="Aicore Agency" width="1467" height="389" loading="lazy"><p>Agentes de IA y automatización para clínicas y negocios. Viña del Mar, Chile.</p></div>
+  <nav aria-label="Productos"><b>Productos</b><a href="../aicoremed/">AiCoreMed</a><a href="../captacion-360/">Captación 360</a><a href="../portal-paciente/">Portal del Paciente</a><a href="../aicorelink/">AicoreLink</a><a href="../iapo/">iapo.cl</a></nav>
+  <nav aria-label="Contacto"><b>Contacto</b><a href="https://wa.me/56975680702" rel="noopener">WhatsApp</a><a href="mailto:contacto@aicorebots.com">contacto@aicorebots.com</a><a href="../../faq/">Preguntas frecuentes</a></nav>
+  <nav aria-label="Legal"><b>Legal</b><a href="../../privacidad/">Privacidad</a><a href="../../terminos/">Términos</a><a href="../../aviso-legal/">Aviso legal</a></nav>
+  <small>© 2026 Aicore Agency</small>
+</div></footer>
+<script src="../../assets/ficha.js" defer></script>
 </body>
 </html>
