@@ -124,13 +124,13 @@ Tips, prompts y repositorios de IA en español.
 Abrir iapo.cl: https://iapo.cl
 Ver detalle
 
-## Corre en servidores propios, con nuestro equipo a cargo
+## Todo corre en un VPS privado, con nuestro equipo a cargo
 
 Construimos los sistemas y también los operamos todos los días.
 
 - Administrado por nosotros: Contenedores, certificados y respaldos.
 
-- Modelos locales para lo sensible: Y APIs directas cuando una tarea necesita más potencia.
+- La IA también vive ahí: El modelo corre en el mismo VPS. Tus datos no pasan por una IA externa.
 
 - Cada cliente, aislado: Tus datos no se mezclan con los de otro negocio.
 
@@ -360,7 +360,7 @@ El flujo real es este, y funciona con las herramientas que ya tienes:
 - Lo que la IA produce queda en la ficha, listo para que el profesional lo revise y lo firme. Nada se archiva sin que alguien lo mire.
 - Cuando llega una hora, el paciente recibe la confirmación por el mismo WhatsApp. Si necesita cambiarla, la solicitud vuelve al mismo canal y se refleja en la agenda.
 
-La IA corre en nuestra propia infraestructura, no en una API externa. Ninguna ficha clínica sale de nuestros servidores para que un modelo de terceros la procese. Eso no es un detalle técnico: es la diferencia entre una clínica que puede decir que sí y una que tiene que pedir permiso.
+La IA corre en un VPS privado, junto con el resto del sistema, y no en una API externa. Ninguna ficha clínica sale de nuestros servidores para que un modelo de terceros la procese. Eso no es un detalle técnico: es la diferencia entre una clínica que puede decir que sí y una que tiene que pedir permiso.
 
 ## Qué incluye
 
@@ -902,8 +902,8 @@ pruebas con casos reales tuyos antes de encenderlo.
 
 ## ¿Mis datos están seguros?
 
-Sí. La IA corre localmente en infraestructura propia: los datos no salen de nuestro
-servidor hacia APIs externas. Operamos bajo la Ley 19.628 de protección de datos
+Sí. La IA y todo el sistema están alojados en un VPS privado: los datos no salen de
+ese servidor hacia una IA externa. Operamos bajo la Ley 19.628 de protección de datos
 personales y cada clínica tiene sus datos aislados, con cifrado en tránsito y reposo, y
 respaldos diarios cifrados.
 
@@ -1021,15 +1021,15 @@ Tratamos los datos bajo alguna de estas bases:
 
 Este es el punto que más importa cuando se trata de datos de salud:
 
-- Los modelos de inteligencia artificial que operamos se ejecutan localmente en
-  servidores propios.
+- Los modelos de inteligencia artificial que operamos se ejecutan en el
+  mismo VPS privado donde está alojado todo el sistema.
 - Los datos que procesa el asistente no salen de nuestra infraestructura para ser
   enviados a servicios externos.
 - No utilizamos APIs externas de terceros para procesar información clínica de
   nuestros clientes.
 - Los modelos no se reentrenan con los datos de nuestros clientes.
-- Operar en local también elimina los costos por llamada de API: la infraestructura
-  es nuestra y el costo es fijo.
+- Alojar el modelo en nuestro VPS también elimina los costos por llamada de API:
+  el costo es fijo.
 
 Puedes verificar esta arquitectura en nuestra sección de infraestructura:
 https://aicorebots.com/
@@ -1141,8 +1141,8 @@ atienden por WhatsApp:
 - Gestión de turnos y agenda.
 - Historia clínica digital y recetas digitales.
 - Comunicación automatizada por WhatsApp, con confirmaciones y recordatorios.
-- Asistente de inteligencia artificial que opera localmente en nuestra
-  infraestructura, con modelos abiertos ejecutados en servidores propios.
+- Asistente de inteligencia artificial con modelos abiertos que se
+  ejecutan en el mismo VPS privado donde está alojado el sistema.
 - Reportes de gestión para el profesional o la clínica.
 - Portal del Paciente, con acceso sin usuario ni contraseña.
 - Automatizaciones de flujos de trabajo que conectan las etapas anteriores.
