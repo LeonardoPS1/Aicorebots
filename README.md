@@ -7,8 +7,13 @@ Sitio web de Aicore Agency (aicorebots.com). HTML, CSS y JS estáticos, sin buil
 ```
 index.html            Home
 productos/index.html  Detalle de cada producto (/productos/)
-assets/site.css       Estilos compartidos
-assets/site.js        JS compartido (WebGL del hero, chat demo, pipeline, terminal)
+assets/home.css        Estilos de la portada
+assets/home.js         Movimiento de la portada con el scroll
+assets/campo.js        Escena de puntos en WebGL (portada)
+assets/interior.css    Estilo nuevo de las páginas interiores (se carga al final)
+assets/img/            Pantallas de los productos y piezas de redes
+assets/site.css       Base de las páginas interiores
+assets/site.js         JS de las páginas interiores
 assets/productos.css  Estilos de /productos/
 assets/productos.js   JS de /productos/ (índice lateral, mapa)
 assets/favicon.svg

@@ -1,0 +1,38 @@
+/* Páginas interiores con el mismo estilo de la portada (home.css). Se carga al final. */
+@font-face{font-family:Fraunces;font-weight:500 600;font-display:swap;src:url(fraunces.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-weight:400 600;font-display:swap;src:url(plex-sans.woff2) format('woff2')}
+:root{--navy:#090c12;--abyss:#090c12;--teal:#3db2ff;--teal-ink:#0b5fd0;--blue:#3db2ff;--clinic:#f1ede4;--steel:#c9d0dd;--slate:#aab3c2;--hair:rgba(244,246,250,.14);--f-d:Fraunces,Georgia,serif;--f-b:'IBM Plex Sans',system-ui,sans-serif;--f-m:'IBM Plex Sans',system-ui,sans-serif;--wrap:calc(min(1240px,100%) - 2*max(22px,4vw));--ease:cubic-bezier(.23,1,.32,1)}
+body{color:#fff}
+h1,h2,h3,.r-name{font-weight:600;font-stretch:100%;line-height:1.05;letter-spacing:-.022em}
+.phead h1,.phero h1{font-size:clamp(40px,5.2vw,76px)}
+.h1-sub{font:400 24px/1.35 var(--f-b);letter-spacing:0;color:#fff}
+.prog{display:none}
+.crumbs{margin:0 0 24px}.phead{padding-top:clamp(140px,15vw,176px)}
+.slots div.on{background:#10273d;border-color:var(--teal)}
+.nav{padding:0;background:#090c12;border-bottom:1px solid var(--hair)}
+.bar{width:min(1240px,100%);padding:12px max(24px,4vw);border:0;border-radius:0;background:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.brand-img{height:40px}
+.links{gap:4px;font-size:14px;margin-left:auto}.links a{padding:12px 10px}
+.btn,.bar .btn{min-height:52px;padding:0 24px;border-radius:12px;font:600 16px/1 var(--f-b);white-space:nowrap;will-change:auto;transition:transform .15s var(--ease),background-color .15s}
+.bar .btn{min-height:44px;padding:0 18px;font-size:14px}
+.btn:active{transform:scale(.97)}.btn.p{color:#04121f}.btn.p:hover{background:#7ccbff}.btn.g{border-color:rgba(244,246,250,.3)}.btn.g:hover{background:rgba(244,246,250,.1)}
+.eyebrow,.pdate{letter-spacing:0;text-transform:none;font:500 16px/1.4 var(--f-b);color:var(--steel)}
+.sheet,.cta{margin-top:0;border-radius:0}
+.badge,.st{border-radius:8px}
+.viz{background:#12161f;border-radius:16px}
+.ecg .run,.nf .ecg .run,.pulse,.pl-lit,.head{filter:none}
+.funnel i{background:var(--teal)}
+.mnode rect,.phone,.pcard,.orbit em{fill:#12161f;background:#12161f}
+.mnode.core rect,.mnode:hover rect,.mnode:focus-visible rect{fill:#10273d}
+.r-name,details.row[open] .r-name{color:#fff}
+.faq .r-name,.faq details.row[open] .r-name{font:500 19px/1.35 var(--f-b);letter-spacing:0}
+details.row[open] .r-ico{color:#04121f}
+.nf{background:#090c12}
+.page-aicoremed,.page-portal-paciente{--acc:#a9dcc7}.page-captacion-360{--acc:#17e9b9}.page-aicorelink{--acc:#3db2ff}.page-iapo{--acc:#ff6a50}
+.abre,.limites{border-left-width:0}.abre{padding-left:0}.callout{border-left:1px solid var(--hair);background:#12161f}
+.sidx a{border-radius:8px}.limites,.objecion,.sibs a{border-radius:16px;background:#12161f}
+@media(max-width:820px){
+  .bar{flex-wrap:wrap;gap:4px 16px;padding:10px 22px 0}
+  .links{display:flex;order:3;flex-basis:100%;margin:0 -10px;overflow-x:auto;scrollbar-width:none}
+  .links a{flex:none}
+}

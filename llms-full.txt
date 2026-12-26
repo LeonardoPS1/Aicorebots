@@ -11,151 +11,178 @@ https://aicorebots.com/
 
 Aicore Agency: agentes de IA que atienden, agendan y hacen seguimiento
 
-# Tu negocio, con pulso propio.
+# Agentes de IA que responden, agendan y hacen seguimiento
 
-Agentes de IA que atienden por WhatsApp, agendan y hacen seguimiento, para que tu
-equipo se dedique a lo que solo una persona puede hacer.
+Atienden por WhatsApp a quienes escriben a tu clínica o negocio, para que tu equipo se dedique a lo que solo una persona puede hacer.
 
-Conversación de ejemplo. El agente agenda, confirma y avisa sin intervención humana.
+Hablar por WhatsApp: https://wa.me/56975680702?text=Hola%2C%20quiero%20conversar%20sobre%20automatizar%20mi%20negocio
+Ver los productos
 
-Aicore Agency trabaja desde Viña del Mar, Chile. Construimos y operamos nuestros
-propios sistemas en producción, sobre infraestructura propia.
+## Lo que pasa mientras nadie contesta
 
-## Lo que ya está pasando
+### El mensaje que nadie responde
 
-# Seis formas en que tu negocio pierde clientes sin darte cuenta
+Llega de noche, en fin de semana o con la recepción ocupada. Cuando alguien lo abre, la persona ya buscó en otro lado.
 
-Números reales, de negocios reales. Si alguno te resulta familiar, es exactamente el
-problema que resolvemos.
+### Los minutos que lo deciden
 
-- 01. El mensaje que nadie responde
-  El 68% de las consultas llegan fuera del horario laboral. ¿Las estás perdiendo todas?
-- 02. Los cinco minutos que lo deciden todo
-  El cliente que no recibe respuesta en cinco minutos busca otra opción. Y la encuentra.
-- 03. La tarea que se repite todos los días
-  Preguntas iguales, respuestas iguales, todos los días. Horas de tu equipo en
-  respuestas que un agente puede dar al instante.
-- 04. El dato que vive en un papel
-  Fichas clínicas en papel: sin historial, sin métricas, sin continuidad. El
-  conocimiento del paciente se pierde con cada consulta.
-- 05. El paciente que se olvidó
-  El 80% olvida su hora sin un recordatorio. El ausentismo puede restar hasta 30% de
-  los ingresos de una consulta.
-- 06. Las herramientas que nunca se hablan
-  Agenda, fichas y cobros en sistemas separados. El seguimiento se pierde entre uno
-  y otro.
+Quien pregunta por una hora está comparando. Contesta primero quien tiene a alguien mirando el teléfono.
 
-## Lo que construimos y operamos nosotros mismos
+### La respuesta que se repite todos los días
 
-Cada producto resuelve una parte del mismo problema: que nadie se quede sin
-respuesta. Abre uno para ver cómo funciona.
+Precio, dirección, horario, convenio. Las mismas preguntas ocupan horas de tu equipo.
 
-### AiCoreMed — Gestión clínica con IA para médicos independientes y clínicas.
+### El dato que vive en un papel
 
-- Agenda, fichas clínicas y equipo en un solo lugar.
-- Varios consultorios en la misma plataforma, cada uno con sus datos aislados.
-- Un asistente de IA que ayuda al equipo a resumir, redactar y encontrar información.
+Fichas y notas sueltas, sin historial ni continuidad entre una atención y la siguiente.
 
-### Captación 360 — Pacientes nuevos cada mes, con gestión y retención automatizadas.
+### La hora que se olvidó
 
-- Anuncios en Meta que abren una conversación de WhatsApp, no un formulario que
-  nadie responde.
-- Un agente que califica al interesado, responde dudas y ofrece horas al instante.
-- Cada hora agendada queda ligada a la campaña que la originó, para medir el costo
-  real por paciente.
+Sin un recordatorio, el paciente no llega y ese cupo queda vacío.
 
-### Portal del Paciente — Citas, recetas y exámenes en el celular del paciente, entrando desde WhatsApp.
+### Las herramientas que no se hablan
 
-- Sin usuario ni contraseña: el paciente entra con su número de WhatsApp.
-- Ve sus próximas citas y pide reprogramar; la solicitud llega a la clínica por
-  WhatsApp.
-- Recetas y exámenes disponibles después de la consulta.
-
-### AicoreLink — Mensajería con agentes para WhatsApp, correo y redes, que se activa por cliente. (En construcción)
-
-- Voz y texto en WhatsApp, respuestas de correo y mensajes de redes en una sola
-  bandeja.
-- Cada cliente enciende solo los módulos que necesita.
-- Se despliega por cliente sobre nuestra propia infraestructura.
-
-### iapo.cl — Tips, prompts y repositorios de IA en español para aprender haciendo.
-
-- Prompts listos para copiar y adaptar a tu trabajo.
-- Skills y repositorios que usamos a diario, explicados sin jerga.
-- Una comunidad para quienes quieren usar IA en su negocio.
+Agenda, fichas y cobros en sistemas separados. El seguimiento se pierde entre uno y otro.
 
 ## De un anuncio a un paciente que vuelve
 
-No vendemos un software suelto. Conectamos cuatro etapas para que cada persona que
-escriba tenga una respuesta, y cada respuesta tenga un resultado medible.
+Conectamos cuatro etapas para que cada persona que escribe tenga una respuesta, y cada respuesta un resultado que se pueda medir.
 
-- Captación: Anuncios que llevan a la persona correcta directo a una conversación.
-  (Meta Ads y Click-to-WhatsApp)
-- Conversión: Un agente responde en segundos, resuelve dudas y ofrece horas.
-  (n8n, modelos locales y Meta Cloud API)
-- Gestión: Agenda, fichas y equipo ordenados, con cada cita ligada a su origen.
-  (AiCoreMed)
-- Retención: El paciente ve sus citas y documentos, y vuelve sin que nadie lo
-  persiga. (Portal del Paciente)
+### Captación
 
-## Cómo trabajamos
+Anuncios en Instagram y Facebook que abren una conversación con la persona correcta.
 
-Partimos por el proceso, no por la herramienta. Si automatizarlo no vale la pena, te
-lo decimos.
+Meta Ads y WhatsApp
 
-1. Diagnóstico
-   Mapeamos dónde se pierden horas, pacientes y clientes, con tu equipo y tus datos
-   reales.
-2. Piloto funcional
-   Levantamos un primer flujo que ya atiende mensajes de verdad, en semanas y no en
-   trimestres.
-3. Despliegue
-   Conectamos WhatsApp, correo y agenda sobre infraestructura dedicada, con tu marca
-   al frente.
-4. Medición y ajuste
-   Miramos leads, citas, asistencia y costo por cliente agendado. Si un número no
-   se mueve, cambiamos el flujo.
+### Conversión
 
-- Sin intermediarios
-  Nos conectamos directo a las APIs oficiales y a modelos propios cuando conviene,
-  así el costo y el control quedan de tu lado.
-- Datos bajo resguardo
-  Cada cliente vive aislado en nuestra infraestructura, no repartido entre servicios
-  de terceros.
-- Pensado para Latinoamérica
-  Empezamos en Chile, con WhatsApp como canal principal y el español de la gente
-  como lenguaje.
+Un agente responde en segundos, resuelve dudas y ofrece horas.
 
-## No instalamos software. Lo operamos.
+n8n, modelos locales y Meta Cloud API
 
-Aicore Agency es una agencia chilena que construye y opera agentes de IA para
-clínicas y negocios. No revendemos cajas negras: corre en servidores nuestros, con
-nuestros propios modelos y nuestro equipo al otro lado.
+### Gestión
 
-- Infraestructura propia
-  Todo corre en servidores administrados por nosotros: contenedores, certificados y
-  respaldos bajo nuestro control.
-- IA local primero
-  Los datos sensibles se procesan con modelos locales en infraestructura propia.
-  Nada sale de tu servidor sin que lo decidas vos.
-- Sistemas que se hablan
-  Captación, gestión y retención comparten los mismos datos. Cada conversación deja
-  un rastro medible, no una planilla que se pierde.
+Agenda, fichas y equipo ordenados, con cada cita ligada a su origen.
 
-## Corre en servidores propios, no en una caja negra
+AiCoreMed
 
-- Contenedores, certificados y respaldos administrados por nosotros.
-- Modelos de IA locales para lo sensible y APIs directas para lo que necesita más
-  potencia.
-- Cada cambio se despliega y se prueba antes de llegar a tu equipo.
+### Retención
+
+El paciente ve sus citas y documentos, y vuelve sin que nadie lo persiga.
+
+Portal del Paciente
+
+## Productos que construimos y operamos
+
+En producción
+
+### AiCoreMed
+
+Gestión clínica para médicos independientes y clínicas.
+
+- Agenda, fichas clínicas y equipo en un solo lugar
+- Varios consultorios en la misma plataforma, cada uno con sus datos aislados
+- Un asistente de IA que resume, redacta y encuentra información
+Abrir AiCoreMed: https://med.aicorebots.com
+Ver detalle Abriendo cupos piloto
+
+### Captación 360
+
+Del anuncio a la hora agendada, en una sola conversación.
+
+- Anuncios en Meta que abren WhatsApp, no un formulario
+- Un agente que resuelve dudas y ofrece horas al instante
+- Cada hora queda ligada a la campaña que la originó
+Abrir Captación 360: https://captacion360.aicorebots.com
+Ver detalle Disponible
+
+### Portal del Paciente
+
+Citas, recetas y exámenes en el celular del paciente.
+
+- Sin usuario ni contraseña: entra con su número de WhatsApp
+- Ve sus citas y pide reprogramar por el mismo canal
+- Recetas y exámenes disponibles después de la consulta
+Abrir el portal: https://consultorio.aicorebots.com/portal
+Ver detalle En construcción
+
+### AicoreLink
+
+WhatsApp, correo y redes en una sola bandeja.
+
+- Un agente redacta la respuesta con el contexto de cada cliente
+- Nada sale sin que una persona lo apruebe
+- Cada cliente enciende solo los canales que necesita Ver AicoreLink Comunidad
+
+### iapo.cl
+
+Tips, prompts y repositorios de IA en español.
+
+- Prompts listos para copiar y adaptar a tu trabajo
+- Skills y repositorios que usamos a diario, sin jerga
+- Una comunidad para quienes quieren usar IA en su negocio
+Abrir iapo.cl: https://iapo.cl
+Ver detalle
+
+## Corre en servidores propios, con nuestro equipo a cargo
+
+Construimos los sistemas y también los operamos todos los días.
+
+- Administrado por nosotros: Contenedores, certificados y respaldos.
+
+- Modelos locales para lo sensible: Y APIs directas cuando una tarea necesita más potencia.
+
+- Cada cliente, aislado: Tus datos no se mezclan con los de otro negocio.
+
+- Probado antes de llegar a tu equipo: Cada cambio se despliega y se revisa primero.
+
+## Partimos por el proceso, no por la herramienta
+
+Si automatizarlo no vale la pena, te lo decimos.
+
+### Diagnóstico
+
+Mapeamos dónde se pierden horas, pacientes y clientes, con tu equipo y tus datos reales.
+
+### Piloto funcional
+
+Levantamos un primer flujo que ya atiende mensajes de verdad.
+
+### Despliegue
+
+Conectamos WhatsApp, correo y agenda sobre infraestructura dedicada, con tu marca al frente.
+
+### Medición y ajuste
+
+Miramos conversaciones, citas, asistencia y costo por cliente agendado. Si un número no se mueve, cambiamos el flujo.
+
+## Preguntas frecuentes
+
+### ¿Solo trabajan con clínicas?
+
+No. Nuestro foco es la atención por WhatsApp, que comparten casi todos los negocios de servicios. La ficha y las recetas son propias de AiCoreMed. El resto sirve a cualquier negocio que atienda por mensajes.
+
+### ¿Necesito saber programar?
+
+No. El trabajo técnico lo hacemos nosotros. De tu parte necesitamos acceso a lo que ya usas y tu criterio profesional.
+
+### ¿Cuál elijo, AiCoreMed o Captación 360?
+
+Si ya tienes la agenda llena, empieza por AiCoreMed, que ordena lo que tienes. Si te sobran horas, por Captación 360, que trae pacientes nuevos.
+
+### ¿Por dónde parto?
+
+Escríbenos por WhatsApp y cuéntanos en un párrafo cómo atiendes hoy. En una conversación de 20 minutos te decimos qué producto te sirve y cuál todavía no.
+
+Ver todas las preguntas
 
 ## ¿Qué proceso te gustaría que funcione solo?
 
-Cuéntanos en una conversación de 20 minutos dónde se te va el tiempo. Te decimos
-con honestidad si vale la pena automatizarlo.
+Cuéntanos dónde se te va el tiempo. En 20 minutos te decimos si vale la pena automatizarlo.
 
-Escribir por WhatsApp: https://wa.me/56975680702
-contacto@aicorebots.com
+Hablar por WhatsApp: https://wa.me/56975680702?text=Hola%2C%20quiero%20conversar%20sobre%20automatizar%20mi%20negocio
+
+También puedes escribir a  contacto@aicorebots.com
 
 Agentes de IA y automatización para clínicas y negocios. Viña del Mar, Chile.
 
@@ -317,7 +344,7 @@ Y hay una segunda razón, más silenciosa. Casi todas las clínicas chilenas age
 
 ## Para quién es, y para quién no
 
-Es para médicos independientes y para clínicas de uno a diez profesionales. El tamaño no es un capricho estadístico: es el punto donde la agenda, las fichas y el equipo siguen siendo manejables por una o dos personas y todavía no hay un departments manager dedicado a que nada se caiga.
+Es para médicos independientes y para clínicas de uno a diez profesionales. El tamaño no es un capricho estadístico: es el punto donde la agenda, las fichas y el equipo siguen siendo manejables por una o dos personas y todavía no hay una persona dedicada a que nada se caiga.
 
 No es para ti si tienes un hospital con departamentos estructurados y personal administrativo dedicado, porque ahí el problema son los procesos internos y esto es solo una pieza del rompecabezas. Tampoco es para consultorios que no usan ficha clínica en ningún sentido: no hay nada que ordenar y el sistema no aporta.
 
