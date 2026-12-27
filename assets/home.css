@@ -178,3 +178,12 @@ footer nav{display:grid;align-content:start;justify-items:start}footer b{font-we
 @media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
 html:not(.js) .columnas{display:block}html:not(.js) .col{position:relative;width:100%}html:not(.js) .col h3{position:static;width:auto;height:auto;padding:56px var(--lado) 0}html:not(.js) .col h3 a{position:static;display:block;writing-mode:horizontal-tb;transform:none}html:not(.js) .dentro{position:static;width:100%;height:auto;padding:24px var(--lado) 64px}
 html:not(.js) #problema .pin,html:not(.js) #metodo .pin{grid-template-rows:auto auto auto}html:not(.js) .reloj{font-size:clamp(64px,10vw,140px)}
+/* formulario de contacto */
+#formulario form{display:grid;grid-template-columns:1fr 1fr;gap:18px 16px}#formulario .ancho{grid-column:1/-1}
+#formulario label{display:grid;gap:6px;font-size:var(--t1)}
+#formulario :is(input,select,textarea){width:100%;min-height:52px;padding:12px 14px;border:1px solid var(--gris);border-radius:6px;background:#fff;color:inherit;font:inherit;font-size:var(--t2)}
+#formulario textarea{resize:vertical}
+#formulario .acepto{display:flex;align-items:flex-start;gap:12px;font-size:var(--t2);line-height:1.5}#formulario .acepto input{flex:none;width:24px;height:24px;min-height:0;margin:0;accent-color:var(--luz)}
+#formulario .trampa{position:absolute;left:-9999px}
+#formulario [role=status]{margin-top:14px;min-height:1.6em}#formulario button:disabled{opacity:.6;cursor:default}
+@media(max-width:820px){#formulario form{grid-template-columns:1fr}}
