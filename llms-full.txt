@@ -819,6 +819,10 @@ conforme a la sección 3 de esta política.
 Cuando creas una cuenta en nuestros productos, recopilamos tu nombre, correo
 electrónico, teléfono profesional y una contraseña almacenada cifrada.
 
+Cuando envías el formulario de contacto de este sitio, recopilamos tu nombre,
+empresa, WhatsApp, correo, mensaje y la campaña por la que llegaste. Los usamos
+solo para responderte y hacer seguimiento de tu consulta.
+
 ### 3.2 Datos de pacientes
 
 Cuando un profesional nos los entrega para operar su clínica, podemos procesar:

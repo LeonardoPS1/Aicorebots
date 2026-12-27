@@ -12,7 +12,7 @@
   $('#menu').addEventListener('click', () => menu(false));
   addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('abierta')) { menu(false); abrir.focus(); } });
 
-  const T = { hero: $('#inicio'), dia: $('#problema'), eta: $('#etapas'), pro: $('#productos'), met: $('#metodo'), preg: $('#preguntas'), fin: $('#contacto') };
+  const T = { hero: $('#inicio'), dia: $('#problema'), eta: $('#etapas'), pro: $('#productos'), met: $('#metodo'), preg: $('#preguntas'), form: $('#formulario'), fin: $('#contacto') };
   const formas = $$('[data-forma]').map(el => ({ el, n: +el.dataset.forma })), enlaces = $$('#menu a').map(a => ({ a, el: $(a.getAttribute('href')) }));
   const momentos = $$('.momento'), cols = $$('.col'), pasos = $$('#pasos li'), lugares = $$('.lugar'), N = momentos.length;
   // color del campo por sección, para la luz que rebota en los bloques; el del día va del amanecer a la noche
@@ -32,7 +32,7 @@
     e.dia = .1 + .9 * p; e.paso = j; hora = i;
     if (!quieto) { momentos.forEach((m, n) => m.classList.toggle('ve', n === i)); pasos.forEach((m, n) => m.classList.toggle('ve', n === j)); const c = Math.min(cols.length - 1, Math.floor(av(T.eta, y) * cols.length)); cols.forEach((m, n) => m.classList.toggle('ve', n === c)); }
     nav.classList.toggle('solida', y > 40);
-    fijo.classList.toggle('ve', y > vh * .7 && y < caja.get(T.fin).y - vh * .85 && !(y > caja.get(T.eta).y - vh * .5 && y < caja.get(T.eta).y + caja.get(T.eta).h - vh * .5));
+    fijo.classList.toggle('ve', y > vh * .7 && y < caja.get(T.form).y - vh * .85 && !(y > caja.get(T.eta).y - vh * .5 && y < caja.get(T.eta).y + caja.get(T.eta).h - vh * .5));
     let act = null; for (const x of enlaces) if (caja.get(x.el).y <= y + vh * .4) act = x; if (y > caja.get(T.fin).y - vh * .4) act = null;
     for (const x of enlaces) x.a.classList.toggle('activo', x === act);
   }

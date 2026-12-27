@@ -10,6 +10,7 @@ productos/index.html  Índice de productos (/productos/)
 productos/*/           Una página por producto
 assets/home.css        Estilos de la portada
 assets/home.js         Movimiento de la portada con el scroll
+assets/formulario.js   Envía el formulario de contacto al CRM (crm.aicorebots.com)
 assets/nucleo.js       Núcleo 3D de cubos en WebGL2 (portada)
 assets/interior.css    Estilo nuevo de las páginas interiores (se carga al final)
 assets/img/            Pantallas de los productos y piezas de redes

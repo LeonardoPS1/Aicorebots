@@ -38,6 +38,7 @@
 <link rel="stylesheet" href="assets/home.css">
 <script defer src="assets/nucleo.js"></script>
 <script defer src="assets/home.js"></script>
+<script defer src="assets/formulario.js"></script>
 </head>
 <body>
 <canvas id="escena" aria-hidden="true"></canvas>
@@ -122,6 +123,21 @@
 <section id="preguntas" class="preguntas">
   <div class="wrap"><h2>Preguntas frecuentes</h2>
   <div><details><summary>¿Solo trabajan con clínicas?</summary><p>No. Nuestro foco es la atención por WhatsApp, que comparten casi todos los negocios de servicios. La ficha y las recetas son propias de AiCoreMed. El resto sirve a cualquier negocio que atienda por mensajes.</p></details><details><summary>¿Necesito saber programar?</summary><p>No. El trabajo técnico lo hacemos nosotros. De tu parte necesitamos acceso a lo que ya usas y tu criterio profesional.</p></details><details><summary>¿Cuál elijo, AiCoreMed o Captación 360?</summary><p>Si ya tienes la agenda llena, empieza por AiCoreMed, que ordena lo que tienes. Si te sobran horas, por Captación 360, que trae pacientes nuevos.</p></details><details><summary>¿Por dónde parto?</summary><p>Escríbenos por WhatsApp y cuéntanos en un párrafo cómo atiendes hoy. En una conversación de 20 minutos te decimos qué producto te sirve y cuál todavía no.</p></details><a class="mas" href="faq/">Ver todas las preguntas</a></div>
+</div></section>
+
+<section id="formulario" class="preguntas"><div class="wrap">
+  <h2>¿Prefieres que te escribamos?</h2>
+    <form>
+      <label class="ancho">Qué te interesa<select name="service"><option value="aicore">Un proyecto a medida</option><option value="aicorelink">AicoreLink, sitio web con asistente</option><option value="captacion360">Captación 360, para consultas médicas</option></select></label>
+      <label>Nombre<input name="name" autocomplete="name" maxlength="120" required></label>
+      <label>Empresa (opcional)<input name="business" autocomplete="organization" maxlength="120"></label>
+      <label>WhatsApp<input name="phone" type="tel" autocomplete="tel" maxlength="25" placeholder="+56 9" required></label>
+      <label>Correo (opcional)<input name="email" type="email" autocomplete="email" maxlength="200"></label>
+      <label class="ancho">Mensaje (opcional)<textarea name="message" rows="3" maxlength="1000"></textarea></label>
+      <label class="trampa" aria-hidden="true">No llenar<input name="apellido2" tabindex="-1" autocomplete="off"></label>
+      <label class="acepto ancho"><input name="consent" type="checkbox" required><span>Acepto que Aicore use estos datos para contactarme, según su <a href="privacidad/">política de privacidad</a>.</span></label>
+      <div class="ancho"><button class="btn">Enviar mis datos</button><p role="status"></p></div>
+    </form>
 </div></section>
 
 <section id="contacto" class="cierre" data-forma="5">
